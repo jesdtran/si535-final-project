@@ -6,6 +6,28 @@ It's a static site: plain HTML, CSS, and JavaScript modules reading JSON files, 
 
 > **Educational use only.** This companion site is a supplemental learning resource for SI 519. It is not legal advice and does not replace the assigned readings, lectures, or the instructor's guidance.
 
+## Quick start
+
+**Live site:** <https://jesdtran.github.io/si535-final-project/>
+
+**Run it yourself.** You need only Python 3 (already on macOS and most Linux) and a web browser. No packages, no build step, and no API keys:
+
+```bash
+git clone https://github.com/jesdtran/si535-final-project.git
+cd si535-final-project
+python3 -m http.server 8000
+```
+
+Open <http://localhost:8000>. Every course feature works, with progress and notes saved in your browser. `js/config.js` holds the class's Supabase project URL and public key, so the account pages talk to that project, but its email links always return to the published site. To run without accounts, empty both values in `js/config.js`; to use your own project, follow [Set up Supabase](#set-up-supabase-one-time).
+
+**Try the account system without Supabase** (needs Node 20 or later): `cd tests/accounts && npm install && npm run mock`, then open <http://localhost:8531/si-535-final-project/>. Synthetic test accounts are in `tests/accounts/seed.mjs`. `npm test` runs the 18 database-permission tests.
+
+| What | Needed? |
+| --- | --- |
+| Python 3 | Yes, to serve the files (any static server works) |
+| Node 20+ | Only for the account tests and local stand-in |
+| Supabase project | Only for real accounts; the publishable key in `js/config.js` is public by design. Never add a secret or `service_role` key |
+
 ### Note formatting
 
 Every note editor (reading panel, Notes tab, “Take a note”, and “Add a note here” on case and concept pages) has a Canvas-style toolbar: bold, italic, underline, strikethrough, highlight, heading, bulleted and numbered lists, quote, clear formatting, undo and redo. Shortcuts: ⌘/Ctrl+B, I, U; ⌘/Ctrl+Shift+H to highlight; typing `- `, `1. `, `### ` or `> ` at the start of a line starts a list, heading or quote. On phones the toolbar is one row that scrolls sideways.
@@ -36,7 +58,7 @@ cd si-535-final-project
 python3 -m http.server 8000
 ```
 
-Then open <http://localhost:8000>. With the default empty `js/config.js`, accounts are off.
+Then open <http://localhost:8000>. With both values in `js/config.js` empty, accounts are off.
 
 To try the account pages without a Supabase project, run the local stand-in (Node 20 or later). It serves the site with a test configuration, a fake email outbox, and the real database rules running in an in-memory Postgres:
 
@@ -154,7 +176,7 @@ Editing browser storage or opening `#/admin` directly doesn't help: the page ask
 4. **Authentication → URL Configuration:**
    - **Site URL:** `https://<user>.github.io/<repo>` with no trailing slash. The email templates build links from it.
    - **Redirect URLs:** add `https://<user>.github.io/<repo>/**`, and `http://localhost:8000/**` if you also test locally.
-5. **Authentication → Emails → Templates:** replace **Confirm signup** and **Reset password** with the contents of `supabase/templates/confirm-signup.html` and `reset-password.html`. They send students to the site with a one-time token that the site uses only after the student clicks **Confirm my email** or **Continue**. That keeps link-preview scanners from using up the link, and the link works on any device. (The default templates also work, but only when the link is opened in the same browser that asked for it.)
+5. **Authentication → Emails → Templates:** replace **Confirm signup** and **Reset password** with the contents of `supabase/templates/confirm-signup.html` and `reset-password.html`. They send students to the site with a one-time token that the site uses only after the student clicks **Confirm my email** or **Continue**. That keeps link-preview scanners from using up the link, and the link works on any device. (Supabase lets you edit templates only after you set up custom SMTP in step 6. Until then the default templates work too, but only when the link is opened in the same browser that asked for it; the site tells students so.)
 6. **Email delivery:** Supabase's built-in email sender allows only a few emails per hour and is meant for testing. For a class, set up custom SMTP under **Authentication → Emails → SMTP Settings** (for example, a university or transactional email account).
 7. **Project Settings → API Keys:** copy the **Project URL** and the **publishable** key (`sb_publishable_…`; older projects call it the `anon` key) into `js/config.js`. See `js/config.example.js`. The publishable key is meant to be public. **Never** use the secret or `service_role` key in this repository; the app refuses to start accounts if it sees one.
 8. Raise the `?v=` number (see Publishing) and publish.
