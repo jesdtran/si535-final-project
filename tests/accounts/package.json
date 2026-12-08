@@ -1,0 +1,13 @@
+{
+  "name": "lic-accounts-tests",
+  "private": true,
+  "type": "module",
+  "description": "Permission tests for the accounts database (PGlite) and a local stand-in for Supabase Auth used to try the account pages without a real project.",
+  "scripts": {
+    "test": "node --test rls.test.mjs",
+    "mock": "node mock-supabase.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.2"
+  }
+}
