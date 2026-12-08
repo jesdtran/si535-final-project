@@ -1,0 +1,50 @@
+[
+ {
+  "id": "foundations",
+  "name": "Foundations of information law"
+ },
+ {
+  "id": "jurisdiction",
+  "name": "Jurisdiction & global remedies"
+ },
+ {
+  "id": "speech",
+  "name": "Speech & the First Amendment"
+ },
+ {
+  "id": "platform",
+  "name": "Platform liability & Section 230"
+ },
+ {
+  "id": "copyright",
+  "name": "Copyright"
+ },
+ {
+  "id": "trademark",
+  "name": "Trademark"
+ },
+ {
+  "id": "patent",
+  "name": "Patent"
+ },
+ {
+  "id": "contracts",
+  "name": "Contracts & terms of service"
+ },
+ {
+  "id": "computer-access",
+  "name": "Computer access (CFAA)"
+ },
+ {
+  "id": "privacy",
+  "name": "Privacy & surveillance"
+ },
+ {
+  "id": "emerging",
+  "name": "Accountability & emerging technology"
+ },
+ {
+  "id": "advocacy",
+  "name": "Advocacy & law reform"
+ }
+]

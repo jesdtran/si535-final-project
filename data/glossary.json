@@ -1,0 +1,876 @@
+[
+ {
+  "id": "106-exclusive-rights",
+  "term": "§ 106 exclusive rights",
+  "definition": "The rights to reproduce, adapt, distribute, publicly perform, publicly display, and digitally perform sound recordings.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "actual-malice",
+  "term": "Actual malice",
+  "definition": "Knowing a statement is false or acting with reckless disregard for its truth. Required for public-official plaintiffs under NYT v. Sullivan. It does not mean ill will.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "agent-of-an-employer",
+  "term": "Agent of an employer",
+  "definition": "An entity to which an employer delegates traditional employment functions. It can be liable under anti-discrimination law.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "ai-assisted-work",
+  "term": "AI-assisted work",
+  "definition": "A work combining human-authored and AI-generated elements. The human-authored parts may be protected.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": "human-authorship"
+ },
+ {
+  "id": "alicemayo-two-step",
+  "term": "Alice/Mayo two-step",
+  "definition": "(1) Is the claim directed to a judicial exception? (2) If so, does it add an inventive concept that transforms it into an eligible application?",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": "patent-eligibility"
+ },
+ {
+  "id": "architecture-code",
+  "term": "Architecture / code",
+  "definition": "The design of a technology or environment, which can make conduct possible or impossible and so acts as a regulator.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": "p-modalities"
+ },
+ {
+  "id": "biometric-identifier",
+  "term": "Biometric identifier",
+  "definition": "A unique physical characteristic, such as a fingerprint, face geometry, or iris scan, regulated by BIPA.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "call-to-action",
+  "term": "Call to action",
+  "definition": "The specific step you ask your audience to take at the end of your pitch.",
+  "modules": [
+   "week14"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "cell-site-location-information-csli",
+  "term": "Cell-site location information (CSLI)",
+  "definition": "Records automatically generated when a phone connects to cell towers, revealing approximate location over time.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": "digital-search"
+ },
+ {
+  "id": "chilling-effect",
+  "term": "Chilling effect",
+  "definition": "When vague, overbroad, or burdensome laws cause people to hold back protected speech.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "choice-of-law",
+  "term": "Choice of law",
+  "definition": "Which jurisdiction's substantive law governs a dispute. A court can have jurisdiction without applying its own law.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "clickwrap-browsewrap-sign-in-wrap",
+  "term": "Clickwrap / browsewrap / sign-in wrap",
+  "definition": "Express click-to-agree / terms merely linked / “by continuing you agree” notice tied to an action.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": "online-assent"
+ },
+ {
+  "id": "coalition",
+  "term": "Coalition",
+  "definition": "Allies whose support strengthens a proposal's credibility and chances of adoption.",
+  "modules": [
+   "week14"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "collateral-order-appeal",
+  "term": "Collateral-order appeal",
+  "definition": "An immediate appeal before final judgment. The Ninth Circuit held § 230 doesn't support one because it is a defense to liability, not immunity from suit.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "commercial-speech",
+  "term": "Commercial speech",
+  "definition": "Speech that does no more than propose a commercial transaction. Protected, but usually reviewed under the Central Hudson intermediate test.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "compilation",
+  "term": "Compilation",
+  "definition": "A work formed by selecting, coordinating, or arranging existing material or data. Protection covers only the original selection or arrangement.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": "originality"
+ },
+ {
+  "id": "computer-fraud-and-abuse-act-cfaa",
+  "term": "Computer Fraud and Abuse Act (CFAA)",
+  "definition": "A federal law against intentionally accessing a computer without authorization (or exceeding authorized access) and obtaining information.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": "unauthorized-access"
+ },
+ {
+  "id": "consideration",
+  "term": "Consideration",
+  "definition": "Something of legal value each party exchanges, such as money, a promise, or a service.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "content-based-law",
+  "term": "Content-based law",
+  "definition": "A law that regulates speech because of its topic, subject matter, or message. Usually triggers strict scrutiny.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "contributory-infringement",
+  "term": "Contributory infringement",
+  "definition": "Knowingly inducing, causing, or materially contributing to someone else's infringement. After Cox, it requires intent shown by inducement or a service tailored to infringement.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "secondary-liability"
+ },
+ {
+  "id": "copyright-preemption",
+  "term": "Copyright preemption",
+  "definition": "Federal copyright law displaces state-law rights that are equivalent to copyright's exclusive rights over works within its subject matter.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "de-indexing",
+  "term": "De-indexing",
+  "definition": "Removing a website from search results so users cannot find it through that search engine.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "deception-ftc",
+  "term": "Deception (FTC)",
+  "definition": "A material representation, omission, or practice likely to mislead reasonable consumers. No injury proof is needed.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "decision-maker",
+  "term": "Decision-maker",
+  "definition": "The person or body with authority or ability to implement your proposal: a legislature, agency, administrator, or company.",
+  "modules": [
+   "week14"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "defamation",
+  "term": "Defamation",
+  "definition": "A false statement of fact, communicated to others, that harms another person's reputation.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "digital-replica",
+  "term": "Digital replica",
+  "definition": "An AI-generated imitation of a real person's voice or likeness.",
+  "modules": [
+   "week14"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "direct-infringement",
+  "term": "Direct infringement",
+  "definition": "Personally violating one of the copyright owner's exclusive rights.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "secondary-liability"
+ },
+ {
+  "id": "disparate-impact",
+  "term": "Disparate impact",
+  "definition": "A facially neutral practice that disproportionately disadvantages a protected group.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "distinctiveness-spectrum",
+  "term": "Distinctiveness spectrum",
+  "definition": "Fanciful, arbitrary, suggestive (inherently distinctive) → descriptive (needs secondary meaning) → generic (unprotectable).",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "failure-to-warn",
+  "term": "Failure to warn",
+  "definition": "A claim that a company didn't warn users about known risks of its product.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "fair-use",
+  "term": "Fair use",
+  "definition": "A defense under § 107 that permits some unlicensed uses of copyrighted works, decided by weighing four factors.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": "fair-use"
+ },
+ {
+  "id": "feasibility",
+  "term": "Feasibility",
+  "definition": "Whether your solution can realistically be implemented: costs, logistics, legal limits.",
+  "modules": [
+   "week14"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "first-sale-doctrine",
+  "term": "First sale doctrine",
+  "definition": "The owner of a particular lawfully made copy may sell or dispose of that copy. It does not authorize making new copies.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "first-party-conduct",
+  "term": "First-party conduct",
+  "definition": "A platform's own actions or expression, as opposed to third-party content it hosts. Section 230 does not protect it.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": "section-230"
+ },
+ {
+  "id": "fixation",
+  "term": "Fixation",
+  "definition": "Recording a work in a tangible medium (paper, file, recording) stable enough to be perceived.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": "originality"
+ },
+ {
+  "id": "four-modalities",
+  "term": "Four modalities",
+  "definition": "Lessig's four constraints on behavior: law, markets, norms, and architecture/code.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": "p-modalities"
+ },
+ {
+  "id": "fourth-amendment-search",
+  "term": "Fourth Amendment search",
+  "definition": "Government action that intrudes on a reasonable expectation of privacy. It generally requires a warrant supported by probable cause.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": "digital-search"
+ },
+ {
+  "id": "general-jurisdiction",
+  "term": "General jurisdiction",
+  "definition": "Authority over a defendant based on connections to the forum so strong that it can be sued there regardless of where the dispute arose.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": "personal-jurisdiction"
+ },
+ {
+  "id": "genericide",
+  "term": "Genericide",
+  "definition": "Loss of trademark rights when a mark's primary meaning becomes the name of the product category.",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "geofence-warrant",
+  "term": "Geofence warrant",
+  "definition": "A warrant asking a company to identify all devices within an area during a time window.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": "digital-search"
+ },
+ {
+  "id": "headnote",
+  "term": "Headnote",
+  "definition": "An editor-written summary of a legal point from a judicial opinion, such as Westlaw's.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "holding",
+  "term": "Holding",
+  "definition": "The court's decision on the legal question presented. It is narrower than the reasoning and binds future cases.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "human-authorship-requirement",
+  "term": "Human authorship requirement",
+  "definition": "Copyright protects only works authored in the first instance by a human being (Thaler).",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": "human-authorship"
+ },
+ {
+  "id": "ideaexpression-distinction",
+  "term": "Idea/expression distinction",
+  "definition": "Copyright protects the particular way something is expressed, not the underlying idea, fact, or system.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": "originality"
+ },
+ {
+  "id": "incitement",
+  "term": "Incitement",
+  "definition": "Advocacy directed to producing imminent lawless action and likely to produce it (Brandenburg v. Ohio). Mere advocacy of force is protected.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "inducement",
+  "term": "Inducement",
+  "definition": "Distributing a product with the object of promoting infringement, shown by clear expression or affirmative steps (Grokster).",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "secondary-liability"
+ },
+ {
+  "id": "information-content-provider",
+  "term": "Information content provider",
+  "definition": "Whoever is responsible for creating or developing the information at issue.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": "section-230"
+ },
+ {
+  "id": "information-law",
+  "term": "Information law",
+  "definition": "Legal and policy frameworks governing the creation, use, collection, control, and dissemination of information. An organizing field, not a single doctrine.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "interactive-computer-service",
+  "term": "Interactive computer service",
+  "definition": "Under Section 230, an online service that hosts or transmits information, such as a platform or forum.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": "section-230"
+ },
+ {
+  "id": "intermediate-scrutiny",
+  "term": "Intermediate scrutiny",
+  "definition": "Applied to content-neutral laws and commercial speech: the law must serve a substantial interest and be narrowly tailored, but need not be the least restrictive means.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "international-comity",
+  "term": "International comity",
+  "definition": "The principle that courts should give appropriate respect to the laws, interests, and judicial decisions of other sovereigns.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "judicial-exceptions-101",
+  "term": "Judicial exceptions (§ 101)",
+  "definition": "Laws of nature, natural phenomena, and abstract ideas, which are not patent eligible.",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": "patent-eligibility"
+ },
+ {
+  "id": "law-of-the-horse",
+  "term": "Law of the horse",
+  "definition": "Easterbrook's warning against creating a technology-specific legal field when general legal principles already apply.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": "p-law-of-horse"
+ },
+ {
+  "id": "libel-slander",
+  "term": "Libel / slander",
+  "definition": "Written or recorded defamation (libel) versus spoken defamation (slander).",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "licensing-market",
+  "term": "Licensing market",
+  "definition": "A market where the owner could charge others for a use. Taking it without paying can count as market harm.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": "fair-use"
+ },
+ {
+  "id": "likelihood-of-confusion",
+  "term": "Likelihood of confusion",
+  "definition": "The core infringement test: are consumers likely to be confused about source, sponsorship, or affiliation?",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "market-dilution",
+  "term": "Market dilution",
+  "definition": "The theory that floods of AI-generated works could compete with and reduce demand for human-authored works.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": "fair-use"
+ },
+ {
+  "id": "market-substitution",
+  "term": "Market substitution",
+  "definition": "When a use gives people what they would otherwise buy or license from the copyright owner. The key concern under factor four.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": "fair-use"
+ },
+ {
+  "id": "merger-doctrine",
+  "term": "Merger doctrine",
+  "definition": "When an idea can be expressed in only one or a few ways, the expression isn't protected, so the idea stays free.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "multidistrict-litigation-mdl",
+  "term": "Multidistrict litigation (MDL)",
+  "definition": "Many similar federal lawsuits consolidated before one judge for pretrial proceedings.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "mutual-assent",
+  "term": "Mutual assent",
+  "definition": "Objective manifestation that both parties agree to the same terms.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": "online-assent"
+ },
+ {
+  "id": "negligence-per-se",
+  "term": "Negligence per se",
+  "definition": "Negligence established by violating a statute meant to protect the plaintiff, here COPPA and the PROTECT Act.",
+  "modules": [
+   "week12"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "original-work-of-authorship",
+  "term": "Original work of authorship",
+  "definition": "A work independently created by an author that shows at least minimal creativity.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": "originality"
+ },
+ {
+  "id": "personal-jurisdiction",
+  "term": "Personal jurisdiction",
+  "definition": "A court's authority over a particular defendant.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": "personal-jurisdiction"
+ },
+ {
+  "id": "procedural-posture",
+  "term": "Procedural posture",
+  "definition": "Where a case stands in the litigation and what the court is being asked to review, such as an appeal from an injunction.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "public-domain",
+  "term": "Public domain",
+  "definition": "Material no one owns through copyright, such as facts, expired works, and U.S. government works like judicial opinions.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "publisher-function",
+  "term": "Publisher function",
+  "definition": "Deciding whether to publish, withdraw, postpone, or alter content. Zeran held that Section 230 bars claims based on these decisions about third-party content.",
+  "modules": [
+   "week04"
+  ],
+  "conceptId": "section-230"
+ },
+ {
+  "id": "purposeful-availment",
+  "term": "Purposeful availment",
+  "definition": "The defendant deliberately created a connection with the forum, as opposed to an accidental or fortuitous one.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": "personal-jurisdiction"
+ },
+ {
+  "id": "reasonably-conspicuous-notice",
+  "term": "Reasonably conspicuous notice",
+  "definition": "Notice of terms that a reasonably prudent user would see and recognize.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": "online-assent"
+ },
+ {
+  "id": "reasoning",
+  "term": "Reasoning",
+  "definition": "The court's explanation for its holding, which shows which facts and principles drove the result.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "red-flag-knowledge",
+  "term": "Red-flag knowledge",
+  "definition": "Awareness of facts that make specific infringement objectively obvious. General awareness that some infringement occurs is not enough.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "dmca-safe-harbor"
+ },
+ {
+  "id": "regurgitation",
+  "term": "Regurgitation",
+  "definition": "A model reproducing protected expression from its training data in its outputs.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "repeat-infringer-policy",
+  "term": "Repeat-infringer policy",
+  "definition": "A policy, adopted and reasonably implemented, for terminating users who repeatedly infringe. Required for § 512 protection.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "dmca-safe-harbor"
+ },
+ {
+  "id": "safe-harbor",
+  "term": "Safe harbor",
+  "definition": "A statutory protection from monetary liability for qualifying online service providers that meet § 512's conditions.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "dmca-safe-harbor"
+ },
+ {
+  "id": "secondary-meaning",
+  "term": "Secondary meaning",
+  "definition": "When consumers have come to associate a descriptive term with a single source.",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "specific-jurisdiction",
+  "term": "Specific jurisdiction",
+  "definition": "Authority arising from the defendant's forum contacts that relate to the particular dispute.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": "personal-jurisdiction"
+ },
+ {
+  "id": "state-action",
+  "term": "State action",
+  "definition": "Conduct by the government (or someone acting for it). The First Amendment generally restricts only state action, not private companies.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "strict-scrutiny",
+  "term": "Strict scrutiny",
+  "definition": "The law must be narrowly tailored to a compelling government interest and be the least restrictive means of serving it.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "substantial-noninfringing-uses",
+  "term": "Substantial noninfringing uses",
+  "definition": "Sony's rule: selling a product isn't contributory infringement if it is capable of substantial lawful uses.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "secondary-liability"
+ },
+ {
+  "id": "substantiation",
+  "term": "Substantiation",
+  "definition": "Having adequate evidence for product claims before making them.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "summary-judgment",
+  "term": "Summary judgment",
+  "definition": "A ruling without trial because there is no genuine dispute of material fact. A party can lose for lack of evidence even on a plausible theory.",
+  "modules": [
+   "week08"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "sweat-of-the-brow",
+  "term": "Sweat of the brow",
+  "definition": "The rejected theory that effort or investment in gathering information earns copyright.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": "originality"
+ },
+ {
+  "id": "technological-assumption",
+  "term": "Technological assumption",
+  "definition": "A belief about how a technology works that a court relies on when applying a legal principle.",
+  "modules": [
+   "week01"
+  ],
+  "conceptId": "p-tech-assumptions"
+ },
+ {
+  "id": "third-party-doctrine",
+  "term": "Third-party doctrine",
+  "definition": "The traditional rule that information voluntarily shared with a third party gets reduced Fourth Amendment protection.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": "digital-search"
+ },
+ {
+  "id": "time-shifting",
+  "term": "Time-shifting",
+  "definition": "Recording a broadcast to watch it later. Sony held private home time-shifting was fair use.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": "fair-use"
+ },
+ {
+  "id": "time-place-or-manner-restriction",
+  "term": "Time, place, or manner restriction",
+  "definition": "A content-neutral rule about when, where, or how speech happens. Valid if narrowly tailored to a significant interest and leaving open ample alternative channels.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "trademark",
+  "term": "Trademark",
+  "definition": "A designation that identifies and distinguishes the source of goods or services.",
+  "modules": [
+   "week09"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "transformative-use",
+  "term": "Transformative use",
+  "definition": "A use that serves a different purpose or function from the original rather than superseding it.",
+  "modules": [
+   "week06"
+  ],
+  "conceptId": "transformative-use"
+ },
+ {
+  "id": "true-threat",
+  "term": "True threat",
+  "definition": "A serious expression of intent to commit unlawful violence against a person or group. The speaker must at least recklessly disregard that it would be seen as threatening.",
+  "modules": [
+   "week03"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "unambiguous-manifestation-of-assent",
+  "term": "Unambiguous manifestation of assent",
+  "definition": "An action a user takes that clearly communicates agreement to the terms.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": "online-assent"
+ },
+ {
+  "id": "unconscionability",
+  "term": "Unconscionability",
+  "definition": "A term so unfair it won't be enforced. California requires both procedural and substantive unconscionability.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "unfairness-ftc",
+  "term": "Unfairness (FTC)",
+  "definition": "A practice causing substantial injury that consumers can't reasonably avoid and that isn't outweighed by benefits.",
+  "modules": [
+   "week11"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "vicarious-infringement",
+  "term": "Vicarious infringement",
+  "definition": "Liability based on the right and ability to supervise infringement plus a direct financial benefit from it, without requiring knowledge.",
+  "modules": [
+   "week07"
+  ],
+  "conceptId": "secondary-liability"
+ },
+ {
+  "id": "viewpoint-discrimination",
+  "term": "Viewpoint discrimination",
+  "definition": "Treating speech differently because of the opinion or perspective it expresses, which is an especially serious form of content discrimination.",
+  "modules": [
+   "week03",
+   "week09"
+  ],
+  "conceptId": "free-speech-scrutiny"
+ },
+ {
+  "id": "waiver-estoppel",
+  "term": "Waiver / estoppel",
+  "definition": "Defenses: intentionally giving up a known right / being barred from enforcing a right after inducing another's reasonable, detrimental reliance.",
+  "modules": [
+   "week10"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "work-made-for-hire",
+  "term": "Work made for hire",
+  "definition": "A work created by an employee within the scope of employment (or certain commissioned works), owned by the employer.",
+  "modules": [
+   "week05"
+  ],
+  "conceptId": null
+ },
+ {
+  "id": "zippo-sliding-scale",
+  "term": "Zippo sliding scale",
+  "definition": "A 1997 framework sorting websites from passive, to interactive, to doing business in the forum.",
+  "modules": [
+   "week02"
+  ],
+  "conceptId": "personal-jurisdiction"
+ }
+]

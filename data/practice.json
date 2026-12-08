@@ -1,0 +1,2498 @@
+[
+ {
+  "conceptIds": [],
+  "id": "week01-q1",
+  "module": "week01",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Under Lessig's framework, a university blocks AI tools on exam computers. Which modality is that?",
+  "options": [
+   {
+    "text": "Law",
+    "correct": false,
+    "feedback": "Law would be a written rule backed by sanctions, such as an academic-integrity policy. Blocking the tools doesn't rely on a rule; it removes the option."
+   },
+   {
+    "text": "Markets",
+    "correct": false,
+    "feedback": "A market constraint works through price, such as charging for a license. Nothing here changes what the tools cost."
+   },
+   {
+    "text": "Norms",
+    "correct": false,
+    "feedback": "Norms are shared expectations enforced socially, such as classmates expecting disclosure of AI use. The block works whether or not anyone shares that expectation."
+   },
+   {
+    "text": "Architecture / code",
+    "correct": true,
+    "feedback": "Correct. Blocking the tools changes what the environment makes possible, which is Lessig's architecture, or code."
+   }
+  ],
+  "explanation": "Blocking the tools changes what the environment makes possible, which is architecture. A written integrity policy would be law, a paid license would be a market, and expectations about disclosure would be norms.",
+  "source": "Week 1 slides 19–20",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week01-q2",
+  "module": "week01",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What is the difference between a holding and the reasoning?",
+  "options": [
+   {
+    "text": "The holding is what the court decided; the reasoning is why it decided that way.",
+    "correct": true,
+    "feedback": "Correct. The holding is the court's decision on the legal question; the reasoning is the explanation that supports it."
+   },
+   {
+    "text": "The holding is the facts; the reasoning is the procedural posture.",
+    "correct": false,
+    "feedback": "The facts and the procedural posture are separate parts of a case. Neither is the holding or the reasoning."
+   },
+   {
+    "text": "The holding is the dissent's view; the reasoning is the majority's.",
+    "correct": false,
+    "feedback": "A dissent is not the holding, and the majority opinion contains both the holding and its reasoning."
+   },
+   {
+    "text": "There is no difference; the terms are interchangeable.",
+    "correct": false,
+    "feedback": "They are different. Reno's holding is that the CDA provisions were unconstitutional; its reasoning explains why."
+   }
+  ],
+  "explanation": "In Reno, the holding is that the CDA provisions violated the First Amendment. The reasoning explains why: the Internet deserved full protection, the law was overbroad and vague, and technology made compliance burdensome.",
+  "source": "Week 1 slides 28, 31",
+  "caseIds": [
+   "reno"
+  ],
+  "statuteIds": [
+   "first-amendment"
+  ]
+ },
+ {
+  "conceptIds": [],
+  "id": "week01-q3",
+  "module": "week01",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which statement best captures the Easterbrook–Lessig disagreement?",
+  "options": [
+   {
+    "text": "Easterbrook thinks technology never matters to law.",
+    "correct": false,
+    "feedback": "Easterbrook doesn't say technology never matters. He argues courts should apply general legal principles to new technology rather than build a separate “law of cyberspace.”"
+   },
+   {
+    "text": "They disagree less about whether technology matters than about how it should matter.",
+    "correct": true,
+    "feedback": "Correct. Both accept that technology matters. They disagree about how: general principles applied to new facts, or recognizing that code itself regulates."
+   },
+   {
+    "text": "Lessig thinks courts should write new rules for every technology.",
+    "correct": false,
+    "feedback": "Lessig doesn't call for new rules for every technology. His point is that architecture regulates alongside law, markets, and norms."
+   },
+   {
+    "text": "They agree completely; the debate is about vocabulary.",
+    "correct": false,
+    "feedback": "The disagreement is substantive. It concerns how law should respond to technology, not just what to call it."
+   }
+  ],
+  "explanation": "Easterbrook says to start from general legal principles; Lessig says technology changes the environment law works in and that code itself regulates. Both accept that technology matters. They differ on how.",
+  "source": "Week 1 slides 15–18",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week01-q4",
+  "module": "week01",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A city passes no new law, but a popular app redesigns its interface so that users cannot share location data without turning on a setting buried three menus deep. Location sharing drops sharply.",
+  "question": "What does this example best illustrate?",
+  "options": [
+   {
+    "text": "Law is the only effective regulator of online behavior.",
+    "correct": false,
+    "feedback": "The example shows the opposite: behavior changed sharply with no new law."
+   },
+   {
+    "text": "Architecture can regulate behavior without any change in law.",
+    "correct": true,
+    "feedback": "Correct. The interface design changed what users could easily do, which is Lessig's point about architecture as a regulator."
+   },
+   {
+    "text": "Markets always override norms.",
+    "correct": false,
+    "feedback": "No market change, such as a price, is involved here, and the example says nothing about norms."
+   },
+   {
+    "text": "Reno v. ACLU applies to app design.",
+    "correct": false,
+    "feedback": "Reno concerned a federal statute restricting online speech. It doesn't govern a private company's interface design."
+   }
+  ],
+  "explanation": "The behavior changed because the design changed, not because of a statute. That is Lessig's point about architecture/code as a regulator.",
+  "source": "Week 1 slides 19–21",
+  "caseIds": [
+   "reno"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week01-q5",
+  "module": "week01",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A student says: “Reno is outdated. Age verification is easy now, so the Court would obviously uphold the CDA today.”",
+  "question": "What is the strongest response based on Week 1?",
+  "options": [
+   {
+    "text": "The student is right: new technology automatically changes the constitutional rule.",
+    "correct": false,
+    "feedback": "New technology can change the facts a rule rests on, but it doesn't automatically change the constitutional rule. The burden on protected speech still has to be analyzed."
+   },
+   {
+    "text": "Reno's holding can never be revisited.",
+    "correct": false,
+    "feedback": "Courts can revisit precedent when its factual premises change. The question is whether they actually have, and what follows."
+   },
+   {
+    "text": "Better verification changes a factual premise, but it adds new burdens such as privacy and loss of anonymity, so the burden on adult speech still has to be analyzed.",
+    "correct": true,
+    "feedback": "Correct. Easier verification changes one factual premise, but it brings new burdens such as privacy costs and loss of anonymity, so the analysis still has to be done."
+   },
+   {
+    "text": "Age verification is irrelevant to the First Amendment.",
+    "correct": false,
+    "feedback": "Age verification is relevant. In Reno, how hard it was to verify age was part of why the law burdened adult speech."
+   }
+  ],
+  "explanation": "Technology can change the facts a rule rests on without deciding the legal question. The court would still ask whether the law burdens more protected speech than necessary.",
+  "source": "Week 1 slides 33–36",
+  "caseIds": [
+   "reno"
+  ],
+  "statuteIds": [
+   "first-amendment"
+  ]
+ },
+ {
+  "conceptIds": [
+   "personal-jurisdiction"
+  ],
+  "id": "week02-q1",
+  "module": "week02",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "In Zippo, what fact did the most work in establishing jurisdiction?",
+  "options": [
+   {
+    "text": "The website could be viewed in Pennsylvania.",
+    "correct": false,
+    "feedback": "Accessibility alone would give every state jurisdiction over every site."
+   },
+   {
+    "text": "About 3,000 paying Pennsylvania subscribers and contracts with Pennsylvania ISPs.",
+    "correct": true,
+    "feedback": "Correct. Deliberate, repeated commercial relationships with residents show purposeful availment."
+   },
+   {
+    "text": "The website had a comment section.",
+    "correct": false,
+    "feedback": "A comment section is interactivity, not a deliberate connection to Pennsylvania."
+   },
+   {
+    "text": "Zippo Dot Com was incorporated in California.",
+    "correct": false,
+    "feedback": "Where Dot Com was incorporated bears on general jurisdiction elsewhere, not specific jurisdiction in Pennsylvania."
+   }
+  ],
+  "explanation": "Accessibility alone would create jurisdiction everywhere. The deliberate, repeated commercial relationships with Pennsylvania residents showed purposeful availment.",
+  "source": "Week 2 slides 10–12",
+  "caseIds": [
+   "zippo"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "personal-jurisdiction"
+  ],
+  "id": "week02-q2",
+  "module": "week02",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which statement is correct?",
+  "options": [
+   {
+    "text": "If a court has jurisdiction, it must apply its own law.",
+    "correct": false,
+    "feedback": "Having jurisdiction doesn't settle whose law applies. Choice of law is a separate question."
+   },
+   {
+    "text": "A court can have jurisdiction without necessarily applying its own law.",
+    "correct": true,
+    "feedback": "Correct. Jurisdiction, choice of law, and enforcement are separate questions, which is part of what makes Yahoo! hard."
+   },
+   {
+    "text": "Choice of law and jurisdiction are the same question.",
+    "correct": false,
+    "feedback": "They are different questions: whether a court can hear the case, and which law governs it."
+   },
+   {
+    "text": "Remedies are limited to the country where the defendant is incorporated.",
+    "correct": false,
+    "feedback": "Nothing limits remedies to the defendant's country of incorporation. Equustek shows a court ordering relief with worldwide effect."
+   }
+  ],
+  "explanation": "Jurisdiction, choice of law, and enforcement are separate questions. Yahoo! is hard precisely because jurisdiction doesn't settle whose substantive law governs.",
+  "source": "Week 2 slide 17",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "personal-jurisdiction"
+  ],
+  "id": "week02-q3",
+  "module": "week02",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "What made the remedy in Google v. Equustek unusual?",
+  "options": [
+   {
+    "text": "It awarded money damages against Datalink.",
+    "correct": false,
+    "feedback": "The order did not award damages. It required Google to de-index sites."
+   },
+   {
+    "text": "It bound a non-party and had worldwide effect.",
+    "correct": true,
+    "feedback": "Correct. Google was not the wrongdoer, and the order applied worldwide."
+   },
+   {
+    "text": "It was issued after a full trial.",
+    "correct": false,
+    "feedback": "It was an interlocutory injunction, issued before trial."
+   },
+   {
+    "text": "It applied only to users in British Columbia.",
+    "correct": false,
+    "feedback": "Its reach was global, which is what made it controversial."
+   }
+  ],
+  "explanation": "Google was not the wrongdoer, and the order required global de-indexing before trial. The dissent stressed both features.",
+  "source": "Week 2 slides 23–25",
+  "caseIds": [
+   "equustek"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "personal-jurisdiction"
+  ],
+  "id": "week02-q4",
+  "module": "week02",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A small Ohio bakery has an informational website listing its hours. A Texas resident reads it once and later sues the bakery in Texas over an unrelated dispute.",
+  "question": "How would the purposeful-availment analysis most likely come out?",
+  "options": [
+   {
+    "text": "Texas has jurisdiction because the site is accessible in Texas.",
+    "correct": false,
+    "feedback": "Accessibility is exactly the theory purposeful availment rejects."
+   },
+   {
+    "text": "Texas likely lacks jurisdiction: a passive site viewed by chance is not a deliberate connection to Texas, and the claim is unrelated to it.",
+    "correct": true,
+    "feedback": "Correct. A passive site read by chance is a fortuitous contact, and the claim doesn't arise from it."
+   },
+   {
+    "text": "Texas has general jurisdiction over every website.",
+    "correct": false,
+    "feedback": "General jurisdiction requires being essentially at home in the forum. No website gets it everywhere."
+   },
+   {
+    "text": "Jurisdiction depends only on whether the site uses cookies.",
+    "correct": false,
+    "feedback": "Cookies are not the test. The question is a deliberate connection to the forum."
+   }
+  ],
+  "explanation": "This is the passive end of Zippo's scale and the “accidental or fortuitous” contact the purposeful-availment requirement excludes.",
+  "source": "Week 2 slides 8–12",
+  "caseIds": [
+   "zippo"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "personal-jurisdiction",
+   "free-speech-scrutiny"
+  ],
+  "id": "week02-q5",
+  "module": "week02",
+  "type": "hypothetical",
+  "open": true,
+  "scenario": "A court orders a search engine to de-index worldwide a blog that criticizes that country's government. The blog is lawful in most other countries.",
+  "question": "Which concern from the readings is strongest here?",
+  "options": [
+   {
+    "text": "The order is ineffective because people use other search engines.",
+    "correct": false,
+    "feedback": "Practical effectiveness is a fair question, but it's not the main concern here. The deeper problem is one country deciding what users everywhere may see."
+   },
+   {
+    "text": "International comity: the order exports one country's speech restrictions to users everywhere.",
+    "correct": true,
+    "feedback": "Correct. Comity is the strongest concern: a global order exports one country's restriction on political speech to places where that speech is lawful."
+   },
+   {
+    "text": "The search engine lacks the technical ability to comply.",
+    "correct": false,
+    "feedback": "Nothing suggests the search engine can't comply. Equustek shows de-indexing is technically feasible; the question is whether it should be ordered."
+   },
+   {
+    "text": "Purposeful availment requires a physical office.",
+    "correct": false,
+    "feedback": "Purposeful availment doesn't require a physical office, and the issue here is the scope of the remedy, not personal jurisdiction."
+   }
+  ],
+  "explanation": "This is the worry behind the Yahoo! conflict and the Equustek dissent: global remedies can let one sovereign decide what the world may see. The concern is sharper for political speech than for stolen intellectual property.",
+  "source": "Week 2 slides 24–26",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week03-q1",
+  "module": "week03",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which law would most likely receive strict scrutiny?",
+  "options": [
+   {
+    "text": "A rule limiting amplified sound in parks after 10 p.m.",
+    "correct": false,
+    "feedback": "A limit on amplified sound after 10 p.m. applies regardless of message. It's a content-neutral time, place, and manner rule, which gets intermediate scrutiny."
+   },
+   {
+    "text": "A law banning online posts that criticize the governor.",
+    "correct": true,
+    "feedback": "Correct. Banning criticism of the governor is content-based and viewpoint-based, so strict scrutiny applies."
+   },
+   {
+    "text": "A ban on all signs on utility poles.",
+    "correct": false,
+    "feedback": "A ban on all signs on utility poles doesn't depend on what the signs say. It's content-neutral and gets intermediate scrutiny."
+   },
+   {
+    "text": "A requirement that ads for a product not be misleading.",
+    "correct": false,
+    "feedback": "Misleading commercial speech gets little or no First Amendment protection, so a rule against misleading ads doesn't trigger strict scrutiny."
+   }
+  ],
+  "explanation": "A ban on criticizing the governor is content-based and viewpoint-based. Strict scrutiny applies, and the law would almost certainly fail.",
+  "source": "Freedom of Speech: An Overview, pp. 5–6",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week03-q2",
+  "module": "week03",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What is the main difference between strict and intermediate scrutiny on tailoring?",
+  "options": [
+   {
+    "text": "Only strict scrutiny requires the least restrictive means.",
+    "correct": true,
+    "feedback": "Correct. Both tests require narrow tailoring, but only strict scrutiny demands the least restrictive means."
+   },
+   {
+    "text": "Only intermediate scrutiny requires narrow tailoring.",
+    "correct": false,
+    "feedback": "Both tests require narrow tailoring. Strict scrutiny goes further and requires the least restrictive means."
+   },
+   {
+    "text": "Neither requires any tailoring.",
+    "correct": false,
+    "feedback": "Both tests require tailoring; they differ in how tight the fit must be."
+   },
+   {
+    "text": "Intermediate scrutiny requires a compelling interest.",
+    "correct": false,
+    "feedback": "A compelling interest is the strict-scrutiny standard. Intermediate scrutiny asks for a significant or important interest."
+   }
+  ],
+  "explanation": "Both require narrow tailoring, but under intermediate scrutiny the law “need not be the least restrictive or least intrusive means.”",
+  "source": "Freedom of Speech: An Overview, pp. 6–8",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week03-q3",
+  "module": "week03",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "According to the Categories of Speech reading, how has the Supreme Court treated proposals to add new unprotected categories?",
+  "options": [
+   {
+    "text": "It has readily added categories such as violent video games.",
+    "correct": false,
+    "feedback": "The Court declined to treat violent video games as a new unprotected category."
+   },
+   {
+    "text": "It has been reluctant to expand the list, declining to add violent entertainment or depictions of animal cruelty.",
+    "correct": true,
+    "feedback": "Correct. The Court has narrowed the existing categories and refused to add new ones such as violent entertainment and depictions of animal cruelty."
+   },
+   {
+    "text": "It abolished all unprotected categories in 2024.",
+    "correct": false,
+    "feedback": "The unprotected categories, such as true threats, incitement, and obscenity, still exist."
+   },
+   {
+    "text": "It lets states create categories freely.",
+    "correct": false,
+    "feedback": "States can't create new unprotected categories. The Court has rejected attempts to expand the list."
+   }
+  ],
+  "explanation": "The Court has narrowed the existing categories over time and declined to recognize new ones.",
+  "source": "The First Amendment: Categories of Speech, p. 2",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week03-q4",
+  "module": "week03",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A social media company removes a user's post for violating its hate-speech policy. The user sues, claiming a First Amendment violation.",
+  "question": "What is the biggest obstacle to the user's claim?",
+  "options": [
+   {
+    "text": "Hate speech is an unprotected category.",
+    "correct": false,
+    "feedback": "Hate speech isn't, as such, an unprotected category. And even if it were, the bigger obstacle is that a private company did the removing."
+   },
+   {
+    "text": "The company is a private actor, so there is generally no state action.",
+    "correct": true,
+    "feedback": "Correct. The First Amendment generally restrains the government, not private companies, so there's no state action to challenge."
+   },
+   {
+    "text": "The post was commercial speech.",
+    "correct": false,
+    "feedback": "Nothing suggests the post was commercial speech, and that wouldn't solve the state-action problem anyway."
+   },
+   {
+    "text": "Strict scrutiny always favors platforms.",
+    "correct": false,
+    "feedback": "Strict scrutiny is a standard for reviewing government restrictions. It doesn't apply to a private company's moderation decisions."
+   }
+  ],
+  "explanation": "The First Amendment generally constrains the government, not private companies. (Hate speech is not, as such, an unprotected category; that is a separate point.)",
+  "source": "Freedom of Speech: An Overview, pp. 1–2",
+  "caseIds": [],
+  "statuteIds": [
+   "first-amendment"
+  ]
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week03-q5",
+  "module": "week03",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "During a heated online argument, a user posts: “Someone should do something about people like you.” Prosecutors charge the user under a true-threats statute.",
+  "question": "What must the government show for the post to be an unprotected true threat?",
+  "options": [
+   {
+    "text": "Only that the recipient felt afraid.",
+    "correct": false,
+    "feedback": "The recipient's fear isn't enough. The government must also show the speaker's own mental state: at least recklessness about how the statement would be taken."
+   },
+   {
+    "text": "That the speaker meant to communicate a serious intent to commit unlawful violence, and at least recklessly disregarded that it would be seen as threatening.",
+    "correct": true,
+    "feedback": "Correct. A true threat communicates a serious intent to commit unlawful violence, and the speaker must at least recklessly disregard that it would be seen as threatening."
+   },
+   {
+    "text": "That the post was false.",
+    "correct": false,
+    "feedback": "Falsity isn't an element of a true threat. The question is whether the statement communicates a serious threat of violence."
+   },
+   {
+    "text": "Nothing: all online insults are fighting words.",
+    "correct": false,
+    "feedback": "Fighting words are a narrow category of face-to-face provocation. Online insults aren't automatically fighting words or true threats."
+   }
+  ],
+  "explanation": "True threats are distinguished from hyperbole, and the government must prove the speaker at least recklessly disregarded the threatening nature of the statement. The vague wording here makes that hard.",
+  "source": "The First Amendment: Categories of Speech, p. 2",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [],
+  "id": "week04-q1",
+  "module": "week04",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which statement is most likely to support a defamation claim?",
+  "options": [
+   {
+    "text": "“This café has the worst coffee in town.”",
+    "correct": false,
+    "feedback": "“Worst coffee in town” is opinion that can't be proven true or false."
+   },
+   {
+    "text": "“The café owner steals tips from employees.”",
+    "correct": true,
+    "feedback": "Correct. Stealing tips is a factual claim that can be proven false and harms the owner's reputation."
+   },
+   {
+    "text": "“I didn't enjoy my meal.”",
+    "correct": false,
+    "feedback": "A personal reaction to a meal is opinion, not a statement of fact."
+   },
+   {
+    "text": "“The café's décor is ugly.”",
+    "correct": false,
+    "feedback": "Calling décor ugly is a matter of taste, not a provable fact."
+   }
+  ],
+  "explanation": "Only the tip-stealing claim asserts a fact that can be proven true or false and harms reputation. The others are opinion.",
+  "source": "Week 4 slides 7–8",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week04-q2",
+  "module": "week04",
+  "type": "misconception",
+  "open": false,
+  "scenario": null,
+  "question": "Under Section 230, who can still be held liable for a defamatory post?",
+  "options": [
+   {
+    "text": "No one; Section 230 protects all online speech.",
+    "correct": false,
+    "feedback": "Section 230 shields intermediaries, not speech. Unlawful content stays unlawful."
+   },
+   {
+    "text": "The user who created the post.",
+    "correct": true,
+    "feedback": "Correct. The person who created the content remains liable."
+   },
+   {
+    "text": "Only the platform.",
+    "correct": false,
+    "feedback": "It's the reverse: the platform is shielded, and the creator is not."
+   },
+   {
+    "text": "Only the government.",
+    "correct": false,
+    "feedback": "The government isn't the party responsible for a user's post."
+   }
+  ],
+  "explanation": "Section 230 protects intermediaries from being treated as the publisher of others' content. The original speaker remains liable.",
+  "source": "Week 4 slide 21",
+  "caseIds": [],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week04-q3",
+  "module": "week04",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "What did the Third Circuit hold in Anderson v. TikTok?",
+  "options": [
+   {
+    "text": "Section 230 bars every claim against TikTok.",
+    "correct": false,
+    "feedback": "The court held some claims were not barred."
+   },
+   {
+    "text": "TikTok's algorithmic recommendations were its own expressive activity, so Section 230 did not bar claims based on them.",
+    "correct": true,
+    "feedback": "Correct. The algorithm's curation was treated as TikTok's own expressive activity."
+   },
+   {
+    "text": "The Blackout Challenge videos were unprotected incitement.",
+    "correct": false,
+    "feedback": "The court did not classify the videos as incitement."
+   },
+   {
+    "text": "TikTok was liable for wrongful death.",
+    "correct": false,
+    "feedback": "The court decided only the § 230 question and remanded. Liability was not decided."
+   }
+  ],
+  "explanation": "The court decided only that Section 230 did not preempt those claims and sent the case back. It did not decide that TikTok was ultimately liable.",
+  "source": "Anderson v. TikTok (supplied edited opinion), pp. 1, 6",
+  "caseIds": [
+   "anderson"
+  ],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week04-q4",
+  "module": "week04",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A restaurant owner repeatedly reports a false post to a platform, which leaves it up for weeks. The owner sues the platform for negligently failing to remove it.",
+  "question": "Under Zeran, what is the likely result?",
+  "options": [
+   {
+    "text": "The claim proceeds because the platform had notice.",
+    "correct": false,
+    "feedback": "Zeran held that notice doesn't change the analysis."
+   },
+   {
+    "text": "The claim is barred because it treats the platform as the publisher of third-party content.",
+    "correct": true,
+    "feedback": "Correct. Deciding whether to remove third-party content is a publisher's function."
+   },
+   {
+    "text": "The claim succeeds only if the owner is a public official.",
+    "correct": false,
+    "feedback": "Public-official status matters for actual malice in defamation, not § 230."
+   },
+   {
+    "text": "Section 230 does not apply to restaurants.",
+    "correct": false,
+    "feedback": "Section 230 doesn't depend on who the plaintiff is."
+   }
+  ],
+  "explanation": "This is Zeran's fact pattern: notice doesn't change that the claim targets a publisher's decision not to remove someone else's content.",
+  "source": "Week 4 slides 3, 16–18",
+  "caseIds": [
+   "zeran"
+  ],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week04-q5",
+  "module": "week04",
+  "type": "hypothetical",
+  "open": true,
+  "scenario": "Now suppose the same platform's algorithm actively pushed the false post into the feeds of thousands of local users who never searched for it.",
+  "question": "How might Anderson change the analysis?",
+  "options": [
+   {
+    "text": "It makes no difference; hosting and recommending are identical.",
+    "correct": false,
+    "feedback": "Anderson treats recommendations differently from hosting."
+   },
+   {
+    "text": "A court following Anderson might treat the targeted recommendations as the platform's own conduct, outside Section 230, though the owner would still have to win on the state-law claim.",
+    "correct": true,
+    "feedback": "This is the strongest answer, but Anderson binds only the Third Circuit and only removes a defense."
+   },
+   {
+    "text": "The platform automatically becomes liable for defamation.",
+    "correct": false,
+    "feedback": "Losing § 230 protection doesn't establish liability. The plaintiff must still prove defamation."
+   },
+   {
+    "text": "The user who posted is no longer liable.",
+    "correct": false,
+    "feedback": "Nothing about the platform's conduct changes the poster's liability."
+   }
+  ],
+  "explanation": "Anderson moves recommendations outside Section 230 in the Third Circuit, but that only removes a defense. The plaintiff still has to prove the elements of the underlying claim. Other courts draw the line differently.",
+  "source": "Week 4 slides 23–27",
+  "caseIds": [
+   "anderson"
+  ],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [
+   "originality",
+   "human-authorship"
+  ],
+  "id": "week05-q1",
+  "module": "week05",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which item is most clearly protected by copyright?",
+  "options": [
+   {
+    "text": "The idea for a novel about time travel",
+    "correct": false,
+    "feedback": "Ideas aren't protected under § 102(b). Only a particular expression of the idea, such as the novel's text, could be."
+   },
+   {
+    "text": "A mathematical equation",
+    "correct": false,
+    "feedback": "Equations are discoveries or methods, which § 102(b) excludes from protection."
+   },
+   {
+    "text": "A photograph composed with deliberate lighting and pose",
+    "correct": true,
+    "feedback": "Correct. Choosing the lighting and pose reflects original creative choices, as in Burrow-Giles."
+   },
+   {
+    "text": "A list of every restaurant in Ann Arbor, alphabetically",
+    "correct": false,
+    "feedback": "A complete alphabetical list involves no creative selection or arrangement, like the white pages in Feist."
+   }
+  ],
+  "explanation": "Ideas and equations are unprotectable under § 102(b), and an alphabetical list of all restaurants is like Feist's white pages. A composed photo reflects creative choices, as in Burrow-Giles.",
+  "source": "Week 5 slides 4, 12, 21",
+  "caseIds": [
+   "burrow-giles",
+   "feist"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "originality"
+  ],
+  "id": "week05-q2",
+  "module": "week05",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "Why didn't Rural automatically win, even though Feist copied the fictitious listings?",
+  "options": [
+   {
+    "text": "Copying is never infringement.",
+    "correct": false,
+    "feedback": "Copying can be infringement when protected expression is copied."
+   },
+   {
+    "text": "Infringement requires copying protected material, and the facts Feist copied weren't protected.",
+    "correct": true,
+    "feedback": "Correct. Feist copied only unprotected facts."
+   },
+   {
+    "text": "Rural failed to register its copyright.",
+    "correct": false,
+    "feedback": "Registration was not the issue in Feist."
+   },
+   {
+    "text": "Feist's use was fair use.",
+    "correct": false,
+    "feedback": "Feist was decided on copyrightability, not fair use."
+   }
+  ],
+  "explanation": "Copying ≠ infringement. The question is what was copied, and here it was only unprotected facts.",
+  "source": "Week 5 slides 32–33",
+  "caseIds": [
+   "feist"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "originality",
+   "human-authorship"
+  ],
+  "id": "week05-q3",
+  "module": "week05",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What did Burrow-Giles leave open?",
+  "options": [
+   {
+    "text": "Whether photographs can ever be copyrighted",
+    "correct": false,
+    "feedback": "The Court held Sarony's photograph was protected, so it settled that photographs can be copyrighted."
+   },
+   {
+    "text": "Whether an ordinary photograph made through a merely mechanical process would be protected",
+    "correct": true,
+    "feedback": "Correct. The Court relied on Sarony's specific creative choices and didn't decide whether an ordinary, mechanical photograph would qualify."
+   },
+   {
+    "text": "Whether Congress can protect books",
+    "correct": false,
+    "feedback": "Congress's power to protect books wasn't in question."
+   },
+   {
+    "text": "Whether Oscar Wilde owned the photograph",
+    "correct": false,
+    "feedback": "Wilde was the subject of the photograph, not a party claiming ownership. The case was about whether Sarony's photograph was protectable."
+   }
+  ],
+  "explanation": "The Court relied on Sarony's specific creative choices and declined to decide the ordinary-snapshot case.",
+  "source": "Week 5 slides 20, 23–25",
+  "caseIds": [
+   "burrow-giles"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "human-authorship",
+   "originality"
+  ],
+  "id": "week05-q4",
+  "module": "week05",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A fixed traffic camera automatically takes a photo every 30 seconds with no human choosing the moment, angle, or framing.",
+  "question": "Under the Burrow-Giles reasoning, what is the strongest argument about authorship?",
+  "options": [
+   {
+    "text": "The camera owner is clearly the author because they own the equipment.",
+    "correct": false,
+    "feedback": "Owning equipment isn't authorship. Burrow-Giles looked at creative choices."
+   },
+   {
+    "text": "Authorship is doubtful because no human made creative choices shaping each image.",
+    "correct": true,
+    "feedback": "Correct. No human chose the moment, angle, or framing."
+   },
+   {
+    "text": "Every photograph is automatically copyrighted.",
+    "correct": false,
+    "feedback": "Copyright requires originality, not just a photo."
+   },
+   {
+    "text": "The city owns it as a work for hire, so authorship doesn't matter.",
+    "correct": false,
+    "feedback": "Work-for-hire decides ownership only if there is an author to begin with."
+   }
+  ],
+  "explanation": "Burrow-Giles ties authorship to human creative control over the expression. Owning a machine isn't authorship, and an automatic process with no expressive choices is the case the Court left open.",
+  "source": "Week 5 slide 25",
+  "caseIds": [
+   "burrow-giles"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "originality",
+   "online-assent"
+  ],
+  "id": "week05-q5",
+  "module": "week05",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A startup spends $5 million verifying the hours and prices of every gas station in Michigan and publishes them in a plain sortable table. A rival scrapes and republishes the data.",
+  "question": "Can the startup stop the rival with copyright?",
+  "options": [
+   {
+    "text": "Yes, because of the large investment.",
+    "correct": false,
+    "feedback": "Feist rejected sweat of the brow. Investment isn't creativity."
+   },
+   {
+    "text": "Probably not: the data are facts, and a plain table likely lacks creative selection or arrangement.",
+    "correct": true,
+    "feedback": "Correct. Facts in a plain table lack creative selection or arrangement."
+   },
+   {
+    "text": "Yes, because the rival copied without permission.",
+    "correct": false,
+    "feedback": "Copying without permission is infringement only if protected expression was copied."
+   },
+   {
+    "text": "No, because databases can never have copyright.",
+    "correct": false,
+    "feedback": "Databases can be protected when selection or arrangement is creative."
+   }
+  ],
+  "explanation": "Feist rejects sweat of the brow. Databases can be protected when selection or arrangement is creative, but listing everything in a plain table isn't. The startup might turn to contracts or other law (see Week 10).",
+  "source": "Week 5 slides 39–41, 49",
+  "caseIds": [
+   "feist"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use"
+  ],
+  "id": "week06-q1",
+  "module": "week06",
+  "type": "knowledge",
+  "open": false,
+  "scenario": "A court asks whether the defendant's copies could substitute for the original and deprive the owner of revenue, including licensing revenue.",
+  "question": "Which fair-use factor is the court applying?",
+  "options": [
+   {
+    "text": "Factor 1: purpose and character",
+    "correct": false,
+    "feedback": "Factor 1 asks why the work was used and whether that purpose is new. Lost revenue is a market question."
+   },
+   {
+    "text": "Factor 2: nature of the work",
+    "correct": false,
+    "feedback": "Factor 2 looks at the original work itself, not its market."
+   },
+   {
+    "text": "Factor 3: amount used",
+    "correct": false,
+    "feedback": "Amount often affects substitution, but lost revenue belongs to a different factor."
+   },
+   {
+    "text": "Factor 4: market effect",
+    "correct": true,
+    "feedback": "Correct. Factor 4 asks whether the use harms the market for the original, including licensing markets."
+   }
+  ],
+  "explanation": "Factor 4 covers market substitution, including licensing markets the owner could exploit.",
+  "source": "17 U.S.C. § 107; Week 6 slides 7–9",
+  "caseIds": [],
+  "statuteIds": [
+   "usc17-107"
+  ]
+ },
+ {
+  "conceptIds": [
+   "fair-use",
+   "transformative-use"
+  ],
+  "id": "week06-q2",
+  "module": "week06",
+  "type": "compare",
+  "open": false,
+  "scenario": "Google Books and TVEyes both copied complete works to make them searchable.",
+  "question": "Why did the Second Circuit reach different results?",
+  "options": [
+   {
+    "text": "TVEyes was commercial and Google was not.",
+    "correct": false,
+    "feedback": "Both were commercial. Google's profit motive didn't outweigh its highly transformative purpose."
+   },
+   {
+    "text": "Google's snippets couldn't replace the books, while TVEyes's clips gave users much of what they wanted.",
+    "correct": true,
+    "feedback": "Correct. What users received drove both factor 3 and factor 4."
+   },
+   {
+    "text": "Books are factual and news broadcasts are creative.",
+    "correct": false,
+    "feedback": "Factor 2 played little role in either case."
+   },
+   {
+    "text": "TVEyes copied more material than Google.",
+    "correct": false,
+    "feedback": "Both copied entire works. The amount copied behind the scenes wasn't the difference."
+   }
+  ],
+  "explanation": "The difference was what users could access, which affected both amount and market substitution.",
+  "source": "Week 6 slides 25–41",
+  "caseIds": [
+   "equustek",
+   "google-books",
+   "tveyes"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use"
+  ],
+  "id": "week06-q3",
+  "module": "week06",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "NewsVault switches from returning brief text snippets (Version A) to letting subscribers watch ten-minute clips (Version B).",
+  "question": "Which factor asks whether viewers might use the clips in place of licensed access?",
+  "options": [
+   {
+    "text": "Factor 1: purpose and character",
+    "correct": false,
+    "feedback": "The search purpose is the same in both versions."
+   },
+   {
+    "text": "Factor 2: nature of the work",
+    "correct": false,
+    "feedback": "The broadcasts are the same in both versions."
+   },
+   {
+    "text": "Factor 3: amount used",
+    "correct": false,
+    "feedback": "Close, because clip length matters to factor 3. But replacing licensed access is a different factor."
+   },
+   {
+    "text": "Factor 4: market effect",
+    "correct": true,
+    "feedback": "Correct. Clip length also matters to factor 3, which considers amount in relation to purpose."
+   }
+  ],
+  "explanation": "Substituting for licensed access is market harm under factor 4. Clip length also feeds factor 3.",
+  "source": "Original hypothetical based on the Week 6 small-group activity",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use"
+  ],
+  "id": "week06-q4",
+  "module": "week06",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A startup lets people resell e-books they bought. Its app moves the file to the buyer's device and deletes the seller's copy.",
+  "question": "Under ReDigi, what is the main legal problem?",
+  "options": [
+   {
+    "text": "E-books aren't copyrighted.",
+    "correct": false,
+    "feedback": "E-books are copyrighted literary works. The question is whether resale is allowed, not whether copyright exists."
+   },
+   {
+    "text": "The transfer creates a new copy, which first sale doesn't cover, and resold copies compete with new sales.",
+    "correct": true,
+    "feedback": "Correct. First sale covers disposing of a particular copy, not making a new one. A digital transfer reproduces the work, and resold copies compete with new sales."
+   },
+   {
+    "text": "Deleting the seller's copy is itself infringement.",
+    "correct": false,
+    "feedback": "Deleting the seller's copy isn't the problem. The problem is that the transfer creates a new copy, which deletion doesn't undo."
+   },
+   {
+    "text": "Reselling anything is illegal.",
+    "correct": false,
+    "feedback": "Reselling a lawfully owned physical copy is allowed under first sale. The issue is specific to reproducing digital files."
+   }
+  ],
+  "explanation": "First sale protects disposing of a particular copy, not reproducing it. Digital transfer reproduces the work, and the resold copy substitutes for an authorized one.",
+  "source": "Week 6 slides 47–51",
+  "caseIds": [
+   "redigi"
+  ],
+  "statuteIds": [
+   "usc17-109"
+  ]
+ },
+ {
+  "conceptIds": [
+   "fair-use"
+  ],
+  "id": "week06-q5",
+  "module": "week06",
+  "type": "misconception",
+  "open": false,
+  "scenario": null,
+  "question": "Which statement does the Week 6 material support?",
+  "options": [
+   {
+    "text": "Commercial uses can never be fair.",
+    "correct": false,
+    "feedback": "Commercial purpose weighs against fair use but doesn't decide it. Google Books and Corellium involved commercial companies and still won."
+   },
+   {
+    "text": "Copying an entire work always defeats fair use.",
+    "correct": false,
+    "feedback": "Copying a whole work can be fair. Sony, Google Books, and Corellium all involved complete copies."
+   },
+   {
+    "text": "A useful new technology is automatically fair use.",
+    "correct": false,
+    "feedback": "Usefulness isn't enough. TVEyes and ReDigi involved useful technologies and still lost."
+   },
+   {
+    "text": "Copying an entire work can be fair when the purpose requires it and the use doesn't substitute for the original.",
+    "correct": true,
+    "feedback": "Correct. Whole copies were fair in Sony, Google Books, and Corellium because the purpose required them and the use didn't substitute for the original."
+   }
+  ],
+  "explanation": "Sony, Google Books, and Corellium all copied whole works and won. TVEyes and ReDigi show useful technologies can still lose.",
+  "source": "Week 6 slide 52",
+  "caseIds": [
+   "equustek",
+   "sony",
+   "google-books",
+   "tveyes",
+   "corellium",
+   "redigi"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "secondary-liability"
+  ],
+  "id": "week07-q1",
+  "module": "week07",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which element is required for vicarious but NOT contributory liability?",
+  "options": [
+   {
+    "text": "Knowledge of the infringement",
+    "correct": false,
+    "feedback": "Knowledge is associated with contributory liability, not vicarious."
+   },
+   {
+    "text": "A direct financial benefit from the infringement",
+    "correct": true,
+    "feedback": "Correct. Vicarious liability needs supervision plus a direct financial benefit."
+   },
+   {
+    "text": "Material contribution",
+    "correct": false,
+    "feedback": "Material contribution is a contributory-liability idea."
+   },
+   {
+    "text": "Intent to induce",
+    "correct": false,
+    "feedback": "Intent to induce is the Grokster theory of contributory liability."
+   }
+  ],
+  "explanation": "Vicarious liability requires supervision plus direct financial benefit. Knowledge belongs to contributory liability.",
+  "source": "Week 7 slide 4",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "secondary-liability"
+  ],
+  "id": "week07-q2",
+  "module": "week07",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What evidence was most important to inducement in Grokster?",
+  "options": [
+   {
+    "text": "The software could be used to share files.",
+    "correct": false,
+    "feedback": "That the software could share files wasn't enough. Under Sony, a product capable of substantial lawful uses doesn't by itself make the distributor liable."
+   },
+   {
+    "text": "Efforts to attract former Napster users and promote infringing use.",
+    "correct": true,
+    "feedback": "Correct. Efforts to attract former Napster users and promote infringing use showed intent, which is what inducement requires."
+   },
+   {
+    "text": "That the software was free.",
+    "correct": false,
+    "feedback": "Giving software away for free doesn't show intent to encourage infringement."
+   },
+   {
+    "text": "That the network was decentralized.",
+    "correct": false,
+    "feedback": "Decentralization didn't save the defendants, but it isn't evidence of intent either. The promotional efforts were."
+   }
+  ],
+  "explanation": "Promotional efforts showed intent. Failing to filter and ad revenue were supporting evidence only.",
+  "source": "Week 7 slide 13",
+  "caseIds": [
+   "grokster",
+   "napster"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "secondary-liability",
+   "dmca-safe-harbor"
+  ],
+  "id": "week07-q3",
+  "module": "week07",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "Provider B advertises its internet service as “the easiest way to download new movies without paying.”",
+  "question": "Under Cox, why might Provider B face contributory liability when Cox didn't?",
+  "options": [
+   {
+    "text": "Because Provider B received more notices.",
+    "correct": false,
+    "feedback": "Notices show knowledge, and Cox held that knowledge alone doesn't establish contributory liability. More notices wouldn't change that."
+   },
+   {
+    "text": "Because the advertising shows intent to encourage infringement, which is inducement.",
+    "correct": true,
+    "feedback": "Correct. Advertising the service as a way to get movies without paying shows intent to encourage infringement, which is inducement."
+   },
+   {
+    "text": "Because all ISPs are liable after Cox.",
+    "correct": false,
+    "feedback": "Cox didn't make all ISPs liable. It made it harder to hold a provider liable based only on knowledge."
+   },
+   {
+    "text": "Because Provider B lacks a repeat-infringer policy.",
+    "correct": false,
+    "feedback": "A repeat-infringer policy is a condition of the § 512 safe harbor. Lacking one doesn't by itself establish contributory liability under Cox."
+   }
+  ],
+  "explanation": "Cox identified inducement and tailored services as the two ways to show intent. Advertising for infringement is inducement.",
+  "source": "Week 7 slides 24, 26",
+  "caseIds": [
+   "cox"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "dmca-safe-harbor"
+  ],
+  "id": "week07-q4",
+  "module": "week07",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A platform knows, in general, that some users upload pirated music, but it has never been notified of a specific video.",
+  "question": "Does that general awareness disqualify it from § 512(c)?",
+  "options": [
+   {
+    "text": "Yes; any knowledge of infringement disqualifies it.",
+    "correct": false,
+    "feedback": "General awareness isn't enough. Actual and red-flag knowledge concern specific infringing material."
+   },
+   {
+    "text": "Generally no; disqualifying knowledge must concern specific infringing material.",
+    "correct": true,
+    "feedback": "Correct. Disqualifying knowledge must concern specific infringement, and § 512(m) doesn't require platforms to monitor uploads."
+   },
+   {
+    "text": "Yes, unless it reviews every upload.",
+    "correct": false,
+    "feedback": "§ 512(m) says safe-harbor protection doesn't depend on monitoring the service."
+   },
+   {
+    "text": "No, because § 512 protects all platforms regardless of conduct.",
+    "correct": false,
+    "feedback": "Protection isn't automatic. Platforms must still meet conditions such as responding to notices and having a repeat-infringer policy."
+   }
+  ],
+  "explanation": "Actual and red-flag knowledge concern specific infringement, and § 512(m) doesn't require monitoring. Platforms must still meet the other conditions.",
+  "source": "Week 7 slides 28–31",
+  "caseIds": [],
+  "statuteIds": [
+   "usc17-512"
+  ]
+ },
+ {
+  "conceptIds": [
+   "secondary-liability"
+  ],
+  "id": "week07-q5",
+  "module": "week07",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "How did the Supreme Court treat Sony in Grokster?",
+  "options": [
+   {
+    "text": "It overruled Sony.",
+    "correct": false,
+    "feedback": "Grokster expressly declined to overrule Sony."
+   },
+   {
+    "text": "It left Sony in place and added a separate inducement basis for liability.",
+    "correct": true,
+    "feedback": "Correct. Sony protects multipurpose products; inducement is a separate theory."
+   },
+   {
+    "text": "It extended Sony to protect any software with some lawful use.",
+    "correct": false,
+    "feedback": "Grokster narrowed reliance on Sony where a provider purposefully encourages infringement."
+   },
+   {
+    "text": "It applied Sony and found no liability.",
+    "correct": false,
+    "feedback": "The Court vacated the judgment for Grokster and StreamCast."
+   }
+  ],
+  "explanation": "Sony limits liability based on a product's capabilities. Grokster reaches a provider's purposeful encouragement.",
+  "source": "Week 7 slides 12, 14",
+  "caseIds": [
+   "sony",
+   "grokster"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "human-authorship"
+  ],
+  "id": "week08-q1",
+  "module": "week08",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "Which question did Thaler v. Perlmutter decide?",
+  "options": [
+   {
+    "text": "Whether AI training is fair use",
+    "correct": false,
+    "feedback": "Training questions were decided in Bartz and Kadrey, not Thaler."
+   },
+   {
+    "text": "Whether copyright requires human authorship",
+    "correct": true,
+    "feedback": "Correct. Thaler addressed authorship only."
+   },
+   {
+    "text": "How much prompting makes an AI image protectable",
+    "correct": false,
+    "feedback": "Thaler expressly left AI-assisted works open."
+   },
+   {
+    "text": "Whether AI outputs can infringe",
+    "correct": false,
+    "feedback": "Output infringement wasn't before the court."
+   }
+  ],
+  "explanation": "Thaler addressed authorship only, holding that the Act requires a human author. It left AI-assisted works open.",
+  "source": "Week 8 slides 3, 7",
+  "caseIds": [
+   "thaler"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use",
+   "transformative-use"
+  ],
+  "id": "week08-q2",
+  "module": "week08",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "In Bartz, why didn't the fair-use ruling on training cover the pirated books?",
+  "options": [
+   {
+    "text": "Pirated books aren't copyrighted.",
+    "correct": false,
+    "feedback": "Pirated copies of copyrighted books are still copyrighted."
+   },
+   {
+    "text": "The court analyzed each act of copying separately, and building a permanent library from pirated copies wasn't justified by training.",
+    "correct": true,
+    "feedback": "Correct. Each use was analyzed separately, and the pirated library was not justified by training."
+   },
+   {
+    "text": "Training was not fair use.",
+    "correct": false,
+    "feedback": "The court held training was fair use."
+   },
+   {
+    "text": "Anthropic never used the pirated books.",
+    "correct": false,
+    "feedback": "The court found Anthropic did keep pirated copies in a central library."
+   }
+  ],
+  "explanation": "A transformative purpose for one use doesn't justify every related act of copying.",
+  "source": "Week 8 slides 28, 30",
+  "caseIds": [
+   "bartz"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use"
+  ],
+  "id": "week08-q3",
+  "module": "week08",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "Which theory of market harm did Kadrey treat as potentially powerful but unsupported by evidence?",
+  "options": [
+   {
+    "text": "Regurgitation",
+    "correct": false,
+    "feedback": "Regurgitation was not the theory the court found potentially powerful."
+   },
+   {
+    "text": "Lost training licenses",
+    "correct": false,
+    "feedback": "Lost training licenses were rejected as a cognizable market."
+   },
+   {
+    "text": "Market dilution",
+    "correct": true,
+    "feedback": "Correct. Dilution could matter, but the plaintiffs offered no meaningful evidence."
+   },
+   {
+    "text": "Loss of attribution",
+    "correct": false,
+    "feedback": "Attribution wasn't part of the market-harm analysis."
+   }
+  ],
+  "explanation": "The court recognized dilution as potentially significant, but plaintiffs offered no meaningful evidence of it.",
+  "source": "Week 8 slides 32–33",
+  "caseIds": [
+   "kadrey"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "fair-use",
+   "transformative-use"
+  ],
+  "id": "week08-q4",
+  "module": "week08",
+  "type": "hypothetical",
+  "open": true,
+  "scenario": "An AI company trains a model only on a publisher's copyrighted legal headnotes to launch a competing legal research service.",
+  "question": "Which case's reasoning is most persuasive here?",
+  "options": [
+   {
+    "text": "Bartz, because all AI training is fair use.",
+    "correct": false,
+    "feedback": "Bartz didn't hold that all AI training is fair use. The analysis still depends on purpose, market effect, and how the material was obtained."
+   },
+   {
+    "text": "ROSS, because the use serves a substantially similar purpose and competes in the same market.",
+    "correct": true,
+    "feedback": "Correct. Training on headnotes to build a competing legal research service serves a similar purpose in the same market, as in ROSS."
+   },
+   {
+    "text": "Thaler, because the outputs lack human authorship.",
+    "correct": false,
+    "feedback": "Thaler concerns whether AI outputs can be copyrighted, not whether training on someone else's work is infringement."
+   },
+   {
+    "text": "Kadrey, because plaintiffs always lack market evidence.",
+    "correct": false,
+    "feedback": "Kadrey turned on the evidence in that case. It doesn't hold that plaintiffs always lack market evidence."
+   }
+  ],
+  "explanation": "The purpose and the market relationship, not the technology, decide the analysis. Competing headnote-based research looks like ROSS.",
+  "source": "Week 8 slide 29",
+  "caseIds": [
+   "thaler",
+   "ross",
+   "bartz",
+   "kadrey"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "human-authorship"
+  ],
+  "id": "week08-q5",
+  "module": "week08",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A user prompts an image model with a single sentence and posts the first result, claiming copyright.",
+  "question": "What is the strongest objection?",
+  "options": [
+   {
+    "text": "AI images always infringe.",
+    "correct": false,
+    "feedback": "Whether the image infringes someone else's work is a separate question from whether the user owns a copyright in it."
+   },
+   {
+    "text": "The expressive elements came from the AI, not the user, so the human-authorship requirement likely isn't met.",
+    "correct": true,
+    "feedback": "Correct. A one-sentence prompt gives instructions the system interprets, so the expressive elements weren't determined by a human."
+   },
+   {
+    "text": "Images can never be copyrighted.",
+    "correct": false,
+    "feedback": "Images can be copyrighted when a human determines their expressive elements, as in Burrow-Giles."
+   },
+   {
+    "text": "The user didn't register the work.",
+    "correct": false,
+    "feedback": "Registration matters for suing over U.S. works, but it doesn't create or decide authorship. The deeper problem is the lack of human authorship."
+   }
+  ],
+  "explanation": "A short prompt supplies instructions the system interprets. Protection depends on human-determined expression.",
+  "source": "Week 8 slides 11–12",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [],
+  "id": "week09-q1",
+  "module": "week09",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "“Apple” for computers is which kind of mark?",
+  "options": [
+   {
+    "text": "Fanciful",
+    "correct": false,
+    "feedback": "Fanciful marks are invented words, such as a made-up brand name. “Apple” is a real word."
+   },
+   {
+    "text": "Arbitrary",
+    "correct": true,
+    "feedback": "Correct. Arbitrary marks use real words that have no connection to the product. Apples have nothing to do with computers."
+   },
+   {
+    "text": "Descriptive",
+    "correct": false,
+    "feedback": "Descriptive marks describe a feature of the product. “Apple” describes nothing about computers."
+   },
+   {
+    "text": "Generic",
+    "correct": false,
+    "feedback": "Generic terms are the common name for the product itself. “Apple” is generic only for apples."
+   }
+  ],
+  "explanation": "Arbitrary marks use real words unrelated to the product. “Apple” is generic only for apples.",
+  "source": "Week 9 slide 6",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "free-speech-scrutiny"
+  ],
+  "id": "week09-q2",
+  "module": "week09",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Why did the Court reject the government-speech argument in Tam?",
+  "options": [
+   {
+    "text": "Because the band was popular.",
+    "correct": false,
+    "feedback": "The band's popularity played no role in the constitutional analysis."
+   },
+   {
+    "text": "Because registered trademarks are private speech; the government doesn't speak through them.",
+    "correct": true,
+    "feedback": "Correct. Registered trademarks remain private speech. Treating them as government speech would let the government control their messages."
+   },
+   {
+    "text": "Because trademarks are commercial speech.",
+    "correct": false,
+    "feedback": "The Court didn't need to decide whether trademarks are commercial speech; the disparagement clause failed either way."
+   },
+   {
+    "text": "Because the USPTO lacked authority.",
+    "correct": false,
+    "feedback": "The USPTO's authority to register marks wasn't in question. The issue was whether the disparagement clause violated the First Amendment."
+   }
+  ],
+  "explanation": "If registration made marks government speech, the government could control their messages. The Court held they remain private speech.",
+  "source": "Week 9 slide 16",
+  "caseIds": [
+   "tam"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "patent-eligibility"
+  ],
+  "id": "week09-q3",
+  "module": "week09",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What did Myriad leave open?",
+  "options": [
+   {
+    "text": "Whether isolated BRCA genes are eligible",
+    "correct": false,
+    "feedback": "This was decided: isolated, naturally occurring BRCA genes are not patent-eligible."
+   },
+   {
+    "text": "Whether new methods of manipulating genes, new applications, or altered DNA are eligible",
+    "correct": true,
+    "feedback": "Correct. The claims before the Court were to DNA molecules, so methods, new applications, and altered DNA weren't decided."
+   },
+   {
+    "text": "Whether cDNA is eligible",
+    "correct": false,
+    "feedback": "This was decided: cDNA is patent-eligible because it isn't naturally occurring."
+   },
+   {
+    "text": "Whether genes exist in nature",
+    "correct": false,
+    "feedback": "That the genes occur in nature was the premise of the decision, not an open question."
+   }
+  ],
+  "explanation": "The claims before the Court were to DNA molecules. Methods, applications, and modified sequences weren't decided.",
+  "source": "Week 9 slide 33",
+  "caseIds": [
+   "myriad"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "patent-eligibility"
+  ],
+  "id": "week09-q4",
+  "module": "week09",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A startup claims a patent on “using a smartphone app to split a restaurant bill among friends.”",
+  "question": "What is the strongest § 101 objection?",
+  "options": [
+   {
+    "text": "It's not useful.",
+    "correct": false,
+    "feedback": "Bill-splitting is plainly useful. Utility isn't the problem."
+   },
+   {
+    "text": "It's directed to an abstract idea (splitting costs) implemented on a generic device without an inventive concept.",
+    "correct": true,
+    "feedback": "Correct. A familiar practice on a generic device lacks an inventive concept."
+   },
+   {
+    "text": "Apps can't be patented under any circumstances.",
+    "correct": false,
+    "feedback": "Software is not categorically excluded."
+   },
+   {
+    "text": "It's a natural phenomenon.",
+    "correct": false,
+    "feedback": "Splitting a bill is an abstract idea, not a natural phenomenon."
+   }
+  ],
+  "explanation": "Under Alice, a familiar practice on a generic computer or phone lacks an inventive concept. Software isn't categorically excluded.",
+  "source": "Week 9 slides 35, 38",
+  "caseIds": [
+   "alice"
+  ],
+  "statuteIds": [
+   "usc35-101"
+  ]
+ },
+ {
+  "conceptIds": [],
+  "id": "week09-q5",
+  "module": "week09",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A company names its new energy drink BOLT. A tool company already sells BOLT power drills.",
+  "question": "What most weighs against a likelihood of confusion?",
+  "options": [
+   {
+    "text": "The marks are identical.",
+    "correct": false,
+    "feedback": "Identical marks weigh toward confusion, not against it."
+   },
+   {
+    "text": "The goods are unrelated and sold through different channels.",
+    "correct": true,
+    "feedback": "Correct. Unrelated goods sold through different channels make it unlikely consumers would assume a common source, even with identical marks."
+   },
+   {
+    "text": "BOLT is a short word.",
+    "correct": false,
+    "feedback": "How long the word is has nothing to do with likelihood of confusion."
+   },
+   {
+    "text": "Both companies are profitable.",
+    "correct": false,
+    "feedback": "The companies' profitability isn't a confusion factor."
+   }
+  ],
+  "explanation": "Identical marks can coexist when the goods and markets are unrelated enough that consumers wouldn't assume a common source.",
+  "source": "Week 9 slide 9",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "online-assent"
+  ],
+  "id": "week10-q1",
+  "module": "week10",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What problem did ProCD use contract law to solve?",
+  "options": [
+   {
+    "text": "Its database was copyrighted but hard to enforce.",
+    "correct": false,
+    "feedback": "The listings weren't copyrighted. Under Feist, facts such as phone listings aren't protected."
+   },
+   {
+    "text": "Its phone listings were facts copyright doesn't protect, so it needed another way to stop commercial reuse.",
+    "correct": true,
+    "feedback": "Correct. Feist left the phone listings free to copy, so ProCD relied on a license that bound the buyer."
+   },
+   {
+    "text": "Zeidenberg stole physical disks.",
+    "correct": false,
+    "feedback": "Zeidenberg bought the disks. The question was whether the license terms bound him."
+   },
+   {
+    "text": "Federal law banned phone directories.",
+    "correct": false,
+    "feedback": "No federal law banned phone directories."
+   }
+  ],
+  "explanation": "Feist leaves facts free, so ProCD relied on a license that bound the buyer.",
+  "source": "Week 10 slide 11",
+  "caseIds": [
+   "feist",
+   "procd"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "online-assent"
+  ],
+  "id": "week10-q2",
+  "module": "week10",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which pair is the Berman two-step test?",
+  "options": [
+   {
+    "text": "Offer and consideration",
+    "correct": false,
+    "feedback": "Offer and consideration are elements of formation generally, not Berman's test."
+   },
+   {
+    "text": "Reasonably conspicuous notice and unambiguous manifestation of assent",
+    "correct": true,
+    "feedback": "Correct. Notice plus an action clearly signaling agreement."
+   },
+   {
+    "text": "Actual reading and signature",
+    "correct": false,
+    "feedback": "Users don't have to read terms or sign anything."
+   },
+   {
+    "text": "Waiver and estoppel",
+    "correct": false,
+    "feedback": "Waiver and estoppel are defenses from hiQ, not the formation test."
+   }
+  ],
+  "explanation": "Users don't have to read terms, but they must have adequate notice and take an action clearly signaling agreement.",
+  "source": "Week 10 slide 22",
+  "caseIds": [
+   "berman"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "online-assent"
+  ],
+  "id": "week10-q3",
+  "module": "week10",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A shopping site has a “Place order” button. A tiny link labeled “Terms” sits in the page footer. Nothing says that ordering means agreeing.",
+  "question": "Is the arbitration clause in those terms likely enforceable?",
+  "options": [
+   {
+    "text": "Yes, because the terms were available.",
+    "correct": false,
+    "feedback": "Availability isn't assent."
+   },
+   {
+    "text": "Probably not: this is browsewrap-like, with weak notice and no clear link between clicking and agreeing.",
+    "correct": true,
+    "feedback": "Correct. Weak notice and no clear link between clicking and agreeing."
+   },
+   {
+    "text": "Yes, because all online terms are binding.",
+    "correct": false,
+    "feedback": "Online terms bind only when notice and assent are shown."
+   },
+   {
+    "text": "No, because arbitration clauses are illegal.",
+    "correct": false,
+    "feedback": "Arbitration clauses are enforceable when a contract is formed."
+   }
+  ],
+  "explanation": "Making terms available isn't the same as assent. Under Berman, both notice and a clear assenting action are needed.",
+  "source": "Week 10 slides 21–26",
+  "caseIds": [
+   "berman"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "unauthorized-access"
+  ],
+  "id": "week10-q4",
+  "module": "week10",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A company sues a researcher for breaching its scraping ban. The researcher shows the company knew of the scraping for years, sent employees to the researcher's conferences, and said nothing.",
+  "question": "Which defense does this evidence most support?",
+  "options": [
+   {
+    "text": "Unconscionability",
+    "correct": false,
+    "feedback": "Unconscionability concerns unfair terms or an unfair bargaining process when the contract was formed, not the company's later conduct."
+   },
+   {
+    "text": "Waiver or estoppel",
+    "correct": true,
+    "feedback": "Correct. Years of knowing about the scraping and saying nothing is the kind of evidence that raised factual disputes on waiver and estoppel in hiQ."
+   },
+   {
+    "text": "Copyright preemption",
+    "correct": false,
+    "feedback": "Copyright preemption asks whether a contract claim is equivalent to copyright. The company's silence doesn't bear on that."
+   },
+   {
+    "text": "Lack of consideration",
+    "correct": false,
+    "feedback": "This evidence concerns the company's conduct after the contract, not whether consideration supported it."
+   }
+  ],
+  "explanation": "This is the type of evidence that created factual disputes on waiver and estoppel in hiQ.",
+  "source": "Week 10 slides 39–40",
+  "caseIds": [
+   "hiq"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "online-assent"
+  ],
+  "id": "week10-q5",
+  "module": "week10",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Why did Genius's contract claims fail when ProCD's succeeded?",
+  "options": [
+   {
+    "text": "Genius had no terms of service.",
+    "correct": false,
+    "feedback": "Genius had terms of service. The problem was what its claims sought to protect."
+   },
+   {
+    "text": "The Second Circuit found Genius's claims equivalent to copyright's exclusive rights, so they were preempted.",
+    "correct": true,
+    "feedback": "Correct. The Second Circuit found Genius's contract claims equivalent to copyright's exclusive rights, so they were preempted."
+   },
+   {
+    "text": "Lyrics are always public domain.",
+    "correct": false,
+    "feedback": "The lyrics were copyrighted, but by songwriters and publishers, not Genius. That's why Genius relied on contract claims instead."
+   },
+   {
+    "text": "Google never visited Genius.",
+    "correct": false,
+    "feedback": "Genius alleged that Google copied its lyric transcriptions. The case turned on preemption, not on whether Google used the site."
+   }
+  ],
+  "explanation": "Preemption turns on whether the contractual obligation is qualitatively different from copyright. Genius was nonprecedential and fact-specific.",
+  "source": "Week 10 slide 18",
+  "caseIds": [
+   "equustek",
+   "procd"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "digital-search"
+  ],
+  "id": "week11-q1",
+  "module": "week11",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "Why didn't the Court apply the third-party doctrine straightforwardly in Carpenter?",
+  "options": [
+   {
+    "text": "Carriers refused to share the records.",
+    "correct": false,
+    "feedback": "The government obtained the records from the carriers."
+   },
+   {
+    "text": "CSLI is detailed, comprehensive, and generated automatically, which is not meaningful voluntary sharing.",
+    "correct": true,
+    "feedback": "Correct. CSLI's depth and automatic collection aren't meaningful voluntary sharing."
+   },
+   {
+    "text": "Carpenter had a warrant.",
+    "correct": false,
+    "feedback": "The government used a court order, not a warrant, which was the problem."
+   },
+   {
+    "text": "The doctrine was overruled entirely.",
+    "correct": false,
+    "feedback": "Carpenter expressly left the doctrine in place."
+   }
+  ],
+  "explanation": "The Court emphasized CSLI's depth, breadth, and automatic collection. It did not abolish the doctrine.",
+  "source": "Week 11 slides 5–7",
+  "caseIds": [
+   "carpenter"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "digital-search"
+  ],
+  "id": "week11-q2",
+  "module": "week11",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which FTC theory does NOT require proof of consumer injury?",
+  "options": [
+   {
+    "text": "Unfairness",
+    "correct": false,
+    "feedback": "Unfairness requires substantial or likely consumer injury."
+   },
+   {
+    "text": "Deception",
+    "correct": true,
+    "feedback": "Correct. Deception focuses on materially misleading practices and doesn't require proof of injury."
+   },
+   {
+    "text": "Both require injury",
+    "correct": false,
+    "feedback": "Only unfairness requires injury."
+   },
+   {
+    "text": "Neither",
+    "correct": false,
+    "feedback": "Unfairness does require injury, so “neither” is wrong."
+   }
+  ],
+  "explanation": "Deception focuses on materially misleading practices. Unfairness requires substantial or likely injury.",
+  "source": "Week 11 slide 24",
+  "caseIds": [],
+  "statuteIds": [
+   "ftc5"
+  ]
+ },
+ {
+  "conceptIds": [
+   "digital-search"
+  ],
+  "id": "week11-q3",
+  "module": "week11",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A gym in Illinois scans members' fingerprints for entry without a written consent form. No data is ever leaked.",
+  "question": "Can a member sue under BIPA?",
+  "options": [
+   {
+    "text": "No, because there was no breach or financial loss.",
+    "correct": false,
+    "feedback": "Under Rosenbach, a member doesn't need a breach or financial loss. Violating the consent requirement is enough."
+   },
+   {
+    "text": "Yes; under Rosenbach, violating the consent requirement itself makes the member aggrieved.",
+    "correct": true,
+    "feedback": "Correct. Rosenbach treats BIPA's notice and consent requirements as substantive rights, so the violation alone makes the member aggrieved."
+   },
+   {
+    "text": "Only the FTC can sue.",
+    "correct": false,
+    "feedback": "BIPA gives individuals a private right of action. The FTC enforces a different statute."
+   },
+   {
+    "text": "Only if the gym sold the data.",
+    "correct": false,
+    "feedback": "Selling the data is one prohibited practice, but collecting fingerprints without written consent is a violation on its own."
+   }
+  ],
+  "explanation": "Rosenbach treats notice and consent as substantive rights, so a violation alone supports a claim.",
+  "source": "Week 11 slides 31–33",
+  "caseIds": [
+   "rosenbach"
+  ],
+  "statuteIds": [
+   "bipa",
+   "ftc5"
+  ]
+ },
+ {
+  "conceptIds": [
+   "digital-search"
+  ],
+  "id": "week11-q4",
+  "module": "week11",
+  "type": "hypothetical",
+  "open": true,
+  "scenario": "Police get two hours of a suspect's location data from an app feature the suspect turned on.",
+  "question": "Which case supports the argument that this was not a search?",
+  "options": [
+   {
+    "text": "Carpenter",
+    "correct": false,
+    "feedback": "Carpenter held that collecting historical cell-site location records was a search, so it supports the opposite argument."
+   },
+   {
+    "text": "United States v. Chatrie",
+    "correct": true,
+    "feedback": "Correct. Chatrie found that two hours of Location History the user opted into wasn't a search."
+   },
+   {
+    "text": "United States v. Smith",
+    "correct": false,
+    "feedback": "Smith, from another circuit, treated geofence data as a search, so it cuts against this argument."
+   },
+   {
+    "text": "Rosenbach",
+    "correct": false,
+    "feedback": "Rosenbach is a BIPA case about biometric privacy. It says nothing about the Fourth Amendment."
+   }
+  ],
+  "explanation": "Chatrie found two hours of opt-in Location History wasn't a search. Smith, from another circuit, treated geofence data as a search.",
+  "source": "Week 11 slides 9–10",
+  "caseIds": [
+   "carpenter",
+   "rosenbach",
+   "smith-geofence",
+   "chatrie"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "digital-search"
+  ],
+  "id": "week11-q5",
+  "module": "week11",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "What did FTC v. Wyndham decide?",
+  "options": [
+   {
+    "text": "Wyndham was finally liable for violating Section 5.",
+    "correct": false,
+    "feedback": "The appeal didn't produce a final liability ruling. It concerned the FTC's authority and fair notice."
+   },
+   {
+    "text": "The FTC can challenge unreasonable cybersecurity as unfair without first issuing detailed rules.",
+    "correct": true,
+    "feedback": "Correct. The court held the FTC could challenge unreasonable cybersecurity as unfair without first issuing detailed rules."
+   },
+   {
+    "text": "Cybersecurity is outside the FTC's authority.",
+    "correct": false,
+    "feedback": "The court held the opposite: cybersecurity practices can fall within the FTC's unfairness authority."
+   },
+   {
+    "text": "Consumers could have avoided the injury.",
+    "correct": false,
+    "feedback": "The court didn't find the injury avoidable. It allowed the FTC's unfairness claim to go forward."
+   }
+  ],
+  "explanation": "The appeal concerned the FTC's authority and fair notice, not a final liability ruling.",
+  "source": "Week 11 slides 16–17",
+  "caseIds": [
+   "wyndham"
+  ],
+  "statuteIds": [
+   "ftc5"
+  ]
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week12-q1",
+  "module": "week12",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "In In re Social Media, which claim was NOT barred by § 230?",
+  "options": [
+   {
+    "text": "A claim that recommendation algorithms were defective",
+    "correct": false,
+    "feedback": "Changing recommendations would change publishing decisions, which § 230 protects."
+   },
+   {
+    "text": "A claim that infinite feeds should be limited",
+    "correct": false,
+    "feedback": "Limiting feeds of third-party content targets publishing."
+   },
+   {
+    "text": "A claim that appearance-altering filters caused harm",
+    "correct": true,
+    "feedback": "Correct. Filters can cause harm without any third-party content being published."
+   },
+   {
+    "text": "A claim about the timing of notifications about third-party posts",
+    "correct": false,
+    "feedback": "Timing notifications about third-party posts was treated as publishing."
+   }
+  ],
+  "explanation": "Filters can cause harm without any third-party content being published. The others would require changing publishing decisions.",
+  "source": "Week 12 slides 8–9",
+  "caseIds": [
+   "social-media"
+  ],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week12-q2",
+  "module": "week12",
+  "type": "case-analysis",
+  "open": false,
+  "scenario": null,
+  "question": "Why did the Ninth Circuit dismiss Meta's and TikTok's immediate appeals of § 230 rulings?",
+  "options": [
+   {
+    "text": "Section 230 doesn't apply to social media.",
+    "correct": false,
+    "feedback": "The court didn't decide whether § 230 applies to these claims, only whether an immediate appeal was available."
+   },
+   {
+    "text": "Section 230 is a defense to liability, not an immunity from suit that allows an immediate appeal.",
+    "correct": true,
+    "feedback": "Correct. Section 230 is a defense to liability, not an immunity from suit, so its denial isn't immediately appealable."
+   },
+   {
+    "text": "The appeals were filed late.",
+    "correct": false,
+    "feedback": "Timeliness wasn't the issue. The court dismissed because immediate review wasn't available."
+   },
+   {
+    "text": "The plaintiffs had already won.",
+    "correct": false,
+    "feedback": "The plaintiffs hadn't won. The case was at an early stage, which is why the appeals were premature."
+   }
+  ],
+  "explanation": "The court didn't decide whether the claims fall outside § 230, only that immediate review wasn't available.",
+  "source": "Week 12 slide 13",
+  "caseIds": [],
+  "statuteIds": [
+   "usc47-230"
+  ]
+ },
+ {
+  "conceptIds": [],
+  "id": "week12-q3",
+  "module": "week12",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which theory did the Mobley court reject?",
+  "options": [
+   {
+    "text": "Workday as an employment agency",
+    "correct": true,
+    "feedback": "Correct. Workday screened applicants rather than procuring workers, so the court rejected the employment-agency theory."
+   },
+   {
+    "text": "Workday as an agent of employers",
+    "correct": false,
+    "feedback": "The court didn't reject this theory. The claims proceeded on the theory that Workday acted as the employers' agent."
+   },
+   {
+    "text": "Disparate impact",
+    "correct": false,
+    "feedback": "The court didn't reject disparate impact. Discrimination claims went forward under the agent theory."
+   },
+   {
+    "text": "Age discrimination",
+    "correct": false,
+    "feedback": "The court didn't reject the age-discrimination claims. They went forward under the agent theory."
+   }
+  ],
+  "explanation": "Workday screened rather than procured workers, so it wasn't an employment agency. The agent theory proceeded.",
+  "source": "Week 12 slide 22",
+  "caseIds": [
+   "mobley"
+  ],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [
+   "section-230"
+  ],
+  "id": "week12-q4",
+  "module": "week12",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "A family sues an AI companion company over harmful messages the chatbot itself generated. The company invokes § 230.",
+  "question": "What is the strongest response to the § 230 defense?",
+  "options": [
+   {
+    "text": "Section 230 never applies to apps.",
+    "correct": false,
+    "feedback": "Section 230 can apply to apps that host content from other users. The question is who created the content."
+   },
+   {
+    "text": "Section 230 covers information provided by another content provider; the chatbot generated the content itself.",
+    "correct": true,
+    "feedback": "Correct. Section 230 covers information provided by another content provider. Here the developer's own system generated the messages."
+   },
+   {
+    "text": "The First Amendment overrides § 230.",
+    "correct": false,
+    "feedback": "The First Amendment doesn't override § 230. They are separate defenses, and neither is the strongest response here."
+   },
+   {
+    "text": "The family can't sue because the user chose to chat.",
+    "correct": false,
+    "feedback": "A user choosing to chat doesn't bar the lawsuit, and it doesn't address whether § 230 applies."
+   }
+  ],
+  "explanation": "This is the key distinction from In re Social Media: the developer's own system created the content.",
+  "source": "Week 12 slides 18–19",
+  "caseIds": [
+   "social-media"
+  ],
+  "statuteIds": [
+   "usc47-230",
+   "first-amendment"
+  ]
+ },
+ {
+  "conceptIds": [
+   "unauthorized-access"
+  ],
+  "id": "week12-q5",
+  "module": "week12",
+  "type": "hypothetical",
+  "open": true,
+  "scenario": "Perplexity redesigns Comet so its own servers log into Amazon with stored user passwords and shop without the user's browser.",
+  "question": "How might this change the CFAA analysis?",
+  "options": [
+   {
+    "text": "No change; the holding covers all AI agents.",
+    "correct": false,
+    "feedback": "The holding depends on where access happened."
+   },
+   {
+    "text": "It strengthens Amazon's argument that Perplexity itself accesses Amazon's computers.",
+    "correct": true,
+    "feedback": "This is the strongest answer. The court relied on access through the user's own browser."
+   },
+   {
+    "text": "It makes the user liable instead.",
+    "correct": false,
+    "feedback": "Nothing in the opinion shifts liability to the user."
+   },
+   {
+    "text": "The CFAA no longer applies to shopping sites.",
+    "correct": false,
+    "feedback": "The CFAA still applies. The question is who accessed the computer."
+   }
+  ],
+  "explanation": "The court relied on access occurring through the user's local browser. Moving access to Perplexity's servers changes the key fact.",
+  "source": "Week 12 slide 33",
+  "caseIds": [
+   "perplexity"
+  ],
+  "statuteIds": [
+   "cfaa"
+  ]
+ },
+ {
+  "conceptIds": [],
+  "id": "week14-q1",
+  "module": "week14",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "Which is the best call to action for a pitch to a state legislator?",
+  "options": [
+   {
+    "text": "“AI replicas are a big problem.”",
+    "correct": false,
+    "feedback": "This names a problem but doesn't ask the legislator to do anything."
+   },
+   {
+    "text": "“Please co-sponsor a bill requiring written consent before commercial use of a person's digital replica.”",
+    "correct": true,
+    "feedback": "Correct. It names a specific step this decision-maker can take: co-sponsoring a particular bill."
+   },
+   {
+    "text": "“Thank you for your time.”",
+    "correct": false,
+    "feedback": "A polite closing isn't a call to action."
+   },
+   {
+    "text": "“Here is a summary of the relevant case law.”",
+    "correct": false,
+    "feedback": "A case-law summary is background. It doesn't tell the legislator what to do."
+   }
+  ],
+  "explanation": "A call to action names the specific step you want this decision-maker to take.",
+  "source": "Week 14 slide 11",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [],
+  "id": "week14-q2",
+  "module": "week14",
+  "type": "knowledge",
+  "open": false,
+  "scenario": null,
+  "question": "According to the course, where should most of an advocacy brief's persuasive effort go?",
+  "options": [
+   {
+    "text": "Proving at length that the problem exists",
+    "correct": false,
+    "feedback": "If your audience already agrees there's a problem, proving it at length doesn't move them toward your solution."
+   },
+   {
+    "text": "Explaining why your specific solution should be adopted over alternatives",
+    "correct": true,
+    "feedback": "Correct. Most of the persuasive work is showing why your specific solution should be adopted over the alternatives."
+   },
+   {
+    "text": "Citing every relevant case",
+    "correct": false,
+    "feedback": "Citing every case adds length, not persuasion. Choose the authority that supports your solution."
+   },
+   {
+    "text": "Describing the technology in detail",
+    "correct": false,
+    "feedback": "Some technical background helps, but detailed description doesn't argue for your proposal."
+   }
+  ],
+  "explanation": "If your audience already agrees there's a problem, the rest of your brief still has to persuade them to adopt your solution.",
+  "source": "Week 14 slide 17",
+  "caseIds": [],
+  "statuteIds": []
+ },
+ {
+  "conceptIds": [],
+  "id": "week14-q3",
+  "module": "week14",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "Your group advocates to the FTC about the AI platform whose advertised safeguards are easily circumvented.",
+  "question": "Which proposal best fits this decision-maker's authority?",
+  "options": [
+   {
+    "text": "Create a new federal right of publicity.",
+    "correct": false,
+    "feedback": "The FTC can't create new statutory rights. A new right of publicity would need legislation."
+   },
+   {
+    "text": "Investigate the platform's safeguard claims as potentially deceptive under Section 5.",
+    "correct": true,
+    "feedback": "Correct. The FTC enforces Section 5 against unfair or deceptive practices, so investigating misleading safeguard claims fits its authority."
+   },
+   {
+    "text": "Amend the First Amendment.",
+    "correct": false,
+    "feedback": "Amending the Constitution is far outside any agency's authority."
+   },
+   {
+    "text": "Ban all AI image generators.",
+    "correct": false,
+    "feedback": "The FTC can't ban a whole category of technology. Its tools are enforcement against unfair or deceptive practices."
+   }
+  ],
+  "explanation": "The FTC enforces Section 5 against unfair or deceptive practices. It can't create new statutory rights.",
+  "source": "Week 14 slides 6–7; Week 11 slide 24",
+  "caseIds": [],
+  "statuteIds": [
+   "ftc5",
+   "first-amendment"
+  ]
+ },
+ {
+  "conceptIds": [],
+  "id": "week14-q4",
+  "module": "week14",
+  "type": "hypothetical",
+  "open": false,
+  "scenario": "During the roundtable, the opposition argues that your replica ban would block political satire.",
+  "question": "What is the most effective response?",
+  "options": [
+   {
+    "text": "Ignore it and repeat your pitch.",
+    "correct": false,
+    "feedback": "Ignoring the strongest objection leaves it unanswered and weakens your credibility."
+   },
+   {
+    "text": "Acknowledge it and explain a narrowly drawn exception for satire and commentary.",
+    "correct": true,
+    "feedback": "Correct. Acknowledging the objection and showing a narrow exception for satire and commentary makes the proposal more persuasive."
+   },
+   {
+    "text": "Say satire isn't protected speech.",
+    "correct": false,
+    "feedback": "Satire is protected speech, so this response is wrong and would hurt your credibility."
+   },
+   {
+    "text": "Withdraw the proposal.",
+    "correct": false,
+    "feedback": "Withdrawing gives up too soon. A narrow exception answers the objection."
+   }
+  ],
+  "explanation": "Addressing the strongest objection, and showing how your design accounts for it, makes the proposal more persuasive.",
+  "source": "Week 14 slides 7, 14",
+  "caseIds": [],
+  "statuteIds": []
+ }
+]

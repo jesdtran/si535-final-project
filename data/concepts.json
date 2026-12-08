@@ -1,0 +1,642 @@
+[
+ {
+  "id": "personal-jurisdiction",
+  "name": "Personal jurisdiction & purposeful availment",
+  "areas": [
+   "jurisdiction"
+  ],
+  "modules": [
+   "week02"
+  ],
+  "definition": "A court's authority over a particular defendant. Specific jurisdiction requires that the defendant purposefully created contacts with the forum, that the claim arise from those contacts, and that jurisdiction be fair and reasonable.",
+  "explanation": "Online, almost anything can be seen anywhere, so the question is not whether a website reaches a state but whether its operator deliberately connected with that state. Purposeful availment separates a deliberate connection, such as thousands of paying subscribers, from an accidental one, such as a single resident happening to read a page.",
+  "purpose": "To make sure defendants are sued only where they have chosen to engage, so that being reachable online doesn't mean being suable everywhere.",
+  "howItWorks": [
+   "Ask whether the court has general jurisdiction (the defendant is essentially at home there).",
+   "If not, look for specific jurisdiction: purposeful contacts, a claim arising from them, and reasonableness.",
+   "Keep jurisdiction separate from choice of law and from the reach of a remedy."
+  ],
+  "framework": {
+   "name": "Zippo sliding scale (1997)",
+   "steps": [
+    "Passive sites that only post information: usually not enough.",
+    "Interactive sites where users exchange information: depends on the level of interactivity and commercial nature.",
+    "Sites clearly doing business in the forum through repeated, knowing transactions: jurisdiction is proper."
+   ]
+  },
+  "limitations": [
+   "Interactivity was a 1997 proxy for purposeful availment. Today nearly every site is interactive, so the proxy tracks the principle poorly.",
+   "Having jurisdiction does not decide whose law applies or how far a remedy can reach."
+  ],
+  "examples": [
+   "Zippo Dot Com's roughly 3,000 Pennsylvania subscribers placed it at the doing-business end of the scale.",
+   "An Ohio bakery's informational site read once by a Texan is the passive end."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "If a website is accessible in a state, its courts have jurisdiction.",
+    "right": "Accessibility alone would create jurisdiction everywhere. Courts look for a deliberate connection to the forum."
+   },
+   {
+    "wrong": "A court with jurisdiction must apply its own law.",
+    "right": "Jurisdiction and choice of law are separate questions."
+   }
+  ],
+  "statutes": [],
+  "sources": [
+   "Week 2 slides and outline"
+  ]
+ },
+ {
+  "id": "free-speech-scrutiny",
+  "name": "First Amendment scrutiny & viewpoint discrimination",
+  "areas": [
+   "speech"
+  ],
+  "modules": [
+   "week03",
+   "week09",
+   "week01"
+  ],
+  "definition": "The Free Speech Clause limits government action. Content-based laws usually get strict scrutiny, content-neutral and commercial-speech rules get intermediate scrutiny, and viewpoint discrimination is the most serious form of content discrimination.",
+  "explanation": "The level of scrutiny largely decides the outcome, so most of the analysis goes into classifying the law. A rule that singles out a message or a perspective is presumptively invalid. A rule about time, place, or manner is judged more leniently. Unprotected categories are narrow, and even within them the government may not target a viewpoint.",
+  "purpose": "To keep the government from choosing which ideas the public may express or hear.",
+  "howItWorks": [
+   "Is there government action?",
+   "Is the activity speech or expressive conduct?",
+   "Is it protected, or within a narrow unprotected category?",
+   "Is the law content-based, content-neutral, or about commercial speech?",
+   "Apply the matching level of scrutiny and check for overbreadth or vagueness."
+  ],
+  "framework": {
+   "name": "Levels of scrutiny",
+   "steps": [
+    "Strict scrutiny: narrowly tailored to a compelling interest and the least restrictive means.",
+    "Intermediate scrutiny: serves a substantial interest and is narrowly tailored, without requiring the least restrictive means.",
+    "Viewpoint discrimination: often invalid without further balancing."
+   ]
+  },
+  "limitations": [
+   "The First Amendment generally does not bind private platforms' moderation decisions.",
+   "Commercial speech receives less protection than political speech."
+  ],
+  "examples": [
+   "Reno v. ACLU struck down broad online indecency restrictions.",
+   "Matal v. Tam and Iancu v. Brunetti struck down trademark registration bars as viewpoint discrimination."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "A platform removing a post violates the First Amendment.",
+    "right": "Private companies usually are not state actors, so the First Amendment does not apply to their moderation."
+   },
+   {
+    "wrong": "Offensive speech is unprotected.",
+    "right": "Offensiveness is not an unprotected category. Tam rejected a bar on disparaging marks for that reason."
+   }
+  ],
+  "statutes": [
+   "first-amendment",
+   "lanham-2a"
+  ],
+  "sources": [
+   "Week 3 slides; Freedom of Speech Overview excerpt (supplied)",
+   "Week 9 slides; Supplied Matal v. Tam opinion (edited)"
+  ]
+ },
+ {
+  "id": "section-230",
+  "name": "Section 230 immunity",
+  "areas": [
+   "platform"
+  ],
+  "modules": [
+   "week04",
+   "week12"
+  ],
+  "definition": "Section 230(c)(1) says a provider or user of an interactive computer service may not be treated as the publisher or speaker of information provided by another information content provider.",
+  "explanation": "Section 230 protects intermediaries from claims that would hold them responsible for someone else's content, including decisions to publish, remove, or not remove it. It does not protect the person who created the content, and it does not cover a platform's own content or conduct. Recent cases fight over where hosting ends and the platform's own conduct begins, especially for recommendation algorithms and product design.",
+  "purpose": "Congress wanted platforms to be able to host and moderate user content without being treated as the publisher of everything users post.",
+  "howItWorks": [
+   "Is the defendant a provider or user of an interactive computer service?",
+   "Was the information provided by another information content provider?",
+   "Does the claim treat the defendant as the publisher or speaker of that information?"
+  ],
+  "framework": {
+   "name": "Three-part test (Barnes, applied in In re Social Media)",
+   "steps": [
+    "Interactive computer service",
+    "Information provided by another",
+    "Claim treats the defendant as publisher or speaker"
+   ]
+  },
+  "limitations": [
+   "The user who created unlawful content remains liable.",
+   "A platform's own content, or conduct that does not depend on publishing third-party content, falls outside it.",
+   "Courts disagree about whether algorithmic recommendations are publishing or first-party conduct."
+  ],
+  "examples": [
+   "Zeran: notice of a false post did not remove AOL's protection.",
+   "Anderson: TikTok's For You Page recommendations were treated as TikTok's own expression.",
+   "In re Social Media: claims about filters proceeded; claims about feeds and recommendations were barred."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Section 230 makes online speech lawful.",
+    "right": "It shields intermediaries. The person who created the content can still be sued."
+   },
+   {
+    "wrong": "Section 230 is a First Amendment rule.",
+    "right": "It is a statute. The First Amendment question is separate."
+   }
+  ],
+  "statutes": [
+   "usc47-230"
+  ],
+  "sources": [
+   "Week 4 slides",
+   "Supplied Anderson v. TikTok opinion (edited)",
+   "Supplied In re Social Media opinion (edited)"
+  ]
+ },
+ {
+  "id": "originality",
+  "name": "Originality & the idea/expression line",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week05",
+   "week08"
+  ],
+  "definition": "Copyright protects original works of authorship fixed in a tangible medium. Original means independently created with at least a minimal degree of creativity. Facts and ideas are never protected; only their creative expression is.",
+  "explanation": "Originality is a low bar, but effort is not enough. A compilation of facts can be protected only for its creative selection or arrangement, and that thin protection does not stop others from taking the facts themselves.",
+  "purpose": "To reward creative expression while leaving facts and ideas free for everyone to build on.",
+  "howItWorks": [
+   "Was the work independently created?",
+   "Does it show at least minimal creativity?",
+   "Separate unprotectable facts and ideas from protectable expression.",
+   "For compilations, ask whether the selection or arrangement is creative."
+  ],
+  "framework": {
+   "name": "Three questions from Week 5",
+   "steps": [
+    "Is the work copyrightable?",
+    "Who owns it?",
+    "Was protected expression copied?"
+   ]
+  },
+  "limitations": [
+   "Sweat of the brow does not create copyright.",
+   "Protection for a factual compilation is thin."
+  ],
+  "examples": [
+   "Feist: an alphabetical white-pages listing lacked originality.",
+   "Burrow-Giles: Sarony's posed portrait of Oscar Wilde was original.",
+   "ROSS: the Third Circuit held that Westlaw headnotes met Feist's originality threshold."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Spending a lot of money compiling data makes it copyrightable.",
+    "right": "Feist rejected sweat of the brow. Investment is not creativity."
+   },
+   {
+    "wrong": "Any copying is infringement.",
+    "right": "Infringement requires copying protected expression. Copying facts is not infringement."
+   }
+  ],
+  "statutes": [
+   "usc17-102",
+   "usc17-106",
+   "ip-clause"
+  ],
+  "sources": [
+   "Week 5 slides; Copyright Primer (supplied)",
+   "Supplied Feist opinion (edited)",
+   "Supplied Burrow-Giles opinion (edited)"
+  ]
+ },
+ {
+  "id": "human-authorship",
+  "name": "Human authorship",
+  "areas": [
+   "copyright",
+   "emerging"
+  ],
+  "modules": [
+   "week05",
+   "week08"
+  ],
+  "definition": "Copyright protects works whose expressive elements come from a human author. Thaler held that the Copyright Act requires a work to be authored in the first instance by a human being.",
+  "explanation": "Burrow-Giles tied authorship to a person's creative choices, even when a machine captured the image. Generative AI tests where the human contribution ends. A short prompt that the system interprets may not supply protectable expression, while human selection, arrangement, or modification of outputs may.",
+  "purpose": "To connect copyright's incentives to human creativity.",
+  "howItWorks": [
+   "Identify which expressive elements a human determined.",
+   "Treat machine-generated elements separately from human contributions.",
+   "Ask whether the human contribution itself meets the originality threshold."
+  ],
+  "framework": {
+   "name": "Questions to separate in AI cases",
+   "steps": [
+    "Authorship: is there a human author?",
+    "Training: is copying works to train a model fair use?",
+    "Output: does a particular output infringe?"
+   ]
+  },
+  "limitations": [
+   "Thaler did not decide how much human contribution suffices for AI-assisted works.",
+   "Thaler did not decide whether the Constitution requires human authorship."
+  ],
+  "examples": [
+   "Thaler: the Creativity Machine could not be the author.",
+   "Burrow-Giles: a photographer's creative choices made him the author despite the camera."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Any AI-assisted work is uncopyrightable.",
+    "right": "Human-determined expression in an AI-assisted work can still be protected. The open question is how much is enough."
+   }
+  ],
+  "statutes": [
+   "usc17-102",
+   "ip-clause"
+  ],
+  "sources": [
+   "Week 8 slides",
+   "Supplied Thaler v. Perlmutter opinion (edited)",
+   "Supplied Burrow-Giles opinion (edited)"
+  ]
+ },
+ {
+  "id": "fair-use",
+  "name": "Fair use",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week06",
+   "week08"
+  ],
+  "definition": "A defense under 17 U.S.C. § 107 that permits some unlicensed uses of copyrighted works. Courts weigh four factors together: purpose and character, nature of the work, amount used, and market effect.",
+  "explanation": "Fair use comes after infringement is otherwise established, so it asks whether copying that would be infringing is nevertheless lawful. The factors are weighed together, not tallied. Across the course cases, two questions recur: does the use serve a different purpose, and does it give people a substitute for what the owner sells or could license?",
+  "purpose": "To keep copyright from blocking uses that serve different purposes and don't replace the original, such as criticism, research, search, and some technological uses.",
+  "howItWorks": [
+   "Factor 1: Why was the work used? Is the purpose new (transformative)? Is it commercial?",
+   "Factor 2: Is the work factual or creative, published or unpublished?",
+   "Factor 3: Was the amount reasonable for the purpose, including how much users can access?",
+   "Factor 4: Could the use substitute for the original or a licensing market?"
+  ],
+  "framework": {
+   "name": "17 U.S.C. § 107's four factors",
+   "steps": [
+    "Purpose and character of the use",
+    "Nature of the copyrighted work",
+    "Amount and substantiality used",
+    "Effect on the potential market"
+   ]
+  },
+  "limitations": [
+   "Each act of copying can be analyzed separately (Bartz's pirated library).",
+   "Useful new technology is not automatically fair use (TVEyes, ReDigi)."
+  ],
+  "examples": [
+   "Sony: home time-shifting was fair.",
+   "Google Books: search and snippets were fair.",
+   "TVEyes: the Watch function was not.",
+   "Bartz and Kadrey: training on books was fair on those records."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Commercial use can't be fair use.",
+    "right": "Google Books and Corellium were commercial and still fair."
+   },
+   {
+    "wrong": "Copying a whole work always defeats fair use.",
+    "right": "The amount is judged against the purpose. Sony, Google Books, and Corellium all copied whole works."
+   }
+  ],
+  "statutes": [
+   "usc17-107",
+   "usc17-106"
+  ],
+  "sources": [
+   "Week 6 slides",
+   "Supplied Authors Guild v. Google opinion (edited)",
+   "Supplied Fox News v. TVEyes opinion (edited)",
+   "Supplied Bartz opinion (edited)",
+   "Supplied Kadrey opinion (edited)"
+  ]
+ },
+ {
+  "id": "transformative-use",
+  "name": "Transformative use",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week06",
+   "week08"
+  ],
+  "definition": "A use that serves a different purpose or function from the original rather than superseding it. It is the central question under fair use factor 1.",
+  "explanation": "Transformation is about purpose, not just changing the work. Making books searchable is a different purpose from reading them. But a different purpose matters less if what users actually receive replaces the original, which is why transformation and market substitution are usually analyzed together.",
+  "purpose": "To identify uses that add something new rather than simply repackaging the original for the same audience.",
+  "howItWorks": [
+   "State the original's purpose.",
+   "State the new use's purpose.",
+   "Ask whether the new use supersedes the original or serves a different function.",
+   "Check whether what users can access undercuts the claimed purpose."
+  ],
+  "framework": null,
+  "limitations": [
+   "A transformative purpose can be outweighed by market harm (TVEyes).",
+   "A transformative purpose for one use does not justify every related act of copying (Bartz)."
+  ],
+  "examples": [
+   "Google Books: highly transformative search.",
+   "TVEyes: only modestly transformative viewing.",
+   "Kadrey: training was highly transformative, but market harm could still matter."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "If you change the work, the use is transformative.",
+    "right": "The question is a different purpose or function, not merely alteration."
+   }
+  ],
+  "statutes": [
+   "usc17-107"
+  ],
+  "sources": [
+   "Week 6 and Week 8 slides",
+   "Supplied Authors Guild v. Google opinion (edited)",
+   "Supplied Fox News v. TVEyes opinion (edited)"
+  ]
+ },
+ {
+  "id": "secondary-liability",
+  "name": "Secondary copyright liability",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week07"
+  ],
+  "definition": "Liability for someone else's direct infringement. Contributory infringement requires intentionally inducing or materially contributing to infringement. Vicarious infringement requires the right and ability to supervise plus a direct financial benefit.",
+  "explanation": "Technology companies rarely infringe directly. Their users do. Secondary liability decides when a company that makes copying possible shares responsibility. Sony protects products capable of substantial noninfringing uses. Grokster adds liability for purposeful inducement. Cox requires intent, shown by inducement or a service tailored to infringement, rather than knowledge alone.",
+  "purpose": "To reach those who deliberately profit from or encourage infringement without chilling general-purpose technology.",
+  "howItWorks": [
+   "Identify the underlying direct infringement.",
+   "Contributory: was there inducement, or a product or service tailored to infringement?",
+   "Vicarious: right and ability to supervise plus direct financial benefit?",
+   "Check whether a § 512 safe harbor applies."
+  ],
+  "framework": {
+   "name": "Capability vs. intent",
+   "steps": [
+    "Sony: substantial noninfringing uses protect distribution of a multipurpose product.",
+    "Grokster: inducement shown by clear expression or affirmative steps creates liability.",
+    "Cox: knowledge plus continuing to provide general service is not enough."
+   ]
+  },
+  "limitations": [
+   "Requires underlying direct infringement.",
+   "Decentralized design can reduce knowledge and control but does not immunize inducement."
+  ],
+  "examples": [
+   "Sony (Betamax)",
+   "MGM v. Grokster",
+   "Cox v. Sony Music",
+   "A&M Records v. Napster (as presented in lecture)"
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Grokster overruled Sony.",
+    "right": "Grokster left Sony in place and added a separate inducement theory."
+   },
+   {
+    "wrong": "Knowing that users infringe makes a provider liable.",
+    "right": "After Cox, contributory liability requires intent shown by inducement or a tailored service."
+   }
+  ],
+  "statutes": [
+   "usc17-106",
+   "usc17-512"
+  ],
+  "sources": [
+   "Week 7 slides",
+   "Supplied MGM v. Grokster opinion (edited)",
+   "Supplied Cox v. Sony Music opinion (edited)"
+  ]
+ },
+ {
+  "id": "dmca-safe-harbor",
+  "name": "DMCA § 512 safe harbors",
+  "areas": [
+   "copyright",
+   "platform"
+  ],
+  "modules": [
+   "week07"
+  ],
+  "definition": "Statutory protection from monetary liability for qualifying online service providers that meet § 512's conditions, including notice-and-takedown for hosted material.",
+  "explanation": "Secondary liability asks whether a provider might be responsible. Section 512 asks whether a qualifying provider is protected anyway. Hosting platforms must respond to valid notices, adopt and implement a repeat-infringer policy, and act on actual or red-flag knowledge of specific infringement. They are not generally required to monitor.",
+  "purpose": "To give platforms predictable rules for hosting user content while giving copyright owners a fast removal process.",
+  "howItWorks": [
+   "Identify which safe harbor applies: transmission, caching, hosting, or information location tools.",
+   "Check threshold conditions: repeat-infringer policy and standard technical measures.",
+   "For hosting: expeditious removal after notice, no disqualifying knowledge, and no direct financial benefit from infringement it can control."
+  ],
+  "framework": null,
+  "limitations": [
+   "Knowledge must concern specific infringement; general awareness is not enough.",
+   "Section 512 limits monetary liability. It is not a general immunity like Section 230."
+  ],
+  "examples": [
+   "UMG v. Shelter Capital (Veoh), as presented in lecture.",
+   "Cox could not rely on the safe harbor for the relevant period."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Any awareness of piracy disqualifies a platform.",
+    "right": "Disqualifying knowledge concerns specific infringing material."
+   }
+  ],
+  "statutes": [
+   "usc17-512"
+  ],
+  "sources": [
+   "Week 7 slides"
+  ]
+ },
+ {
+  "id": "patent-eligibility",
+  "name": "Patent eligibility (§ 101)",
+  "areas": [
+   "patent"
+  ],
+  "modules": [
+   "week09"
+  ],
+  "definition": "Section 101 covers processes, machines, manufactures, and compositions of matter. Laws of nature, natural phenomena, and abstract ideas are judicial exceptions and are not patent eligible.",
+  "explanation": "The exceptions protect the basic building blocks of science and technology from being locked up. The Alice/Mayo two-step asks whether a claim is directed to an exception and, if so, whether it adds an inventive concept that transforms it into an eligible application.",
+  "purpose": "To keep patents from preempting the basic tools of future innovation.",
+  "howItWorks": [
+   "Step 1: Is the claim directed to a law of nature, natural phenomenon, or abstract idea?",
+   "Step 2: If so, do the additional elements add an inventive concept beyond the exception itself?"
+  ],
+  "framework": {
+   "name": "Alice/Mayo two-step",
+   "steps": [
+    "Directed to a judicial exception?",
+    "Inventive concept that transforms the claim?"
+   ]
+  },
+  "limitations": [
+   "Software is not categorically excluded.",
+   "Myriad left methods, applications, and altered DNA undecided."
+  ],
+  "examples": [
+   "Myriad: isolated natural DNA ineligible; cDNA eligible.",
+   "Alice: intermediated settlement on a generic computer was an abstract idea."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Isolating something from nature makes it an invention.",
+    "right": "Myriad held isolation alone does not make a natural DNA segment eligible."
+   }
+  ],
+  "statutes": [
+   "usc35-101"
+  ],
+  "sources": [
+   "Week 9 slides",
+   "Supplied AMP v. Myriad opinion (edited)"
+  ]
+ },
+ {
+  "id": "online-assent",
+  "name": "Online contract formation (notice & assent)",
+  "areas": [
+   "contracts"
+  ],
+  "modules": [
+   "week10"
+  ],
+  "definition": "Online terms bind a user only if (1) the user had reasonably conspicuous notice of them and (2) took an action that unambiguously manifested assent.",
+  "explanation": "Users don't have to read terms, but interface design decides whether they had fair notice and whether clicking meant agreeing. Clickwraps that require express agreement are routinely enforced. Browsewraps with a buried link usually aren't. Sign-in wraps depend on how clearly the notice is tied to the action.",
+  "purpose": "To apply the objective-assent principle of contract law to screens and buttons.",
+  "howItWorks": [
+   "Was notice of the terms reasonably conspicuous to a reasonably prudent user?",
+   "Did the user take an action that clearly signaled agreement to those terms?",
+   "If formed, are any terms unenforceable (unconscionability, preemption, public policy)?"
+  ],
+  "framework": {
+   "name": "Berman two-step",
+   "steps": [
+    "Reasonably conspicuous notice",
+    "Unambiguous manifestation of assent"
+   ]
+  },
+  "limitations": [
+   "A contract never formed is different from a formed contract with an unenforceable term.",
+   "Contract claims equivalent to copyright rights may be preempted."
+  ],
+  "examples": [
+   "Berman: small gray links and a 'continue' button failed.",
+   "Meyer v. Uber: a clear notice under the Register button succeeded.",
+   "ProCD: a shrinkwrap license was enforced."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Terms that are available on the site are binding.",
+    "right": "Availability is not assent. Notice and a clear assenting action are both needed."
+   }
+  ],
+  "statutes": [],
+  "sources": [
+   "Week 10 slides",
+   "Supplied Berman v. Freedom Financial opinion (edited)"
+  ]
+ },
+ {
+  "id": "unauthorized-access",
+  "name": "Unauthorized access under the CFAA",
+  "areas": [
+   "computer-access"
+  ],
+  "modules": [
+   "week10",
+   "week12"
+  ],
+  "definition": "The Computer Fraud and Abuse Act prohibits accessing a computer without authorization or exceeding authorized access. Courts read 'access' as entering a computer system or a part of it.",
+  "explanation": "The CFAA was written to target hacking. Companies have tried to use it against scraping and automated tools. The course cases show courts reading it narrowly and companies turning to contracts instead, and they raise a new question about AI agents acting on a user's behalf.",
+  "purpose": "To prevent intentional intrusion into others' computers.",
+  "howItWorks": [
+   "Who accessed the computer, and from where?",
+   "Was that access without authorization or beyond authorized access?",
+   "Consider other tools if the CFAA does not fit, such as contract claims."
+  ],
+  "framework": null,
+  "limitations": [
+   "Courts resist reading the CFAA to cover terms-of-service violations generally.",
+   "Amazon v. Perplexity was a preliminary-injunction ruling on its particular facts."
+  ],
+  "examples": [
+   "Amazon v. Perplexity: the user's browser, not Perplexity, accessed Amazon on this record.",
+   "hiQ v. LinkedIn: the dispute shifted to breach of contract."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Violating a website's terms is automatically a federal computer crime.",
+    "right": "Courts read 'access' narrowly. Terms violations usually raise contract questions instead."
+   }
+  ],
+  "statutes": [
+   "cfaa"
+  ],
+  "sources": [
+   "Week 10 and Week 12 slides",
+   "Supplied Amazon v. Perplexity opinion (edited)",
+   "Supplied hiQ v. LinkedIn opinion (edited)"
+  ]
+ },
+ {
+  "id": "digital-search",
+  "name": "Fourth Amendment searches of digital data",
+  "areas": [
+   "privacy"
+  ],
+  "modules": [
+   "week11"
+  ],
+  "definition": "A Fourth Amendment search intrudes on a reasonable expectation of privacy and generally requires a warrant. Carpenter declined to apply the third-party doctrine to at least seven days of historical cell-site location information.",
+  "explanation": "The third-party doctrine traditionally reduced protection for information shared with a business. Carpenter found that cell-site records are too detailed, automatic, and revealing for that rule to apply straightforwardly. Lower courts now disagree about geofence warrants and other location data.",
+  "purpose": "To limit government surveillance as technology makes comprehensive tracking cheap.",
+  "howItWorks": [
+   "Is the government acquiring the data?",
+   "Does acquiring it intrude on a reasonable expectation of privacy?",
+   "Does the third-party doctrine apply, or does the data's depth and automatic collection take it outside that doctrine?",
+   "If it is a search, was there a valid warrant or an exception?"
+  ],
+  "framework": null,
+  "limitations": [
+   "Carpenter is expressly narrow.",
+   "Circuits split on geofence warrants (Smith vs. Chatrie)."
+  ],
+  "examples": [
+   "Carpenter: seven days of CSLI is a search.",
+   "Smith (5th Cir.): geofence warrants are searches.",
+   "Chatrie (4th Cir.): two hours of opt-in data was not."
+  ],
+  "misconceptions": [
+   {
+    "wrong": "Carpenter abolished the third-party doctrine.",
+    "right": "It declined to extend the doctrine to CSLI and left it otherwise intact."
+   }
+  ],
+  "statutes": [
+   "fourth-amendment"
+  ],
+  "sources": [
+   "Week 11 slides"
+  ]
+ }
+]

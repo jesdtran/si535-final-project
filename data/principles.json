@@ -1,0 +1,35 @@
+[
+ {
+  "id": "p-modalities",
+  "name": "Four modalities of regulation (Lessig)",
+  "modules": [
+   "week01"
+  ],
+  "areas": [
+   "foundations"
+  ],
+  "summary": "Law, markets, norms, and architecture all regulate behavior, often at the same time."
+ },
+ {
+  "id": "p-law-of-horse",
+  "name": "Law of the horse (Easterbrook)",
+  "modules": [
+   "week01"
+  ],
+  "areas": [
+   "foundations"
+  ],
+  "summary": "Don't confuse a new technology with a new legal problem. Start from the underlying principle."
+ },
+ {
+  "id": "p-tech-assumptions",
+  "name": "Technological assumptions",
+  "modules": [
+   "week01"
+  ],
+  "areas": [
+   "foundations"
+  ],
+  "summary": "Courts rely on beliefs about how a technology works. When the technology changes, the factual premise of a rule can change even if the principle stays the same."
+ }
+]

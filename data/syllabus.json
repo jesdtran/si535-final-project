@@ -1,0 +1,744 @@
+{
+ "source": "SI 519 syllabus, Fall 2026. Schedule subject to change; changes are announced at least one week in advance.",
+ "info": {
+  "meeting": "Wednesdays, 9:00 am to 12:00 pm",
+  "location": "1240 LCSIB",
+  "people": [
+   {
+    "role": "Instructor",
+    "name": "Raven Lanier, J.D.",
+    "email": "rnlanier@umich.edu",
+    "hours": "Tuesdays 5:00–6:00 pm via Zoom. Also available by appointment.",
+    "link": {
+     "text": "Join Zoom office hours",
+     "href": "https://umich.zoom.us/j/93366270038"
+    }
+   },
+   {
+    "role": "GSI",
+    "name": "Jess Tran",
+    "email": "jesdtran@umich.edu",
+    "hours": "Mondays 12:30–1:30 pm, Zoom or in person.",
+    "link": {
+     "text": "Book office hours",
+     "href": "https://calendly.com/jesdtran-umich/si-519-office-hours"
+    }
+   }
+  ]
+ },
+ "description": [
+  "This course explores the overlapping and sometimes competing legal and policy frameworks that govern the creation, use, control, and dissemination of ideas, expression, and data in the Information Age.",
+  "Throughout the course, we will consider how existing legal doctrines have adapted—and sometimes struggled to adapt—to technological change, from the development of the Internet to the rapid emergence of artificial intelligence. Particular attention will be given to the relationship between intellectual property rights, free expression, access to information, and the advancement of knowledge and innovation. Students will analyze cases, statutes, regulatory approaches, and contemporary controversies and will consider not only how information law operates, but how lawyers, policymakers, advocates, and other stakeholders can influence its development."
+ ],
+ "objectives": [
+  "Identify the principal legal doctrines and regulatory frameworks governing information, expression, intellectual property, privacy, and emerging technologies.",
+  "Analyze judicial decisions and apply legal rules and reasoning to new factual and technological contexts.",
+  "Evaluate tensions among intellectual property rights, free expression, privacy, access to information, innovation, and other public policy goals.",
+  "Compare different mechanisms for regulating information and technology, including government regulation, judicial decision-making, private contracts, and platform governance.",
+  "Assess the extent to which existing legal frameworks adequately address new technologies and identify regulatory or policy gaps.",
+  "Develop and communicate persuasive, well-supported legal and policy arguments to different audiences and decision-makers."
+ ],
+ "assignments": [
+  {
+   "id": "reflections",
+   "name": "Information Law Reflection Questions",
+   "points": 100,
+   "length": "Up to 400 words per question",
+   "paragraphs": [
+    "Throughout the semester, you will complete a series of short reflections responding to questions related to the assigned readings and topics for that week. These reflections are intended to help you engage critically with the course materials and develop your own perspectives on information-law issues.",
+    "Reflection prompts may ask you to analyze or compare legal approaches, apply course concepts to contemporary technologies or controversies, evaluate competing legal or policy arguments, or take and defend a position on an unsettled question. Your response should directly address the prompt, engage meaningfully with relevant course materials, and clearly explain the reasoning supporting your conclusions.",
+    "These assignments are not intended to be formal legal memoranda or research papers. Outside research is generally not necessary unless specifically requested. Strong responses will prioritize thoughtful analysis over summary and demonstrate engagement with the legal, technological, and policy considerations raised by the prompt and in class.",
+    "Your lowest graded reflection will be dropped, which gives you some flexibility if you need to miss a reflection or anticipate that you won’t be able to complete the assignment on time. If you’re experiencing extenuating circumstances that may affect your ability to complete an assignment on time, please reach out to the instructional team."
+   ],
+   "criteria": "Quality and depth of analysis, engagement with relevant course materials, clarity of reasoning, responsiveness to the prompt, and organization and writing."
+  },
+  {
+   "id": "legal-analysis",
+   "name": "Legal Analysis",
+   "points": 140,
+   "length": "1,500–2,000 words, excluding citations and references",
+   "paragraphs": [
+    "You will select a contemporary information-law issue of interest and prepare a legal analysis examining the laws, cases, and regulatory frameworks that govern the issue. It can be an issue we’ve discussed or plan to discuss in class, or another relevant issue you’ve found. You will identify the relevant legal questions, explain and apply appropriate legal authorities, consider competing interpretations or areas of uncertainty, and assess how effectively existing law addresses the issue.",
+    "It is not a place to offer a solution; you’ll have the chance to do that in the Advocacy Project."
+   ],
+   "criteria": "Quality of legal research and analysis, use of relevant authority, consideration of competing arguments, organization, and clarity.",
+   "files": [
+    {
+     "label": "Full instructions",
+     "file": "files/assignments/legal-analysis-instructions.pdf",
+     "pages": 7
+    },
+    {
+     "label": "Grading rubric with performance levels",
+     "file": "files/assignments/legal-analysis-rubric.pdf",
+     "pages": 7
+    }
+   ],
+   "rubric": [
+    [
+     "Legal Question and Scope",
+     15
+    ],
+    [
+     "Legal Research and Selection of Authorities",
+     25
+    ],
+    [
+     "Understanding and Explanation of Governing Law",
+     25
+    ],
+    [
+     "Legal Analysis and Application",
+     40
+    ],
+    [
+     "Competing Interpretations and Legal Uncertainty",
+     20
+    ],
+    [
+     "Organization and Writing",
+     10
+    ],
+    [
+     "Citations and Source Documentation",
+     5
+    ]
+   ]
+  },
+  {
+   "id": "advocacy-brief",
+   "name": "Advocacy Brief",
+   "points": 210,
+   "length": "2,000–2,500 words, excluding citations and references",
+   "paragraphs": [
+    "Building on the Legal Analysis, you will develop a proposal outlining a specific solution to the information-law issue you researched. You will identify an appropriate audience with the authority or ability to address the issue and advocate for a particular legal, regulatory, policy, or institutional response.",
+    "Clearly define the problem, articulate a specific and feasible course of action, and develop a persuasive argument for why your chosen audience should adopt it. Consider the legal and policy implications of your proposal, relevant competing interests, potential consequences or implementation challenges, and the strongest arguments against your approach.",
+    "Write for your identified audience rather than as a traditional academic research paper. Include legal background and analysis as necessary to support your proposal, but focus on the information and arguments most likely to persuade your audience."
+   ],
+   "criteria": "Clarity and feasibility of the proposal, use of relevant legal and policy analysis, consideration of competing interests and counterarguments, attention to audience, organization, and overall persuasiveness.",
+   "files": [
+    {
+     "label": "Full instructions",
+     "file": "files/assignments/advocacy-brief-instructions.pdf",
+     "pages": 7
+    },
+    {
+     "label": "Grading rubric with performance levels",
+     "file": "files/assignments/advocacy-brief-rubric.pdf",
+     "pages": 5
+    }
+   ],
+   "rubric": [
+    [
+     "Clarity and Feasibility of Proposal",
+     45
+    ],
+    [
+     "Legal and Policy Analysis",
+     45
+    ],
+    [
+     "Competing Interests and Counterarguments",
+     35
+    ],
+    [
+     "Attention to Audience",
+     35
+    ],
+    [
+     "Organization and Clarity",
+     20
+    ],
+    [
+     "Overall Persuasiveness",
+     30
+    ]
+   ]
+  },
+  {
+   "id": "presentation",
+   "name": "Recorded Advocacy Presentation",
+   "points": 90,
+   "length": "Approximately 3 minutes",
+   "paragraphs": [
+    "Building on your Advocacy Brief, you will prepare a short recorded presentation advocating for your proposed response, directed to the same audience identified in your brief and designed to persuade that audience to take a specific action.",
+    "Rather than summarizing your written brief, distill your argument into its most important and persuasive elements. Clearly identify the problem, explain what you want your audience to do, and make the strongest case for why they should act. Reflect the priorities and concerns of your audience and anticipate significant questions or objections where appropriate.",
+    "During the final class session, you will participate in small-group advocacy roundtables where you will practice your presentation, respond to questions and challenges from classmates, and receive feedback before submitting your final recording."
+   ],
+   "criteria": "Clarity and focus of the message, attention to audience, strength and persuasiveness of the argument, effective use of supporting information, organization and delivery, and the ability to communicate a complex information-law issue clearly and concisely.",
+   "files": [
+    {
+     "label": "Full instructions",
+     "file": "files/assignments/presentation-instructions.pdf",
+     "pages": 4
+    },
+    {
+     "label": "Grading rubric with performance levels",
+     "file": "files/assignments/presentation-rubric.pdf",
+     "pages": 6
+    }
+   ],
+   "rubric": [
+    [
+     "Clarity and Focus of Problem and Solution",
+     20
+    ],
+    [
+     "Strength and Persuasiveness of Argument",
+     20
+    ],
+    [
+     "Attention to Audience",
+     15
+    ],
+    [
+     "Effective Use of Supporting Information",
+     15
+    ],
+    [
+     "Organization and Delivery",
+     10
+    ],
+    [
+     "Clarity, Conciseness, and Use of Time",
+     10
+    ]
+   ]
+  }
+ ],
+ "submission": "All assignments are submitted through Canvas.",
+ "points": [
+  [
+   "Participation & In-Class Exercises",
+   60
+  ],
+  [
+   "Information Law Reflections (lowest dropped)",
+   100
+  ],
+  [
+   "Legal Analysis Assignment",
+   140
+  ],
+  [
+   "Advocacy Brief",
+   210
+  ],
+  [
+   "Recorded Advocacy Presentation",
+   90
+  ]
+ ],
+ "scale": [
+  [
+   "A+",
+   "588–600"
+  ],
+  [
+   "A",
+   "558–587"
+  ],
+  [
+   "A-",
+   "540–557"
+  ],
+  [
+   "B+",
+   "528–539"
+  ],
+  [
+   "B",
+   "498–527"
+  ],
+  [
+   "B-",
+   "480–497"
+  ],
+  [
+   "C+",
+   "468–479"
+  ],
+  [
+   "C",
+   "438–467"
+  ],
+  [
+   "C-",
+   "420–437"
+  ],
+  [
+   "D+",
+   "408–419"
+  ],
+  [
+   "D",
+   "378–407"
+  ],
+  [
+   "D-",
+   "360–377"
+  ],
+  [
+   "E",
+   "0–359"
+  ]
+ ],
+ "due": [
+  [
+   "Information Law Reflection 1",
+   "2026-09-09",
+   "week01"
+  ],
+  [
+   "Information Law Reflection 2",
+   "2026-09-16",
+   "week02"
+  ],
+  [
+   "Information Law Reflection 3",
+   "2026-09-23",
+   "week03"
+  ],
+  [
+   "Information Law Reflection 4",
+   "2026-09-30",
+   "week04"
+  ],
+  [
+   "Information Law Reflection 5",
+   "2026-10-07",
+   "week05"
+  ],
+  [
+   "Information Law Reflection 6",
+   "2026-10-14",
+   "week06"
+  ],
+  [
+   "Legal Analysis Topic Proposal",
+   "2026-10-16",
+   "legal-analysis"
+  ],
+  [
+   "Information Law Reflection 7",
+   "2026-10-21",
+   "week07"
+  ],
+  [
+   "Information Law Reflection 8",
+   "2026-10-28",
+   "week08"
+  ],
+  [
+   "Information Law Reflection 9",
+   "2026-11-04",
+   "week09"
+  ],
+  [
+   "Information Law Reflection 10",
+   "2026-11-11",
+   "week10"
+  ],
+  [
+   "Legal Analysis",
+   "2026-11-13",
+   "legal-analysis"
+  ],
+  [
+   "Information Law Reflection 11",
+   "2026-11-18",
+   "week11"
+  ],
+  [
+   "Advocacy Brief",
+   "2026-12-07",
+   "advocacy-brief"
+  ],
+  [
+   "Recorded Presentation",
+   "2026-12-11",
+   "presentation"
+  ]
+ ],
+ "weeks": [
+  {
+   "week": "1",
+   "title": "Introduction to Information Law & Regulatory Frameworks",
+   "module": "week01",
+   "about": "The first hour introduces the class, the instructor, and our expectations of each other. Then we discuss the legal and regulatory structures governing information and technology and consider how law, markets, norms, and technological architecture shape behavior in the digital environment.",
+   "before": [
+    {
+     "text": "How to Read a Legal Opinion, Orin S. Kerr",
+     "reading": "kerr"
+    },
+    {
+     "text": "Cyberspace and the Law of the Horse, Frank Easterbrook",
+     "reading": "lessig-easterbrook"
+    },
+    {
+     "text": "The Law of the Horse: What Cyberlaw Might Teach, Lawrence Lessig",
+     "reading": "lessig-easterbrook"
+    },
+    {
+     "text": "Reno v. ACLU",
+     "case": "reno"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 1: Does Technology Change the Law?"
+   ]
+  },
+  {
+   "week": "2",
+   "title": "Jurisdiction & the Borderless Internet",
+   "module": "week02",
+   "about": "How courts determine jurisdiction over online conduct, and the other challenges that arise when information, platforms, users, and laws cross geographic and national boundaries.",
+   "before": [
+    {
+     "text": "Personal Jurisdiction Primer"
+    },
+    {
+     "text": "Zippo Manufacturing Co. v. Zippo Dot Com, Inc.",
+     "case": "zippo"
+    },
+    {
+     "text": "Introduction: The Yahoo! Case and Conflict of Laws in the Cyberage, Mathias Reimann",
+     "case": "yahoo"
+    },
+    {
+     "text": "Google Inc. v. Equustek Solutions Inc.",
+     "case": "equustek"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 2: One Internet, Many Laws"
+   ]
+  },
+  {
+   "week": "3",
+   "title": "Speech Rights",
+   "module": "week03",
+   "guest": {
+    "text": "Guest presenter: Jack Bernard, Associate General Counsel, University of Michigan",
+    "href": "https://ogc.umich.edu/attorneys-staff/jack-bernard/"
+   },
+   "about": "How constitutional protections for speech and expression apply to digital communications, online activity, and technology itself.",
+   "before": [],
+   "beforeNote": "Listed as TBD in the syllabus.",
+   "after": [
+    "Information Law Reflection 3 (prompt title not listed in the syllabus)"
+   ]
+  },
+  {
+   "week": "4",
+   "title": "Defamation, Section 230, & Harmful Speech",
+   "module": "week04",
+   "about": "Liability for harmful and defamatory online speech, the protections Section 230 gives online intermediaries, and recent efforts to regulate access to harmful content.",
+   "before": [
+    {
+     "text": "Defamation, Cornell Legal Information Institute",
+     "href": "https://www.law.cornell.edu/wex/defamation",
+     "reading": "wex-defamation"
+    },
+    {
+     "text": "Zeran v. America Online, Inc.",
+     "case": "zeran"
+    },
+    {
+     "text": "Anderson v. TikTok",
+     "case": "anderson"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 4: Who Is Responsible for Harmful Online Speech?"
+   ]
+  },
+  {
+   "week": "5",
+   "title": "Copyright I: Foundations, Ownership, and Infringement",
+   "module": "week05",
+   "about": "The purposes and foundations of copyright law, including copyrightable subject matter, authorship and ownership, exclusive rights, and what constitutes infringement.",
+   "before": [
+    {
+     "text": "Copyright Primer (Canvas)",
+     "href": "https://umich.instructure.com/courses/852775/files/47412704?module_item_id=5651879",
+     "reading": "copyright-primer"
+    },
+    {
+     "text": "Feist Publications, Inc. v. Rural Telephone Service Co.",
+     "case": "feist"
+    },
+    {
+     "text": "Burrow-Giles Lithographic Co. v. Sarony",
+     "case": "burrow-giles"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 5: Drawing the Boundaries of Copyright"
+   ]
+  },
+  {
+   "week": "6",
+   "title": "Copyright II: Fair Use",
+   "module": "week06",
+   "about": "The fair use doctrine in depth, and how courts balance copyright owners’ rights against expression, access, technological innovation, and socially beneficial uses.",
+   "before": [
+    {
+     "text": "17 U.S.C. § 107",
+     "href": "https://www.law.cornell.edu/uscode/text/17/107",
+     "statute": "usc17-107",
+     "reading": "usc17-107"
+    },
+    {
+     "text": "Sony v. Universal",
+     "case": "sony"
+    },
+    {
+     "text": "Authors Guild v. Google",
+     "case": "google-books"
+    },
+    {
+     "text": "Fox News v. TVEyes",
+     "case": "tveyes"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 6: Fair Use and Technological Change"
+   ]
+  },
+  {
+   "week": "7",
+   "title": "Copyright III: Technology, Platforms, & Secondary Liability",
+   "module": "week07",
+   "about": "How copyright law responds to technologies that enable copying and distribution, and when platforms and technology providers may be held responsible for others’ infringement.",
+   "before": [
+    {
+     "text": "Sony v. Universal",
+     "case": "sony",
+     "reading": "sony-week7"
+    },
+    {
+     "text": "MGM v. Grokster",
+     "case": "grokster"
+    },
+    {
+     "text": "Cox Communications v. Sony Music",
+     "case": "cox"
+    },
+    {
+     "text": "§ 512: Limitations on Liability Relating to Material Online",
+     "statute": "usc17-512",
+     "reading": "usc17-512"
+    }
+   ],
+   "after": [
+    "Submit Legal Analysis topic proposal by 10/16",
+    "Information Law Reflection 7: Technology and Responsibility"
+   ]
+  },
+  {
+   "week": "8",
+   "title": "Copyright IV: Generative AI",
+   "module": "week08",
+   "about": "Copyright principles applied to generative AI: training data, fair use, authorship, protectability of AI-generated works, licensing, and emerging litigation.",
+   "before": [
+    {
+     "text": "Thaler v. Perlmutter",
+     "case": "thaler"
+    },
+    {
+     "text": "Thomson Reuters v. ROSS Intelligence",
+     "case": "ross"
+    },
+    {
+     "text": "Bartz v. Anthropic",
+     "case": "bartz"
+    },
+    {
+     "text": "Kadrey v. Meta",
+     "case": "kadrey"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 8: Copyright and AI"
+   ]
+  },
+  {
+   "week": "9",
+   "title": "Trademarks & Patent Law",
+   "module": "week09",
+   "about": "How trademark and patent law protect brands, inventions, and innovation in technology-driven markets.",
+   "before": [
+    {
+     "text": "Trademark, Cornell Legal Information Institute",
+     "href": "https://www.law.cornell.edu/wex/trademark",
+     "reading": "wex-trademark"
+    },
+    {
+     "text": "Matal v. Tam",
+     "case": "tam"
+    },
+    {
+     "text": "Patent, Cornell Legal Information Institute",
+     "href": "https://www.law.cornell.edu/wex/patent",
+     "reading": "wex-patent"
+    },
+    {
+     "text": "Association for Molecular Pathology v. Myriad Genetics",
+     "case": "myriad"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 9: Intellectual Property Synthesis"
+   ]
+  },
+  {
+   "week": "10",
+   "title": "Contracts as Private Information Law",
+   "module": "week10",
+   "about": "How contracts, terms of service, licenses, and other private agreements create and restrict rights involving digital information, platforms, technologies, and access to data.",
+   "before": [
+    {
+     "text": "ProCD v. Zeidenberg",
+     "case": "procd"
+    },
+    {
+     "text": "Berman v. Freedom Financial Network",
+     "case": "berman"
+    },
+    {
+     "text": "hiQ Labs v. LinkedIn (2022 district court decision)",
+     "case": "hiq"
+    }
+   ],
+   "after": [
+    "Information Law Reflection 10: Contracts as Private Information Law"
+   ]
+  },
+  {
+   "week": "11",
+   "title": "Privacy, Surveillance, & Data Governance",
+   "module": "week11",
+   "about": "Legal protections for the collection, use, disclosure, and surveillance of personal data by governments, employers, platforms, and other private actors.",
+   "before": [
+    {
+     "text": "Carpenter v. United States",
+     "case": "carpenter"
+    },
+    {
+     "text": "FTC v. Wyndham",
+     "case": "wyndham"
+    },
+    {
+     "text": "Rosenbach v. Six Flags",
+     "case": "rosenbach"
+    }
+   ],
+   "after": [
+    "Submit your Legal Analysis final draft by 11/13",
+    "Information Law Reflection 11: Privacy, Surveillance & Data Governance"
+   ]
+  },
+  {
+   "week": "12",
+   "title": "Accountability, Liability, & Emerging Information Law Problems",
+   "module": "week12",
+   "about": "How existing legal frameworks address harms caused by AI and other systems, including discrimination, transparency, negligence, product liability, and responsibility for algorithmic decisions.",
+   "before": [
+    {
+     "text": "In re: Social Media Litigation",
+     "case": "social-media"
+    },
+    {
+     "text": "Mobley v. Workday",
+     "case": "mobley"
+    },
+    {
+     "text": "Amazon v. Perplexity",
+     "case": "perplexity"
+    }
+   ],
+   "after": [
+    "None. Enjoy Thanksgiving break!"
+   ]
+  },
+  {
+   "week": "13",
+   "title": "No class: Thanksgiving break",
+   "module": null,
+   "about": "",
+   "before": [],
+   "after": []
+  },
+  {
+   "week": "14",
+   "title": "Advocacy: How We Change Information Law",
+   "module": "week14",
+   "about": "How litigation, legislation, regulation, institutional decision-making, and public advocacy can be used to influence information policy and respond to gaps in existing law.",
+   "before": [],
+   "beforeNote": "None listed in the syllabus.",
+   "after": [
+    "Advocacy Brief due by 12/07"
+   ]
+  },
+  {
+   "week": "15",
+   "title": "Advocacy Project Roundtables",
+   "module": "week14",
+   "about": "In the final class session, students participate in small-group roundtables, practicing the proposal developed for their Advocacy Presentation for the intended decision-making audience. Classmates ask questions, challenge assumptions, and give feedback before students submit their final recorded presentations.",
+   "before": [],
+   "beforeNote": "None listed in the syllabus.",
+   "after": [
+    "Recorded Advocacy Presentation due 12/11"
+   ]
+  }
+ ],
+ "policies": [
+  {
+   "title": "Course policies",
+   "items": [
+    "Students are required to use the University email account system for this course.",
+    "Students are expected to arrive to class on time and complete assignments and readings per the course schedule.",
+    "Please keep phones and other electronic devices on silent during class."
+   ]
+  },
+  {
+   "title": "Attendance",
+   "paragraphs": [
+    "Your attendance and participation are essential to your success and the success of your classmates. Generally, missing one class is not a problem. Missing more than two classes (if unexcused or not due to extenuating circumstances) will result in a loss of participation points.",
+    "If you do miss a class, find out what you missed (handouts, changes to the syllabus, and so on), first from a fellow student. Talk to the instructor in advance about special circumstances where repeated absences are unavoidable."
+   ]
+  },
+  {
+   "title": "Use of AI and academic misconduct",
+   "paragraphs": [
+    "Because the course focuses on information technology and, in part, the regulation and policy implications of AI, the class will discuss and debate the use of AI in many facets of society, including education. The instructor adopts the following policy, from Holly Fernandez Lynch (University of Pennsylvania):",
+    "You may use AI programs (e.g. ChatGPT, Claude, Gemini) to help brainstorm and organize your ideas. However, material generated by these programs may be inaccurate, incomplete, or otherwise problematic, and use may also stifle your own independent thinking and creativity.",
+    "You may not submit any work generated by an AI program as your own. If you include material generated by an AI program, cite it like any other reference material (with due consideration for the quality of the reference, which may be poor).",
+    "UMSI’s academic and professional integrity policy for the MHI/MSI program, found in the MHI/MSI Student Handbook, applies to this course."
+   ]
+  },
+  {
+   "title": "Accommodations for students with disabilities",
+   "paragraphs": [
+    "If you think you need an accommodation for a disability, let the instructor know at your earliest convenience. Some aspects of the course, the in-class presentations, and the way it is taught may be modified to facilitate your participation and progress. The instructor will work with the Office of Services for Students with Disabilities (SSD) to determine appropriate accommodations and will treat any information you provide as confidentially as possible.",
+    "SSD (734-763-3000) recommends requesting disability-related academic accommodations through the Accommodate system."
+   ],
+   "link": {
+    "text": "Services for Students with Disabilities",
+    "href": "https://ssd.umich.edu/"
+   }
+  },
+  {
+   "title": "Mental health and wellbeing",
+   "paragraphs": [
+    "The University of Michigan is committed to advancing the mental health and wellbeing of its students. If you or someone you know is feeling overwhelmed, depressed, or in need of support, contact Counseling and Psychological Services (CAPS) at (734) 764-8312, during and after hours, on weekends and holidays, or through its counselors on North and Central Campus.",
+    "If the source of your stress is academic, contact UMSI’s academic success team at umsi.academicsuccess@umich.edu or the instructor so you can find solutions together."
+   ],
+   "link": {
+    "text": "Counseling and Psychological Services (CAPS)",
+    "href": "https://caps.umich.edu/"
+   }
+  }
+ ]
+}

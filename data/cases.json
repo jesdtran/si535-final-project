@@ -1,0 +1,1456 @@
+[
+ {
+  "id": "reno",
+  "name": "Reno v. ACLU",
+  "shortName": "Reno v. ACLU",
+  "citation": "521 U.S. 844 (1997)",
+  "court": "U.S. Supreme Court",
+  "year": 1997,
+  "modules": [
+   "week01"
+  ],
+  "areas": [
+   "speech",
+   "foundations"
+  ],
+  "role": "assigned",
+  "outcome": "CDA provisions struck down",
+  "outcomeType": "against",
+  "facts": "Congress passed the Communications Decency Act of 1996, which restricted “indecent” and “patently offensive” online communications that minors could access. The ACLU challenged those provisions. A federal district court found them unconstitutional and blocked enforcement, and the government appealed directly to the Supreme Court.",
+  "issue": "Did the CDA's restrictions on indecent and patently offensive Internet communications violate the First Amendment?",
+  "holding": "Yes. The restrictions violated the First Amendment because they broadly suppressed speech that adults have a constitutional right to receive and send.",
+  "reasoning": [
+   "The Internet deserved full First Amendment protection, not the reduced protection given to broadcast media.",
+   "The CDA was too broad and too vague. It burdened protected adult speech, and less restrictive alternatives existed.",
+   "Technology at the time made the government's proposed solutions, such as age verification, especially burdensome.",
+   "Justice O'Connor partly concurred and partly dissented. She was open to “zoning” the Internet into adult and minor spaces if technology made that feasible. Her disagreement was mostly about what technology could do, not about constitutional principle."
+  ],
+  "verified": "opinion",
+  "source": "Week 1 slides 25–31; Week 1 Activity Sheet; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/521/844/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./521/844/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "A three-judge district court made extensive findings of fact and preliminarily enjoined enforcement of the challenged provisions. The government appealed to the Supreme Court under the Act's special review provisions, and the Court agreed with the district court that the statute abridged the freedom of speech."
+ },
+ {
+  "id": "zippo",
+  "name": "Zippo Manufacturing Co. v. Zippo Dot Com, Inc.",
+  "shortName": "Zippo",
+  "citation": "952 F. Supp. 1119 (W.D. Pa. 1997)",
+  "court": "U.S. District Court, W.D. Pennsylvania",
+  "year": 1997,
+  "modules": [
+   "week02"
+  ],
+  "areas": [
+   "jurisdiction"
+  ],
+  "role": "assigned",
+  "outcome": "Jurisdiction existed",
+  "outcomeType": "for",
+  "facts": "Zippo Dot Com, a California company, ran a news service website accessible in Pennsylvania. It had about 3,000 paying Pennsylvania subscribers and contracted with Pennsylvania Internet access providers. Zippo Manufacturing, a Pennsylvania company, sued it there.",
+  "issue": "Could a Pennsylvania court exercise personal jurisdiction over a California website operator?",
+  "holding": "Yes. By knowingly entering into repeated commercial relationships with Pennsylvania residents, Dot Com purposefully availed itself of doing business in Pennsylvania.",
+  "reasoning": [
+   "Mere accessibility of a website in a state is not enough; otherwise every site would be subject to jurisdiction everywhere.",
+   "The court described a sliding scale: passive sites, interactive sites, and sites clearly doing business in the forum.",
+   "Dot Com's subscriber contracts and ISP agreements, not interactivity alone, did the real work."
+  ],
+  "verified": "opinion",
+  "source": "Week 2 slides 9–15; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.%20Supp./952/1119/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "Zippo Manufacturing sued in the Western District of Pennsylvania. Dot Com moved to dismiss for lack of personal jurisdiction and improper venue, or to transfer. The court denied the motion."
+ },
+ {
+  "id": "yahoo",
+  "name": "The Yahoo! case (LICRA v. Yahoo!)",
+  "shortName": "Yahoo! (LICRA)",
+  "citation": "Reimann, Introduction: The Yahoo! Case and Conflict of Laws in the Cyberage",
+  "court": "French courts; U.S. federal courts",
+  "year": null,
+  "modules": [
+   "week02"
+  ],
+  "areas": [
+   "jurisdiction",
+   "speech"
+  ],
+  "role": "assigned",
+  "outcome": "Conflict left unresolved",
+  "outcomeType": "mixed",
+  "facts": "A French court ordered Yahoo! to block French users from accessing auctions of Nazi memorabilia, which French law prohibits. Restricting that material in the U.S. would raise serious First Amendment concerns. Yahoo! sought a U.S. ruling that the French order could not be enforced against it.",
+  "issue": "When two countries legitimately regulate the same globally available information differently, whose law should govern?",
+  "holding": "The assigned reading frames this as a problem rather than a rule. The Ninth Circuit ultimately dismissed Yahoo!'s U.S. action without resolving the underlying conflict between French law and the First Amendment.",
+  "reasoning": [
+   "Provider-country rule: speakers don't have to comply with every country's law, but the home country's choices are exported everywhere.",
+   "Recipient-country rule: countries can protect their residents, but the most restrictive country can effectively regulate global information.",
+   "Geographic filtering changes what is feasible without answering which approach is right."
+  ],
+  "verified": "slides",
+  "source": "Week 2 slides 17–22; Week 2 Activity Sheet",
+  "opinionUrl": null,
+  "opinionUrlLabel": null,
+  "opinionNote": "This entry follows the assigned Reimann reading about the dispute, not a single opinion. Search for the underlying decisions rather than relying on a guessed link."
+ },
+ {
+  "id": "equustek",
+  "name": "Google Inc. v. Equustek Solutions Inc.",
+  "shortName": "Google v. Equustek",
+  "citation": "2017 SCC 34",
+  "court": "Supreme Court of Canada",
+  "year": 2017,
+  "modules": [
+   "week02"
+  ],
+  "areas": [
+   "jurisdiction"
+  ],
+  "role": "assigned",
+  "outcome": "Worldwide order upheld",
+  "outcomeType": "for",
+  "facts": "Equustek alleged that its former distributor, Datalink, stole its trade secrets and sold a competing product. Datalink ignored court orders and kept selling worldwide through websites from an unknown location. Google, which was not accused of wrongdoing, refused to de-index the sites globally, and Equustek sought an injunction requiring it to.",
+  "issue": "Can a court order a non-party search engine, before trial, to de-index a wrongdoer's websites worldwide?",
+  "holding": "Yes. The majority upheld the interlocutory injunction requiring Google to de-index Datalink's websites globally.",
+  "reasoning": [
+   "The harm was global, and a Canada-only order would be ineffective.",
+   "Google was central to Datalink's ability to continue the harm, and Google could technically comply.",
+   "If the order conflicted with another country's law, Google could apply to modify it.",
+   "Dissent (Côté and Rowe JJ.): Google was an innocent non-party, the order was effectively final and of doubtful effectiveness, it required continuing supervision, and alternatives existed, such as pursuing Datalink's assets in France."
+  ],
+  "proceduralHistory": "Equustek sued Datalink in British Columbia. The B.C. Supreme Court granted an interlocutory injunction ordering Google, a non-party, to de-index Datalink's websites worldwide. The B.C. Court of Appeal dismissed Google's appeal, and the Supreme Court of Canada upheld the order.",
+  "governingLaw": "Canadian law on interlocutory injunctions, using the three-part RJR-MacDonald test, applied to a non-party.",
+  "significance": "A leading example of a national court ordering a global remedy against an intermediary that did nothing wrong itself.",
+  "courseRelevance": "Week 2 uses it to separate the remedy question (how far an order can reach) from jurisdiction and choice of law.",
+  "nuances": [
+   "The order was interlocutory, made before any trial on the merits.",
+   "The dissent's concerns about restraint and effectiveness are part of the course discussion, not the holding."
+  ],
+  "verified": "opinion",
+  "source": "Week 2 slides 23–26; supplied edited opinion",
+  "opinionUrl": "https://www.canlii.org/en/ca/scc/doc/2017/2017scc34/2017scc34.html",
+  "opinionUrlLabel": "Read the opinion on CanLII",
+  "opinionNote": null
+ },
+ {
+  "id": "zeran",
+  "name": "Zeran v. America Online, Inc.",
+  "shortName": "Zeran v. AOL",
+  "citation": "129 F.3d 327 (4th Cir. 1997)",
+  "court": "U.S. Court of Appeals, Fourth Circuit",
+  "year": 1997,
+  "modules": [
+   "week04"
+  ],
+  "areas": [
+   "platform"
+  ],
+  "role": "assigned",
+  "outcome": "Claim barred by § 230",
+  "outcomeType": "against",
+  "facts": "After the Oklahoma City bombing, an anonymous AOL user posted ads for offensive T-shirts and listed Kenneth Zeran's phone number. Zeran had nothing to do with the ads, received threatening calls, and repeatedly asked AOL to remove the posts and stop new ones.",
+  "issue": "Does Section 230 bar a claim that AOL was negligent for failing to remove defamatory third-party content after receiving notice?",
+  "holding": "Yes. A notice-based claim still seeks to hold AOL liable for exercising a publisher's traditional functions, which Section 230 forbids.",
+  "reasoning": [
+   "Deciding whether to publish, withdraw, postpone, or alter content is a publisher function.",
+   "Notice-based liability would push platforms to remove any challenged content rather than investigate, chilling speech.",
+   "The court assumed huge volumes of user content that a provider could not practically screen."
+  ],
+  "verified": "opinion",
+  "source": "Week 4 slides 15–18; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/129/327/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "Zeran's suit against AOL was transferred to the Eastern District of Virginia. AOL raised § 230 as a defense and won judgment on the pleadings. The Fourth Circuit affirmed."
+ },
+ {
+  "id": "anderson",
+  "name": "Anderson v. TikTok, Inc.",
+  "shortName": "Anderson v. TikTok",
+  "citation": "No. 22-3061 (3d Cir. Aug. 27, 2024)",
+  "court": "U.S. Court of Appeals, Third Circuit",
+  "year": 2024,
+  "modules": [
+   "week04"
+  ],
+  "areas": [
+   "platform",
+   "speech"
+  ],
+  "role": "assigned",
+  "outcome": "§ 230 did not bar recommendation claims",
+  "outcomeType": "for",
+  "facts": "TikTok's algorithm recommended “Blackout Challenge” videos to ten-year-old Nylah Anderson on her personalized For You Page. She attempted the challenge and died. Her mother sued TikTok under state law, and the district court dismissed the case under Section 230.",
+  "issue": "Is TikTok's algorithmic recommendation of third-party videos protected publishing under Section 230, or TikTok's own conduct?",
+  "holding": "TikTok's algorithm, which curates and recommends a tailored compilation of videos, is TikTok's own expressive activity, its first-party speech. Section 230 does not bar claims based on it. The court reversed in part, vacated in part, and remanded.",
+  "reasoning": [
+   "The algorithm considers age, demographics, interactions, and other data. It is not driven solely by what the user searched for.",
+   "Relying on the Supreme Court's recognition that curating content is expressive activity, the court treated the recommendations as TikTok's own speech.",
+   "A partial concurrence agreed that the mere presence of the videos was protected, but not TikTok's knowing distribution and targeted recommendation of them."
+  ],
+  "proceduralHistory": "The district court dismissed the complaint, holding that Section 230 immunized TikTok. The Third Circuit reversed in part, vacated in part, and remanded.",
+  "governingLaw": "47 U.S.C. § 230(c)(1), read alongside the Supreme Court's discussion of algorithmic curation as expressive activity in Moody v. NetChoice.",
+  "significance": "Treats a platform's algorithmic recommendations as its own first-party speech, outside Section 230's protection for third-party content.",
+  "courseRelevance": "Week 4 pairs it with Zeran to ask when a platform stops publishing others' content and starts engaging in its own conduct.",
+  "nuances": [
+   "The court decided only that Section 230 did not bar these claims. It did not decide TikTok was liable.",
+   "Judge Matey, concurring in part and dissenting in part, argued for a narrower reading of § 230 and noted criticism of Zeran. That separate opinion is not the holding.",
+   "Other circuits draw the hosting/recommending line differently."
+  ],
+  "verified": "opinion",
+  "source": "Week 4 slides 23–27; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Anderson%20v.%20TikTok%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "burrow-giles",
+  "name": "Burrow-Giles Lithographic Co. v. Sarony",
+  "shortName": "Burrow-Giles",
+  "citation": "111 U.S. 53 (1884)",
+  "court": "U.S. Supreme Court",
+  "year": 1884,
+  "modules": [
+   "week05"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Photograph protected; Sarony is its author",
+  "outcomeType": "for",
+  "facts": "Napoleon Sarony photographed Oscar Wilde. Burrow-Giles made and sold lithographic copies without permission. It did not deny copying; it argued that a photograph is not a “writing” and a photographer is not an “author” under the Constitution.",
+  "issue": "Can Congress extend copyright to photographs, and is a photographer an author?",
+  "holding": "Yes. This photograph was an original work of art, the product of Sarony's intellectual invention, so Sarony was its author and the copyright was valid.",
+  "reasoning": [
+   "An author is the one to whom something owes its origin. “Writings” includes all forms by which an author's ideas are given visible expression.",
+   "Sarony's choices of pose, costume, draperies, lighting, and expression made the image his original intellectual conception.",
+   "The Court left open whether an ordinary, merely mechanical photograph would qualify."
+  ],
+  "proceduralHistory": "Sarony won in the federal circuit court. The Supreme Court affirmed.",
+  "governingLaw": "The Constitution's Intellectual Property Clause and the federal statute extending copyright to photographs.",
+  "significance": "Defined an 'author' as the person to whom a work owes its origin, and accepted that a photograph can reflect an author's original intellectual conception.",
+  "courseRelevance": "Week 5's model for how copyright absorbed a new machine. Week 8 returns to it for AI authorship.",
+  "nuances": [
+   "The Court relied on Sarony's specific creative choices (pose, lighting, costume) and left open whether an ordinary mechanical photograph would be protected."
+  ],
+  "verified": "opinion",
+  "source": "Week 5 slides 16–25; supplied opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/111/53/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./111/53/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "feist",
+  "name": "Feist Publications, Inc. v. Rural Telephone Service Co.",
+  "shortName": "Feist",
+  "citation": "499 U.S. 340 (1991)",
+  "court": "U.S. Supreme Court",
+  "year": 1991,
+  "modules": [
+   "week05"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "No infringement; white pages not original",
+  "outcomeType": "against",
+  "facts": "Rural published a white-pages directory of its subscribers. Feist, building a larger regional directory, asked to license the listings. Rural refused, and Feist copied them anyway, including four fictitious listings Rural had planted to catch copying.",
+  "issue": "Did copying names, towns, and phone numbers from a white-pages directory infringe copyright?",
+  "holding": "No. Facts are not copyrightable, and Rural's alphabetical listing of all subscribers lacked the minimal creativity needed to protect the selection or arrangement. Feist copied only uncopyrightable material.",
+  "reasoning": [
+   "Originality, a constitutional requirement, means independent creation plus a modicum of creativity.",
+   "Facts are discovered, not created. A compilation's protection is thin and extends only to original selection, coordination, or arrangement.",
+   "The Court rejected sweat of the brow: copyright rewards originality, not effort."
+  ],
+  "proceduralHistory": "The district court granted summary judgment to Rural. The Tenth Circuit affirmed. The Supreme Court reversed.",
+  "governingLaw": "The Copyright Act's originality requirement (17 U.S.C. § 102(a)) and the constitutional meaning of 'authors' and 'writings'.",
+  "significance": "Rejected 'sweat of the brow': effort alone does not make facts or an obvious arrangement of them copyrightable.",
+  "courseRelevance": "Week 5's anchor for originality. It also explains why database owners turn to contracts in Week 10 (ProCD).",
+  "nuances": [
+   "Compilations can be protected when selection or arrangement is creative. Protection then covers only that creative element, not the underlying facts.",
+   "Copying is not the same as infringement: Feist did copy, but only unprotected facts."
+  ],
+  "verified": "opinion",
+  "source": "Week 5 slides 30–41; supplied opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/499/340/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./499/340/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "sony",
+  "name": "Sony Corp. of America v. Universal City Studios, Inc.",
+  "shortName": "Sony (Betamax)",
+  "citation": "464 U.S. 417 (1984)",
+  "court": "U.S. Supreme Court",
+  "year": 1984,
+  "modules": [
+   "week06",
+   "week07"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Fair use",
+  "outcomeType": "for",
+  "facts": "Sony sold the Betamax video recorder. Consumers used it to record free over-the-air television to watch at a more convenient time. Film studios sued Sony for contributory infringement.",
+  "issue": "Was home time-shifting of free broadcast television a fair use, and could Sony be liable for selling a device consumers used to copy?",
+  "holding": "Private, noncommercial time-shifting was fair use. Because the Betamax was capable of substantial noninfringing uses, Sony was not liable for contributory infringement.",
+  "reasoning": [
+   "Factor 1: home time-shifting was private and noncommercial.",
+   "Factor 3: copying the whole program was reasonable, because viewers watched a program they were invited to see for free.",
+   "Factor 4: the studios did not show that the practice was likely to meaningfully harm the market for their works.",
+   "The Court borrowed patent law's staple-article-of-commerce doctrine.",
+   "Liability based only on a product's potential for misuse would discourage useful technology.",
+   "The lawful uses must be substantial, not merely conceivable."
+  ],
+  "verified": "opinion",
+  "source": "Week 6 slides 10–22; Week 7 slides 5–7; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/464/417/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "holdingSecondary": "No. Selling copying equipment is not contributory infringement if the product is widely used for legitimate purposes. It need only be capable of substantial noninfringing uses.",
+  "courseRelevance": "Week 6 reads Sony for fair use (time-shifting). Week 7 reads it for secondary liability (substantial noninfringing uses).",
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./464/417/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "After a lengthy trial, the district court entered judgment for Sony. The Ninth Circuit reversed, holding Sony liable for contributory infringement. The Supreme Court reversed the Ninth Circuit."
+ },
+ {
+  "id": "google-books",
+  "name": "Authors Guild v. Google, Inc.",
+  "shortName": "Authors Guild v. Google",
+  "citation": "804 F.3d 202 (2d Cir. 2015)",
+  "court": "U.S. Court of Appeals, Second Circuit",
+  "year": 2015,
+  "modules": [
+   "week06"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Fair use",
+  "outcomeType": "for",
+  "facts": "Google scanned millions of books, including copyrighted ones, to build a full-text search tool. Searchers could see which books contained a term and view limited snippets, with limits on how many snippets any user could see. Google also gave participating libraries digital copies of their own books.",
+  "issue": "Was copying entire books to provide search and limited snippet views a fair use?",
+  "holding": "Yes. Search and snippet view were highly transformative, the snippets did not provide a meaningful substitute for the books, and giving libraries copies of their own books was not infringement.",
+  "reasoning": [
+   "Factor 1: making books searchable served a different purpose than reading them. Google's commercial motivation did not outweigh that.",
+   "Factor 3: full-text copying was necessary for search to work, while what users could see was limited to snippets.",
+   "Factor 4: snippets were too fragmentary to replace buying the book."
+  ],
+  "proceduralHistory": "The district court granted summary judgment to Google on fair use. The Second Circuit affirmed.",
+  "governingLaw": "17 U.S.C. § 107 (fair use).",
+  "significance": "Full-text copying to build search and limited snippet views was highly transformative and did not substitute for the books.",
+  "courseRelevance": "Week 6 compares it with TVEyes. Week 8's AI training cases build on its idea of a transformative purpose.",
+  "nuances": [
+   "Google's commercial motivation did not outweigh the transformative purpose.",
+   "Limits on how many snippets users could see were important to factor 3 and factor 4."
+  ],
+  "verified": "opinion",
+  "source": "Week 6 slides 25–34; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/804/202/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "tveyes",
+  "name": "Fox News Network, LLC v. TVEyes, Inc.",
+  "shortName": "Fox News v. TVEyes",
+  "citation": "883 F.3d 169 (2d Cir. 2018)",
+  "court": "U.S. Court of Appeals, Second Circuit",
+  "year": 2018,
+  "modules": [
+   "week06"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Not fair use (Watch function)",
+  "outcomeType": "against",
+  "facts": "TVEyes recorded television broadcasts around the clock and made them text-searchable for paying subscribers. Its Watch function let subscribers view up to ten-minute clips of matching broadcasts. Fox challenged only the Watch function, not the searchable database.",
+  "issue": "Was TVEyes's Watch function, which let subscribers view substantial clips of Fox's programming, a fair use?",
+  "holding": "No. Although the Watch function was modestly transformative, it made virtually all the Fox content subscribers wanted available to them and usurped a market Fox could license.",
+  "reasoning": [
+   "Factor 1: letting users watch content efficiently was somewhat transformative, but only modestly, and the use was commercial.",
+   "Factor 3: ten-minute clips of short news segments often gave users all of what they wanted.",
+   "Factor 4: TVEyes profited from access Fox could license itself, depriving Fox of licensing revenue."
+  ],
+  "proceduralHistory": "The district court held much of TVEyes's service was fair use. The Second Circuit reversed as to the Watch function and remanded to revise the injunction.",
+  "governingLaw": "17 U.S.C. § 107 (fair use).",
+  "significance": "Even a modestly transformative service is not fair use when it gives users most of what they want from the original and takes a market the owner could license.",
+  "courseRelevance": "The Week 6 counterpoint to Google Books: what users receive matters more than what is copied behind the scenes.",
+  "nuances": [
+   "Fox challenged only the Watch function, not the searchable index.",
+   "A concurring judge agreed with the result but not all of the reasoning."
+  ],
+  "verified": "opinion",
+  "source": "Week 6 slides 35–41; Week 6 small-group activity; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/883/169/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "corellium",
+  "name": "Apple Inc. v. Corellium, Inc.",
+  "shortName": "Apple v. Corellium",
+  "citation": "11th Cir. 2023",
+  "court": "U.S. Court of Appeals, Eleventh Circuit",
+  "year": 2023,
+  "modules": [
+   "week06"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "lecture",
+  "outcome": "Fair use",
+  "outcomeType": "for",
+  "facts": "Corellium sold software that let security researchers run a virtual version of iOS on non-Apple hardware and inspect and test it in ways an ordinary iPhone doesn't allow. The product required essentially all of iOS.",
+  "issue": "Was Corellium's commercial use of essentially the entire iOS operating system a fair use?",
+  "holding": "Yes, as presented in lecture. A commercial use of essentially the whole work was still fair use.",
+  "reasoning": [
+   "Purpose: security research was a different, moderately transformative purpose.",
+   "Nature: iOS is highly functional software.",
+   "Amount: using the entire operating system was reasonably necessary for effective security research.",
+   "Market: Corellium did not substitute for ordinary consumer use of iOS."
+  ],
+  "verified": "slides",
+  "source": "Week 6 slides 42–46",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Apple%20Inc.%20v.%20Corellium%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "redigi",
+  "name": "Capitol Records, LLC v. ReDigi Inc.",
+  "shortName": "Capitol Records v. ReDigi",
+  "citation": "910 F.3d 649 (2d Cir. 2018)",
+  "court": "U.S. Court of Appeals, Second Circuit",
+  "year": 2018,
+  "modules": [
+   "week06"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "lecture",
+  "outcome": "Not protected by first sale or fair use",
+  "outcomeType": "against",
+  "facts": "ReDigi ran a marketplace for reselling lawfully purchased digital music files. Its system transferred the file to the buyer and tried to ensure only one usable copy remained.",
+  "issue": "Do first sale or fair use protect reselling digital music through a system that makes a new copy during transfer?",
+  "holding": "No. First sale covers distributing a particular copy, but ReDigi's transfers reproduced the recordings. The resales were not fair use.",
+  "reasoning": [
+   "Transferring a digital file creates a new reproduction on the buyer's device, which first sale does not authorize.",
+   "The copies supported the same consumption of the same work.",
+   "Resold copies directly compete with authorized new copies, harming the market."
+  ],
+  "verified": "slides",
+  "source": "Week 6 slides 47–51",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/910/649/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "grokster",
+  "name": "MGM Studios Inc. v. Grokster, Ltd.",
+  "shortName": "MGM v. Grokster",
+  "citation": "545 U.S. 913 (2005)",
+  "court": "U.S. Supreme Court",
+  "year": 2005,
+  "modules": [
+   "week07"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Inducement liability recognized",
+  "outcomeType": "for",
+  "facts": "Grokster and StreamCast distributed free peer-to-peer software that users overwhelmingly used to share copyrighted music and films. The companies courted former Napster users, developed no filtering tools, and earned advertising revenue that grew with use.",
+  "issue": "Can a distributor of software with lawful uses be liable for users' infringement when it promoted infringing use?",
+  "holding": "Yes. One who distributes a device with the object of promoting its use to infringe, as shown by clear expression or other affirmative steps to foster infringement, is liable for the resulting infringement by third parties.",
+  "reasoning": [
+   "Sony limits liability based merely on a product's design or distribution. It does not protect purposeful encouragement.",
+   "Targeting Napster users and promoting the software for copyrighted music showed unlawful intent.",
+   "Failure to filter and ad-driven revenue were supporting evidence, not independent grounds for liability."
+  ],
+  "proceduralHistory": "The district court granted summary judgment to Grokster and StreamCast. The Ninth Circuit affirmed, reading Sony to protect them. The Supreme Court vacated and remanded.",
+  "governingLaw": "Common-law secondary liability for copyright infringement, including the Sony rule.",
+  "significance": "Recognized inducement liability: distributing a product with the object of promoting infringement, shown by clear expression or affirmative steps.",
+  "courseRelevance": "Week 7's capability-versus-intent pairing with Sony.",
+  "nuances": [
+   "Grokster did not overrule Sony. It added a separate basis for liability.",
+   "Failing to filter and ad revenue supported the inference of intent but were not enough alone."
+  ],
+  "verified": "opinion",
+  "source": "Week 7 slides 11–17; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/545/913/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./545/913/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "cox",
+  "name": "Cox Communications, Inc. v. Sony Music Entertainment",
+  "shortName": "Cox v. Sony Music",
+  "citation": "607 U.S. 583 (2026)",
+  "court": "U.S. Supreme Court",
+  "year": 2026,
+  "modules": [
+   "week07"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "Cox not contributorily liable",
+  "outcomeType": "against",
+  "facts": "Cox provided internet access to millions of subscribers. Music copyright owners sent large numbers of infringement notices tied to subscriber IP addresses. Cox warned or suspended some subscribers but kept serving others. A jury awarded $1 billion, and the Fourth Circuit affirmed contributory liability.",
+  "issue": "Is an internet provider contributorily liable for continuing to serve subscribers it knows are associated with infringement?",
+  "holding": "No. Contributory liability requires intent that the service be used to infringe, shown by inducing infringement or providing a service tailored to it. Merely providing a service to the general public with knowledge that some users will infringe is not enough.",
+  "reasoning": [
+   "Internet access has overwhelmingly lawful uses.",
+   "Cox did not encourage infringement and did not tailor its service to it.",
+   "The Court decided only contributory liability. Vicarious liability and DMCA repeat-infringer obligations were not resolved."
+  ],
+  "proceduralHistory": "Record companies won a billion-dollar jury verdict against Cox. The Fourth Circuit upheld contributory liability. The Supreme Court reversed.",
+  "governingLaw": "Contributory copyright liability, drawing on Sony and Grokster.",
+  "significance": "Contributory liability requires intent, shown by inducement or a service tailored to infringement. Knowingly continuing to provide general internet service is not enough.",
+  "courseRelevance": "Week 7 uses it to ask whether knowledge alone can make an intermediary liable.",
+  "nuances": [
+   "The decision concerns contributory liability for a general-purpose service. It does not say ISPs can never be liable."
+  ],
+  "verified": "opinion",
+  "source": "Week 7 slides 19–26; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Cox%20Communications%22%20%22Sony%20Music%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "napster",
+  "name": "A&M Records, Inc. v. Napster, Inc.",
+  "shortName": "A&M Records v. Napster",
+  "citation": "9th Cir. 2001",
+  "court": "U.S. Court of Appeals, Ninth Circuit",
+  "year": 2001,
+  "modules": [
+   "week07"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "lecture",
+  "outcome": "Secondary liability supported",
+  "outcomeType": "for",
+  "facts": "Napster ran a centralized index that helped users locate music files on one another's computers.",
+  "issue": "Could Napster be secondarily liable for users' file sharing?",
+  "holding": "As presented in lecture, the record supported secondary liability, based on Napster's knowledge of specific infringement and its ability to act through its central system.",
+  "reasoning": [
+   "A central index let Napster identify and block infringing files.",
+   "Knowledge and material contribution were central to the analysis."
+  ],
+  "verified": "slides",
+  "source": "Week 7 slides 16–17",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22A%26M%20Records%22%20Napster&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "shelter-capital",
+  "name": "UMG Recordings, Inc. v. Shelter Capital Partners LLC (Veoh)",
+  "shortName": "UMG v. Shelter Capital (Veoh)",
+  "citation": "9th Cir. 2013",
+  "court": "U.S. Court of Appeals, Ninth Circuit",
+  "year": 2013,
+  "modules": [
+   "week07"
+  ],
+  "areas": [
+   "copyright"
+  ],
+  "role": "lecture",
+  "outcome": "§ 512(c) safe harbor applied",
+  "outcomeType": "against",
+  "facts": "Veoh hosted user-uploaded videos, automatically converted them for streaming, and earned revenue. Some uploads infringed music copyrights.",
+  "issue": "Did Veoh qualify for the § 512(c) hosting safe harbor?",
+  "holding": "As presented in lecture, yes on the issues presented. Automated processing fell within § 512(c), and the ability to remove content did not by itself amount to the statutory right and ability to control.",
+  "reasoning": [
+   "Treating the takedown capability the statute requires as disqualifying would undermine the statute.",
+   "General awareness of infringement is not specific knowledge."
+  ],
+  "verified": "slides",
+  "source": "Week 7 slides 29–31 (speaker notes)",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22UMG%20Recordings%22%20%22Shelter%20Capital%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "thaler",
+  "name": "Thaler v. Perlmutter",
+  "shortName": "Thaler v. Perlmutter",
+  "citation": "D.C. Cir. 2025",
+  "court": "U.S. Court of Appeals, D.C. Circuit",
+  "year": 2025,
+  "modules": [
+   "week08"
+  ],
+  "areas": [
+   "copyright",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "No copyright for an AI-authored work",
+  "outcomeType": "against",
+  "facts": "Stephen Thaler sought to register A Recent Entrance to Paradise, listing his AI system, the Creativity Machine, as its sole author. The Copyright Office refused for lack of human authorship.",
+  "issue": "Can a work generated autonomously by an AI system, with the machine listed as author, be registered?",
+  "holding": "No. The Copyright Act requires all eligible work to be authored in the first instance by a human being. The court did not reach whether the Constitution requires human authorship, and it held that Thaler waived his argument that he himself was the author.",
+  "reasoning": [
+   "Many provisions of the Act (life-of-author terms, inheritance, signatures, nationality) only make sense for human authors.",
+   "The case concerned a work represented as autonomously generated, not a human using AI as a tool.",
+   "Whether AI-assisted works contain enough human expression was left for case-by-case analysis."
+  ],
+  "proceduralHistory": "The Copyright Office refused to register a work listing an AI system as author. The district court upheld the refusal. The D.C. Circuit affirmed.",
+  "governingLaw": "The Copyright Act of 1976.",
+  "significance": "The Act requires a work to be authored in the first instance by a human being.",
+  "courseRelevance": "Week 8's authorship question, separate from training and output questions.",
+  "nuances": [
+   "The court did not decide whether the Constitution itself requires human authorship.",
+   "It did not decide how much human contribution makes an AI-assisted work protectable.",
+   "Thaler's argument that he was the author was not properly preserved, so the court did not reach it."
+  ],
+  "verified": "opinion",
+  "source": "Week 8 slides 6–7; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Thaler%20v.%20Perlmutter%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "ross",
+  "name": "Thomson Reuters v. ROSS Intelligence",
+  "shortName": "Thomson Reuters v. ROSS",
+  "citation": "3d Cir. Sept. 29, 2026",
+  "court": "U.S. Court of Appeals, Third Circuit",
+  "year": 2026,
+  "modules": [
+   "week08"
+  ],
+  "areas": [
+   "copyright",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Headnotes protected; not fair use",
+  "outcomeType": "for",
+  "facts": "ROSS, a start-up founded to build an AI legal research tool, wanted to compete with Westlaw. To train its AI, it hired LegalEase Solutions to write about 25,000 training memos of legal questions and answers, and the memo drafters used thousands of Westlaw headnotes in writing them. Thomson Reuters, which owns Westlaw, sued for copyright infringement.",
+  "issue": "Were the Westlaw headnotes copyrightable, and was ROSS's use of them for AI training fair use?",
+  "holding": "Yes on both questions. Westlaw's headnotes are original enough to be copyrighted, and the merger doctrine does not apply because a legal point can be summarized many ways. ROSS's use was not fair use: the first, third, and fourth factors weighed against it, and the second only slightly favored it. The Third Circuit affirmed partial summary judgment for Thomson Reuters.",
+  "reasoning": [
+   "Writing a headnote involves editorial choices about which points to summarize and how to word them.",
+   "Legal principles can be summarized in different ways, so protecting a headnote doesn't protect the law.",
+   "Factor 1: ROSS's purpose was substantially similar to Westlaw's; being AI didn't make it transformative.",
+   "Factor 4: ROSS threatened Thomson Reuters' legal research market and potential licensing."
+  ],
+  "verified": "opinion",
+  "source": "Week 8 slides 16–26; ROSS reflection and small-group sheet; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Thomson%20Reuters%22%20%22ROSS%20Intelligence%22&type=o",
+   "kind": "search"
+  },
+  "proceduralHistory": "The district court granted partial summary judgment for Thomson Reuters, holding that ROSS's use of 2,243 Westlaw headnotes infringed and was not fair use. It then certified two questions for interlocutory appeal: whether the headnotes and Key Number System are original, and whether ROSS's use was fair use. The Third Circuit affirmed."
+ },
+ {
+  "id": "bartz",
+  "name": "Bartz v. Anthropic PBC",
+  "shortName": "Bartz v. Anthropic",
+  "citation": "N.D. Cal. June 23, 2025 (order on fair use)",
+  "court": "U.S. District Court, N.D. California",
+  "year": 2025,
+  "modules": [
+   "week08"
+  ],
+  "areas": [
+   "copyright",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Mixed: training fair use; pirated library not",
+  "outcomeType": "mixed",
+  "facts": "Anthropic downloaded millions of books from pirate sites and also bought print books, scanned them, and kept digital copies in a central library. It drew from the library to train the LLMs behind Claude.",
+  "issue": "Which of Anthropic's uses of the books were fair use?",
+  "holding": "Summary judgment for Anthropic that training was fair use and that converting purchased print books to digital form was fair use. Summary judgment denied for the pirated copies used to build a permanent library, which went to trial.",
+  "reasoning": [
+   "Training LLMs to generate new text was exceedingly transformative.",
+   "Format-shifting purchased copies saved space and enabled search without making new copies to distribute.",
+   "Downloading pirated books to keep “forever” was not justified by a later transformative use."
+  ],
+  "proceduralHistory": "Authors sued Anthropic in the Northern District of California. This is the court's order on summary judgment about fair use.",
+  "governingLaw": "17 U.S.C. § 107 (fair use).",
+  "significance": "Training on lawfully acquired books was fair use, but building a permanent library from pirated copies was analyzed separately and not excused.",
+  "courseRelevance": "Week 8's first training decision, compared directly with Kadrey.",
+  "nuances": [
+   "The court analyzed each use of the copies separately.",
+   "This is a trial-court order, not binding precedent elsewhere."
+  ],
+  "verified": "opinion",
+  "source": "Week 8 slides 27–30; supplied edited order",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Bartz%20v.%20Anthropic%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "kadrey",
+  "name": "Kadrey v. Meta Platforms, Inc.",
+  "shortName": "Kadrey v. Meta",
+  "citation": "N.D. Cal. June 25, 2025",
+  "court": "U.S. District Court, N.D. California",
+  "year": 2025,
+  "modules": [
+   "week08"
+  ],
+  "areas": [
+   "copyright",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Summary judgment for Meta on training",
+  "outcomeType": "against",
+  "facts": "Meta trained its Llama models on copyrighted books, including the plaintiff authors' books, without permission.",
+  "issue": "Was Meta's copying of the books for training fair use on this record?",
+  "holding": "Summary judgment for Meta on the training claim. The use was highly transformative, and the plaintiffs presented no meaningful evidence of market harm. The ruling was limited to this record.",
+  "reasoning": [
+   "The court considered three theories of harm: regurgitation (not shown), lost training licenses (not a cognizable market), and market dilution.",
+   "Market dilution could be a powerful argument, but the plaintiffs offered essentially no evidence of it.",
+   "The court said that in many cases unlicensed training will likely be unlawful, so this is not a categorical ruling."
+  ],
+  "proceduralHistory": "Thirteen authors sued Meta in the Northern District of California. The court granted Meta partial summary judgment on the training claim.",
+  "governingLaw": "17 U.S.C. § 107 (fair use).",
+  "significance": "Training was highly transformative, but the court stressed that market harm, including market dilution, could defeat fair use with better evidence.",
+  "courseRelevance": "Week 8 contrasts it with Bartz on how much market harm matters.",
+  "nuances": [
+   "The ruling turned on these plaintiffs' failure to present evidence of market harm. The court said it does not mean training on copyrighted works is lawful generally.",
+   "It openly disagrees with Bartz's view of competitive harm."
+  ],
+  "verified": "opinion",
+  "source": "Week 8 slides 31–34; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Kadrey%20v.%20Meta%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "tam",
+  "name": "Matal v. Tam",
+  "shortName": "Matal v. Tam",
+  "citation": "582 U.S. 218 (2017)",
+  "court": "U.S. Supreme Court",
+  "year": 2017,
+  "modules": [
+   "week09"
+  ],
+  "areas": [
+   "trademark",
+   "speech"
+  ],
+  "role": "assigned",
+  "outcome": "Disparagement clause unconstitutional",
+  "outcomeType": "for",
+  "facts": "Simon Tam named his Asian American rock band The Slants to reclaim a slur. The USPTO refused to register THE SLANTS under the Lanham Act's disparagement clause.",
+  "issue": "Does the Lanham Act's bar on registering marks that may disparage persons violate the First Amendment?",
+  "holding": "Yes. The disparagement clause violates the Free Speech Clause of the First Amendment.",
+  "reasoning": [
+   "Registered trademarks are private speech, not government speech.",
+   "Registration is not like a cash subsidy, so the government can't attach viewpoint-based conditions to it.",
+   "Disallowing offensive messages is viewpoint discrimination, even if it applies to all groups equally.",
+   "The clause failed even the more lenient Central Hudson commercial-speech test."
+  ],
+  "proceduralHistory": "The PTO refused to register THE SLANTS under the disparagement clause, and the Trademark Trial and Appeal Board affirmed. The en banc Federal Circuit held the clause unconstitutional. The Supreme Court affirmed.",
+  "governingLaw": "Lanham Act § 2(a) (15 U.S.C. § 1052(a)) and the First Amendment's Free Speech Clause.",
+  "significance": "Registered trademarks are private speech, not government speech, and a bar on disparaging marks discriminates by viewpoint.",
+  "courseRelevance": "Week 9 links trademark registration back to Week 3's scrutiny framework.",
+  "nuances": [
+   "The Justices split on whether trademarks are commercial speech, but all agreed the clause could not stand."
+  ],
+  "verified": "opinion",
+  "source": "Week 9 slides 13–20; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/582/218/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./582/218/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "brunetti",
+  "name": "Iancu v. Brunetti",
+  "shortName": "Iancu v. Brunetti",
+  "citation": "588 U.S. 388 (2019)",
+  "court": "U.S. Supreme Court",
+  "year": 2019,
+  "modules": [
+   "week09"
+  ],
+  "areas": [
+   "trademark",
+   "speech"
+  ],
+  "role": "lecture",
+  "outcome": "Immoral/scandalous bar unconstitutional",
+  "outcomeType": "for",
+  "facts": "The USPTO refused to register the clothing brand FUCT as immoral or scandalous.",
+  "issue": "Does the Lanham Act's bar on immoral or scandalous marks violate the First Amendment?",
+  "holding": "Yes. The provision is facially unconstitutional because it discriminates based on viewpoint.",
+  "reasoning": [
+   "It favored ideas aligned with conventional morality and disfavored those hostile to it.",
+   "The Court did not hold every content-based registration limit unconstitutional."
+  ],
+  "verified": "slides",
+  "source": "Week 9 slides 21–22",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/588/388/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./588/388/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "myriad",
+  "name": "Association for Molecular Pathology v. Myriad Genetics, Inc.",
+  "shortName": "AMP v. Myriad",
+  "citation": "569 U.S. 576 (2013)",
+  "court": "U.S. Supreme Court",
+  "year": 2013,
+  "modules": [
+   "week09"
+  ],
+  "areas": [
+   "patent"
+  ],
+  "role": "assigned",
+  "outcome": "Isolated DNA ineligible; cDNA eligible",
+  "outcomeType": "mixed",
+  "facts": "Myriad located and sequenced the BRCA1 and BRCA2 genes, whose mutations raise breast and ovarian cancer risk, and patented isolated DNA sequences and cDNA. Researchers and physicians challenged the claims.",
+  "issue": "Are isolated naturally occurring DNA segments, or synthetic cDNA, patent eligible under § 101?",
+  "holding": "A naturally occurring DNA segment is a product of nature and not patent eligible merely because it has been isolated. cDNA is patent eligible because it is not naturally occurring.",
+  "reasoning": [
+   "Myriad discovered the genes; it did not create them. Discovery alone isn't invention.",
+   "The claims focused on genetic information, not on chemical changes from isolation.",
+   "cDNA is made in a lab with the introns removed, a molecule not ordinarily found in nature.",
+   "Methods, new applications, and altered DNA were not before the Court."
+  ],
+  "proceduralHistory": "The district court held the claims invalid. The Federal Circuit reversed. The Supreme Court vacated and remanded in light of Mayo. On remand the Federal Circuit again upheld the claims. The Supreme Court affirmed in part and reversed in part.",
+  "governingLaw": "35 U.S.C. § 101 and its judicial exception for products of nature.",
+  "significance": "Isolating a naturally occurring DNA segment does not make it patent eligible, but synthetic cDNA can be.",
+  "courseRelevance": "Week 9's example of the judicial exceptions to patent eligibility.",
+  "nuances": [
+   "The Court did not decide method claims, new applications of the knowledge, or DNA altered in other ways."
+  ],
+  "verified": "opinion",
+  "source": "Week 9 slides 28–34; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/569/576/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./569/576/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "alice",
+  "name": "Alice Corp. v. CLS Bank International",
+  "shortName": "Alice v. CLS Bank",
+  "citation": "573 U.S. 208 (2014)",
+  "court": "U.S. Supreme Court",
+  "year": 2014,
+  "modules": [
+   "week09"
+  ],
+  "areas": [
+   "patent"
+  ],
+  "role": "lecture",
+  "outcome": "Software claims ineligible",
+  "outcomeType": "against",
+  "facts": "Alice patented a computerized system for reducing settlement risk: a third-party intermediary kept shadow records of each party's obligations, updated them, and issued transaction instructions.",
+  "issue": "Are claims to implementing intermediated settlement on a computer patent eligible?",
+  "holding": "No. Intermediated settlement is an abstract idea, and implementing it on a generic computer adds no inventive concept.",
+  "reasoning": [
+   "Step 1: intermediated settlement is a longstanding economic practice, an abstract idea.",
+   "Step 2: generic computer functions don't transform the idea into an eligible application."
+  ],
+  "verified": "slides",
+  "source": "Week 9 slides 35–38",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/573/208/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Alice%20Corp%22%20%22CLS%20Bank%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "procd",
+  "name": "ProCD, Inc. v. Zeidenberg",
+  "shortName": "ProCD v. Zeidenberg",
+  "citation": "86 F.3d 1447 (7th Cir. 1996)",
+  "court": "U.S. Court of Appeals, Seventh Circuit",
+  "year": 1996,
+  "modules": [
+   "week10"
+  ],
+  "areas": [
+   "contracts",
+   "copyright"
+  ],
+  "role": "assigned",
+  "outcome": "License enforceable; not preempted",
+  "outcomeType": "for",
+  "facts": "ProCD spent heavily compiling a database of phone listings and sold it at a lower consumer price and a higher commercial price. Zeidenberg bought the consumer version and used the data to build a competing online directory, against the license's commercial-use restriction.",
+  "issue": "Were license terms presented inside the box enforceable, and did copyright law preempt them?",
+  "holding": "Yes, the shrinkwrap license was enforceable, and it was not preempted, because contract rights bind only the parties and aren't equivalent to copyright's rights against the world.",
+  "reasoning": [
+   "A buyer may accept terms after payment by using the software after a chance to review and return it.",
+   "Price discrimination between consumer and commercial users lets ProCD serve both markets.",
+   "Facts aren't copyrightable (Feist), so contract was the tool to protect the investment."
+  ],
+  "verified": "opinion",
+  "source": "Week 10 slides 8–14; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/86/1447/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "The district court held the shrinkwrap license unenforceable and, in any event, preempted by § 301(a) of the Copyright Act. The Seventh Circuit reversed and remanded."
+ },
+ {
+  "id": "davidson",
+  "name": "Davidson & Associates v. Internet Gateway (Blizzard)",
+  "shortName": "Davidson v. Internet Gateway",
+  "citation": "422 F.3d 630 (8th Cir. 2005)",
+  "court": "U.S. Court of Appeals, Eighth Circuit",
+  "year": 2005,
+  "modules": [
+   "week10"
+  ],
+  "areas": [
+   "contracts",
+   "copyright"
+  ],
+  "role": "lecture",
+  "outcome": "Reverse-engineering ban enforced",
+  "outcomeType": "for",
+  "facts": "Programmers who agreed to Blizzard's license reverse engineered its games to build a free, compatible online server.",
+  "issue": "Could Blizzard enforce a contractual ban on reverse engineering that copyright law might otherwise permit?",
+  "holding": "Yes. The agreement was enforceable and not preempted, the developers waived reverse engineering by contract, and they separately violated the DMCA's anti-circumvention provision.",
+  "reasoning": [
+   "Users can contractually give up activities copyright would allow.",
+   "An activity permitted under copyright can still violate an enforceable contract."
+  ],
+  "verified": "slides",
+  "source": "Week 10 slides 15–17",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/422/630/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "berman",
+  "name": "Berman v. Freedom Financial Network, LLC",
+  "shortName": "Berman v. Freedom Financial",
+  "citation": "30 F.4th 849 (9th Cir. 2022)",
+  "court": "U.S. Court of Appeals, Ninth Circuit",
+  "year": 2022,
+  "modules": [
+   "week10"
+  ],
+  "areas": [
+   "contracts"
+  ],
+  "role": "assigned",
+  "outcome": "No agreement to arbitrate",
+  "outcomeType": "against",
+  "facts": "Fluent's websites offered free samples and gift cards in exchange for personal information. Terms with an arbitration clause were behind small hyperlinks. After receiving telemarketing calls and texts, two users sued under the TCPA, and the defendants moved to compel arbitration.",
+  "issue": "Did the users agree to the terms by clicking through the websites?",
+  "holding": "No. The websites failed to give reasonably conspicuous notice, and clicking “continue” was not an unambiguous manifestation of assent, so the arbitration provisions couldn't be enforced.",
+  "reasoning": [
+   "The links were in tiny gray font, weren't recognizable as links, and were surrounded by distracting elements.",
+   "The button didn't make clear that clicking meant agreeing to the terms.",
+   "Users needn't read terms, but the design must give a reasonably prudent user notice."
+  ],
+  "proceduralHistory": "The district court denied the defendants' motion to compel arbitration. The Ninth Circuit affirmed.",
+  "governingLaw": "State contract-formation law (New York and California, which the court treated as substantially similar).",
+  "significance": "Online terms bind a user only if notice is reasonably conspicuous and the user takes an action that unambiguously manifests assent.",
+  "courseRelevance": "Week 10's formation test. Interface design decided the outcome.",
+  "nuances": [
+   "A concurring judge joined only parts of the majority opinion."
+  ],
+  "verified": "opinion",
+  "source": "Week 10 slides 20–26; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.4th/30/849/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "meyer",
+  "name": "Meyer v. Uber Technologies, Inc.",
+  "shortName": "Meyer v. Uber",
+  "citation": "868 F.3d 66 (2d Cir. 2017)",
+  "court": "U.S. Court of Appeals, Second Circuit",
+  "year": 2017,
+  "modules": [
+   "week10"
+  ],
+  "areas": [
+   "contracts"
+  ],
+  "role": "lecture",
+  "outcome": "Agreement enforceable",
+  "outcomeType": "for",
+  "facts": "Uber's registration screen said “By creating an Uber account, you agree to the TERMS OF SERVICE & PRIVACY POLICY,” with a visually distinct hyperlink below the fields. The user clicked Register without opening the terms.",
+  "issue": "Did the user agree to Uber's arbitration clause?",
+  "holding": "Yes. A reasonably prudent user was on inquiry notice, and clicking Register manifested assent.",
+  "reasoning": [
+   "The notice sat near the button, uncluttered, with distinguishable links.",
+   "The text tied account creation directly to agreeing to the terms."
+  ],
+  "verified": "slides",
+  "source": "Week 10 slides 28–33",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/868/66/",
+   "kind": "opinion"
+  }
+ },
+ {
+  "id": "hiq",
+  "name": "hiQ Labs, Inc. v. LinkedIn Corp.",
+  "shortName": "hiQ v. LinkedIn (2022 order)",
+  "citation": "No. 17-cv-03301-EMC (N.D. Cal. Nov. 3, 2022)",
+  "court": "U.S. District Court, N.D. California",
+  "year": 2022,
+  "modules": [
+   "week10"
+  ],
+  "areas": [
+   "contracts",
+   "computer-access"
+  ],
+  "role": "assigned",
+  "outcome": "Mixed: fake-account breach for LinkedIn; scraping breach unresolved",
+  "outcomeType": "mixed",
+  "facts": "hiQ scraped public LinkedIn profiles for workforce analytics products. LinkedIn's User Agreement banned automated scraping and fake identities. hiQ's contractors (“turkers”) created fake accounts. LinkedIn had allegedly known of hiQ's scraping for years.",
+  "issue": "Did hiQ breach LinkedIn's User Agreement, and do waiver, estoppel, unconscionability, or unclean hands bar enforcement?",
+  "holding": "The agreement unambiguously prohibited scraping, and hiQ breached it, but disputed facts on waiver and estoppel denied summary judgment on that claim. Summary judgment went to LinkedIn on the fake-account breach. Unconscionability and unclean hands were rejected.",
+  "reasoning": [
+   "Telling members others may see their data doesn't conflict with banning automated scraping.",
+   "Extrinsic evidence can't contradict an unambiguous prohibition.",
+   "hiQ was responsible for the turkers it directed to make fake accounts."
+  ],
+  "proceduralHistory": "This long-running case included a 2017 preliminary injunction for hiQ, Ninth Circuit appeals, and a Supreme Court remand in light of Van Buren. This entry covers the district court's November 2022 order on summary judgment.",
+  "governingLaw": "California contract law and defenses such as waiver, estoppel, and unconscionability.",
+  "significance": "LinkedIn's user agreement prohibited scraping and hiQ breached it, but factual disputes about waiver and estoppel kept the scraping claim from being resolved on summary judgment.",
+  "courseRelevance": "Week 10 uses it to show contracts doing regulatory work after the CFAA theory weakened.",
+  "nuances": [
+   "The Ninth Circuit's 2022 CFAA opinion in the same litigation is a different decision from this district court order."
+  ],
+  "verified": "opinion",
+  "source": "Week 10 slides 34–42; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22hiQ%20Labs%22%20LinkedIn&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "carpenter",
+  "name": "Carpenter v. United States",
+  "shortName": "Carpenter v. United States",
+  "citation": "585 U.S. 296 (2018)",
+  "court": "U.S. Supreme Court",
+  "year": 2018,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "assigned",
+  "outcome": "Search; warrant generally required",
+  "outcomeType": "for",
+  "facts": "Police obtained 127 days of Carpenter's historical CSLI from his wireless carriers using a Stored Communications Act court order, not a warrant, and used it to tie him to a string of robberies.",
+  "issue": "Is government acquisition of historical CSLI a Fourth Amendment search?",
+  "holding": "Yes. The government's acquisition of Carpenter's historical cell-site records was a Fourth Amendment search, and before compelling a carrier to turn over a subscriber's CSLI the government generally must get a warrant. The course slides state the threshold as at least seven days of CSLI; the supplied excerpt doesn't include that passage.",
+  "reasoning": [
+   "CSLI gives a detailed, comprehensive, retrospective record of movements.",
+   "It is generated automatically, so carrying a phone isn't meaningful voluntary sharing.",
+   "The holding is narrow: it does not address real-time CSLI, tower dumps, other business records, or conventional surveillance."
+  ],
+  "verified": "opinion",
+  "source": "Week 11 slides 4–7; supplied edited opinion",
+  "opinionUrl": "https://supreme.justia.com/cases/federal/us/585/296/",
+  "opinionUrlLabel": "Read the opinion on Justia",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/U.S./585/296/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "Carpenter moved to suppress the cell-site records, arguing they were obtained without a warrant supported by probable cause. The District Court denied the motion. The Supreme Court reversed the Court of Appeals' judgment and remanded."
+ },
+ {
+  "id": "wyndham",
+  "name": "FTC v. Wyndham Worldwide Corp.",
+  "shortName": "FTC v. Wyndham",
+  "citation": "799 F.3d 236 (3d Cir. 2015)",
+  "court": "U.S. Court of Appeals, Third Circuit",
+  "year": 2015,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "assigned",
+  "outcome": "FTC may pursue cybersecurity as unfairness",
+  "outcomeType": "for",
+  "facts": "Hackers breached Wyndham three times in 2008–2009, exposing payment data of more than 619,000 consumers and allegedly causing at least $10.6 million in fraud. The FTC alleged weak firewalls, easily guessed passwords, and unencrypted card data.",
+  "issue": "Can unreasonable cybersecurity be an unfair practice under Section 5, and did Wyndham have fair notice without specific FTC rules?",
+  "holding": "Yes. The FTC may challenge unreasonable cybersecurity under its unfairness authority, and Wyndham was not entitled to a detailed rulebook first. This was not a final ruling that Wyndham violated Section 5.",
+  "reasoning": [
+   "Substantial injury: real fraud and costs to consumers.",
+   "Not reasonably avoidable: consumers couldn't see or fix Wyndham's internal security, and the privacy policy promised safeguards.",
+   "No outweighing benefit: basic, readily available protections were missing."
+  ],
+  "verified": "opinion",
+  "source": "Week 11 slides 16–22; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/c/F.3d/799/236/",
+   "kind": "opinion"
+  },
+  "proceduralHistory": "The FTC sued in federal district court, alleging that Wyndham's security practices were unfair and its privacy policy deceptive. The District Court denied Wyndham's motion to dismiss. The Third Circuit granted interlocutory appeal on two issues, FTC authority over cybersecurity and fair notice, and affirmed."
+ },
+ {
+  "id": "rosenbach",
+  "name": "Rosenbach v. Six Flags Entertainment Corp.",
+  "shortName": "Rosenbach v. Six Flags",
+  "citation": "2019 IL 123186",
+  "court": "Illinois Supreme Court",
+  "year": 2019,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "assigned",
+  "outcome": "Statutory violation alone is enough",
+  "outcomeType": "for",
+  "facts": "Six Flags scanned a minor's fingerprint for a season pass without BIPA's required disclosures or written consent. No breach, identity theft, or financial loss was alleged.",
+  "issue": "Must a BIPA plaintiff show harm beyond the violation of statutory rights to be “aggrieved”?",
+  "holding": "No. A person whose BIPA rights are violated is aggrieved without proving additional actual injury.",
+  "reasoning": [
+   "BIPA gives individuals control over their biometric information.",
+   "Notice and consent are substantive rights, not formalities.",
+   "Requiring later harm would defeat BIPA's preventive purpose."
+  ],
+  "verified": "opinion",
+  "source": "Week 11 slides 30–33; supplied opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Rosenbach%20v.%20Six%20Flags%22&type=o",
+   "kind": "search"
+  },
+  "proceduralHistory": "The case reached the Illinois appellate court by permissive interlocutory appeal, and that court held that a plaintiff who alleges only a technical violation of the statute is not “aggrieved.” The Illinois Supreme Court reversed and remanded."
+ },
+ {
+  "id": "cothron",
+  "name": "Cothron v. White Castle System, Inc.",
+  "shortName": "Cothron v. White Castle",
+  "citation": "2023 IL 128004",
+  "court": "Illinois Supreme Court",
+  "year": 2023,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "lecture",
+  "outcome": "Each scan is a separate claim (pre-2024 BIPA)",
+  "outcomeType": "for",
+  "facts": "An employer required fingerprint scans for computer and pay access, without consent, thousands of times, sending the data to a vendor each time.",
+  "issue": "Does a BIPA claim accrue with each unauthorized scan or transmission, or only the first?",
+  "holding": "Under the version of BIPA then in force, a separate claim accrued each time biometric data was collected or transmitted without consent.",
+  "reasoning": [
+   "The statutory language covers each collection and disclosure.",
+   "The court said concerns about huge damages were for the legislature, which amended BIPA in 2024."
+  ],
+  "verified": "slides",
+  "source": "Week 11 slides 34–36",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Cothron%20v.%20White%20Castle%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "smith-geofence",
+  "name": "United States v. Smith",
+  "shortName": "United States v. Smith",
+  "citation": "5th Cir. 2024",
+  "court": "U.S. Court of Appeals, Fifth Circuit",
+  "year": 2024,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "lecture",
+  "outcome": "Geofence warrant unconstitutional; evidence not suppressed",
+  "outcomeType": "mixed",
+  "facts": "Police used a geofence warrant to obtain Google Location History identifying devices near a crime.",
+  "issue": "Is obtaining Location History by geofence warrant a search, and is such a warrant valid?",
+  "holding": "It is a search. Geofence warrants are unconstitutional general warrants, but the good-faith exception applied, so the evidence was not suppressed.",
+  "reasoning": [
+   "Users have a reasonable expectation of privacy in Location History despite sharing it with Google.",
+   "Searching an area's records to find unknown suspects raises particularity concerns."
+  ],
+  "verified": "slides",
+  "source": "Week 11 slide 9",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22United%20States%20v.%20Smith%22%20geofence&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "chatrie",
+  "name": "United States v. Chatrie",
+  "shortName": "United States v. Chatrie",
+  "citation": "4th Cir. 2024",
+  "court": "U.S. Court of Appeals, Fourth Circuit",
+  "year": 2024,
+  "modules": [
+   "week11"
+  ],
+  "areas": [
+   "privacy"
+  ],
+  "role": "lecture",
+  "outcome": "Not a search",
+  "outcomeType": "against",
+  "facts": "Police obtained two hours of the defendant's Google Location History, a feature he had opted into, through a geofence warrant.",
+  "issue": "Was obtaining two hours of opt-in Location History a Fourth Amendment search?",
+  "holding": "No. The short duration was less revealing, and the third-party doctrine applied because he voluntarily enabled the feature.",
+  "reasoning": [
+   "This distinguished Carpenter: opt-in data rather than automatic, and hours rather than days.",
+   "With no search, the court didn't reach the warrant's validity."
+  ],
+  "verified": "slides",
+  "source": "Week 11 slide 10",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22United%20States%20v.%20Chatrie%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "social-media",
+  "name": "In re Social Media Adolescent Addiction/Personal Injury Products Liability Litigation",
+  "shortName": "In re Social Media",
+  "citation": "No. 4:22-md-03047-YGR (N.D. Cal. Nov. 14, 2023)",
+  "court": "U.S. District Court, N.D. California",
+  "year": 2023,
+  "modules": [
+   "week12"
+  ],
+  "areas": [
+   "platform",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Granted in part, denied in part",
+  "outcomeType": "mixed",
+  "facts": "Hundreds of suits against Meta, YouTube, TikTok, and Snap alleged that platform design features fostered compulsive use and harmed young users. The claims included strict products liability, negligent design, failure to warn, and negligence per se. Defendants moved to dismiss under § 230 and the First Amendment.",
+  "issue": "Which design-defect and related claims are barred by § 230 or the First Amendment?",
+  "holding": "Mixed. Claims targeting publishing functions (recommendation algorithms, infinite feeds, timing of notifications about third-party content) were barred. Claims about filters, parental controls, deletion barriers, and some platform notifications proceeded. Failure to warn and negligence per se were not barred.",
+  "reasoning": [
+   "Plaintiffs can't avoid § 230 by relabeling a publishing decision as a design defect.",
+   "The test was whether complying with the duty would require changing how third-party content is published.",
+   "The First Amendment protected the timing and frequency of the platforms' own notifications, but not tools like parental controls."
+  ],
+  "proceduralHistory": "Personal-injury suits against several platforms were consolidated in a federal multidistrict litigation. This is the court's ruling on the defendants' motions to dismiss certain claims.",
+  "governingLaw": "47 U.S.C. § 230 and the First Amendment, applied claim by claim.",
+  "significance": "Claims about publishing functions were barred, but claims about design defects that do not depend on third-party content, such as appearance-altering filters, could proceed.",
+  "courseRelevance": "Week 12 extends Week 4's Section 230 analysis to product-design theories.",
+  "nuances": [
+   "The court went defect by defect rather than ruling on the platforms as a whole."
+  ],
+  "verified": "opinion",
+  "source": "Week 12 slides 5–14; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Social%20Media%20Adolescent%20Addiction%22&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "mobley",
+  "name": "Mobley v. Workday, Inc.",
+  "shortName": "Mobley v. Workday",
+  "citation": "No. 23-cv-00770-RFL (N.D. Cal. July 12, 2024)",
+  "court": "U.S. District Court, N.D. California",
+  "year": 2024,
+  "modules": [
+   "week12"
+  ],
+  "areas": [
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Agent theory and disparate-impact claims proceed",
+  "outcomeType": "mixed",
+  "facts": "Derek Mobley applied to more than 100 jobs at employers using Workday's screening tools and was rejected every time, sometimes within an hour. He alleged that the tools discriminated by race, age, and disability.",
+  "issue": "Can a hiring-software vendor be liable under federal anti-discrimination law, and were the claims plausibly alleged?",
+  "holding": "Workday plausibly acted as an agent of employers that delegated traditional hiring functions to it. Disparate-impact claims survived; intentional-discrimination claims were dismissed; the employment-agency theory was rejected.",
+  "reasoning": [
+   "Employers can't escape anti-discrimination obligations by delegating screening to software.",
+   "The tools allegedly took part in deciding who advanced, beyond following employer criteria.",
+   "The facts plausibly supported disparate impact, but not discriminatory intent.",
+   "In 2025 the court conditionally certified an ADEA age collective, and the litigation continues. (This comes from the lecture slides; it postdates the supplied order.)"
+  ],
+  "verified": "opinion",
+  "source": "Week 12 slides 20–25; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Mobley%20v.%20Workday%22&type=o",
+   "kind": "search"
+  },
+  "proceduralHistory": "Workday's motion to dismiss the original complaint was granted with leave to amend. This order rules on Workday's motion to dismiss the First Amended Complaint, granting it in part and denying it in part."
+ },
+ {
+  "id": "perplexity",
+  "name": "Amazon.com Services LLC v. Perplexity AI, Inc.",
+  "shortName": "Amazon v. Perplexity",
+  "citation": "No. 26-1444 (9th Cir. Aug. 4, 2026)",
+  "court": "U.S. Court of Appeals, Ninth Circuit",
+  "year": 2026,
+  "modules": [
+   "week12"
+  ],
+  "areas": [
+   "computer-access",
+   "emerging"
+  ],
+  "role": "assigned",
+  "outcome": "Preliminary injunction vacated",
+  "outcomeType": "against",
+  "facts": "Perplexity's Comet browser includes an AI Assistant that, at the user's request, shops on Amazon in the user's browser. It sends screenshots to Perplexity's servers and receives navigation instructions. Amazon objected and won a preliminary injunction under the CFAA and state law.",
+  "issue": "Was Amazon likely to show that Perplexity accessed Amazon's computers without authorization?",
+  "holding": "No. On this record, the user accessed Amazon through their own browser with Perplexity's assistance, so Amazon was unlikely to show Perplexity accessed Amazon's computers. The injunction was vacated.",
+  "reasoning": [
+   "The court focused on the threshold question of who accesses the computer before reaching authorization.",
+   "Sending instructions from Perplexity's servers didn't make Perplexity the party accessing Amazon.",
+   "The holding was expressly narrow: other agent designs, other legal theories, and more autonomous agents remain open."
+  ],
+  "proceduralHistory": "The district court granted Amazon a preliminary injunction. The Ninth Circuit vacated it and remanded.",
+  "governingLaw": "The Computer Fraud and Abuse Act, 18 U.S.C. § 1030, and its California analogue.",
+  "significance": "On this record, the user accessed Amazon through their own browser with Perplexity's assistance, so Amazon was unlikely to show that Perplexity itself accessed Amazon's computers.",
+  "courseRelevance": "Week 12 uses it to ask how access laws apply to AI agents acting for users.",
+  "nuances": [
+   "The holding rests on where access happened. A redesign in which Perplexity's servers log in directly could change the analysis.",
+   "This is a preliminary-injunction ruling, not a final judgment."
+  ],
+  "verified": "opinion",
+  "source": "Week 12 slides 28–33; supplied edited opinion",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Perplexity%20AI%22%20Amazon&type=o",
+   "kind": "search"
+  }
+ },
+ {
+  "id": "garcia",
+  "name": "Garcia v. Character Technologies, Inc.",
+  "shortName": "Garcia v. Character Technologies",
+  "citation": "M.D. Fla. (May 2025 ruling)",
+  "court": "U.S. District Court, Middle District of Florida",
+  "year": 2025,
+  "modules": [
+   "week12"
+  ],
+  "areas": [
+   "emerging",
+   "platform"
+  ],
+  "role": "lecture",
+  "outcome": "Most claims proceeded; later settled",
+  "outcomeType": "mixed",
+  "facts": "Megan Garcia sued Character.AI after her 14-year-old son died by suicide, alleging his relationship with an AI companion chatbot contributed to his death.",
+  "issue": "Could product liability, negligence, and related claims against an AI chatbot developer proceed?",
+  "holding": "As presented in lecture, the May 2025 ruling allowed product liability, negligence, failure-to-warn, and other claims to proceed. At that stage it declined to treat the chatbot's output as protected speech and dismissed intentional infliction of emotional distress. The slides report the parties settled in October 2026.",
+  "reasoning": [
+   "The chatbot generated its own responses rather than hosting third-party content, which makes § 230 a poor fit."
+  ],
+  "verified": "slides",
+  "source": "Week 12 slides 18–19",
+  "opinionNote": null,
+  "courtListener": {
+   "url": "https://www.courtlistener.com/?q=%22Garcia%20v.%20Character%20Technologies%22&type=o",
+   "kind": "search"
+  }
+ }
+]

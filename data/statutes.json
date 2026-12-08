@@ -1,0 +1,276 @@
+[
+ {
+  "id": "usc17-102",
+  "name": "Subject matter of copyright",
+  "citation": "17 U.S.C. § 102",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week05",
+   "week08"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/17/102",
+  "purpose": "Defines what copyright can protect.",
+  "provisions": [
+   "§ 102(a): original works of authorship fixed in a tangible medium of expression.",
+   "§ 102(b): no protection for ideas, procedures, processes, systems, methods of operation, concepts, principles, or discoveries."
+  ],
+  "explanation": "Section 102 sets the boundary Week 5 calls the line between protectable expression and free ideas and facts.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "usc17-106",
+  "name": "Exclusive rights in copyrighted works",
+  "citation": "17 U.S.C. § 106",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week05",
+   "week06",
+   "week07"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/17/106",
+  "purpose": "Lists the rights a copyright owner controls.",
+  "provisions": [
+   "Reproduction, preparation of derivative works, distribution, public performance, public display, and digital audio transmission of sound recordings."
+  ],
+  "explanation": "Infringement means exercising one of these rights without permission. Fair use and other limits carve exceptions out of them.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "usc17-107",
+  "name": "Fair use",
+  "citation": "17 U.S.C. § 107",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week06",
+   "week08"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/17/107",
+  "purpose": "Codifies the fair use defense.",
+  "provisions": [
+   "Lists illustrative purposes such as criticism, comment, news reporting, teaching, scholarship, and research.",
+   "Directs courts to consider four factors: purpose and character, nature of the work, amount and substantiality, and market effect."
+  ],
+  "explanation": "The factors are weighed together case by case. The course cases from Sony to Kadrey apply them.",
+  "textNote": "The full text of § 107 is in the Week 6 course files (a Cornell LII printout); open it under Readings. This summary is paraphrased from the course slides."
+ },
+ {
+  "id": "usc17-109",
+  "name": "First sale",
+  "citation": "17 U.S.C. § 109",
+  "areas": [
+   "copyright"
+  ],
+  "modules": [
+   "week06"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/17/109",
+  "purpose": "Lets the owner of a lawfully made copy sell or dispose of that copy.",
+  "provisions": [
+   "§ 109(a): the owner of a particular lawfully made copy may sell or otherwise dispose of it without the copyright owner's permission."
+  ],
+  "explanation": "ReDigi turned on the difference between transferring a particular copy and making a new one.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "usc17-512",
+  "name": "DMCA safe harbors",
+  "citation": "17 U.S.C. § 512",
+  "areas": [
+   "copyright",
+   "platform"
+  ],
+  "modules": [
+   "week07"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/17/512",
+  "purpose": "Limits monetary liability for qualifying online service providers.",
+  "provisions": [
+   "Safe harbors for transmission (a), caching (b), hosting at a user's direction (c), and information location tools (d).",
+   "Conditions include a repeat-infringer policy, notice-and-takedown, and no disqualifying knowledge or financial benefit.",
+   "§ 512(m): no general duty to monitor."
+  ],
+  "explanation": "Section 512 answers a different question from secondary liability: whether a provider is protected even if it might otherwise be responsible.",
+  "textNote": "The Week 7 course handout reproduces the parts of § 512 the course uses: subsections (a), (c)(1), and (i)(1). Open it under Readings. This summary is paraphrased from the course slides; follow the link for the full statute."
+ },
+ {
+  "id": "usc47-230",
+  "name": "Section 230 of the Communications Decency Act",
+  "citation": "47 U.S.C. § 230",
+  "areas": [
+   "platform"
+  ],
+  "modules": [
+   "week04",
+   "week12"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/47/230",
+  "purpose": "Protects online intermediaries from being treated as the publisher of others' content.",
+  "provisions": [
+   "§ 230(c)(1): no provider or user of an interactive computer service is treated as publisher or speaker of information provided by another content provider.",
+   "§ 230(c)(2): protection for good-faith moderation.",
+   "§ 230(e): preempts inconsistent state law, with exceptions."
+  ],
+  "explanation": "The course focuses on (c)(1) and on where a platform's own conduct begins.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "usc35-101",
+  "name": "Patentable subject matter",
+  "citation": "35 U.S.C. § 101",
+  "areas": [
+   "patent"
+  ],
+  "modules": [
+   "week09"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/35/101",
+  "purpose": "Defines what kinds of inventions can be patented.",
+  "provisions": [
+   "Any new and useful process, machine, manufacture, or composition of matter, or improvement of one.",
+   "Courts recognize implicit exceptions for laws of nature, natural phenomena, and abstract ideas."
+  ],
+  "explanation": "Myriad and Alice apply the judicial exceptions.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "lanham-2a",
+  "name": "Lanham Act § 2(a) registration bars",
+  "citation": "15 U.S.C. § 1052(a)",
+  "areas": [
+   "trademark",
+   "speech"
+  ],
+  "modules": [
+   "week09"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/15/1052",
+  "purpose": "Lists grounds on which trademark registration may be refused.",
+  "provisions": [
+   "Formerly barred registration of disparaging marks (struck down in Tam) and immoral or scandalous marks (struck down in Brunetti)."
+  ],
+  "explanation": "The provision is where trademark law met the First Amendment in Week 9.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "cfaa",
+  "name": "Computer Fraud and Abuse Act",
+  "citation": "18 U.S.C. § 1030",
+  "areas": [
+   "computer-access"
+  ],
+  "modules": [
+   "week10",
+   "week12"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/18/1030",
+  "purpose": "Prohibits accessing a computer without authorization or exceeding authorized access.",
+  "provisions": [
+   "Criminal prohibitions on unauthorized access, with a civil cause of action for those who suffer qualifying damage or loss."
+  ],
+  "explanation": "Week 12 asks how 'access' applies to AI agents. Week 10 shows companies turning to contract law instead.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "ftc5",
+  "name": "FTC Act § 5",
+  "citation": "15 U.S.C. § 45",
+  "areas": [
+   "privacy"
+  ],
+  "modules": [
+   "week11"
+  ],
+  "url": "https://www.law.cornell.edu/uscode/text/15/45",
+  "purpose": "Prohibits unfair or deceptive acts or practices in commerce.",
+  "provisions": [
+   "Unfairness: substantial injury, not reasonably avoidable, not outweighed by benefits.",
+   "Deception: a material representation or omission likely to mislead reasonable consumers."
+  ],
+  "explanation": "Wyndham applied unfairness to cybersecurity. The DoNotPay order addressed unsubstantiated AI claims.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "bipa",
+  "name": "Illinois Biometric Information Privacy Act",
+  "citation": "740 ILCS 14",
+  "areas": [
+   "privacy"
+  ],
+  "modules": [
+   "week11"
+  ],
+  "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3004&ChapterID=57",
+  "purpose": "Regulates collection and handling of biometric identifiers.",
+  "provisions": [
+   "Notice and written consent before collection.",
+   "A public retention and destruction policy.",
+   "Limits on disclosure and sale; reasonable safeguards.",
+   "A private right of action."
+  ],
+  "explanation": "Rosenbach and Cothron interpreted it. A 2024 amendment limited recovery for repeated collection by the same method.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "first-amendment",
+  "name": "First Amendment (Free Speech Clause)",
+  "citation": "U.S. Const. amend. I",
+  "areas": [
+   "speech"
+  ],
+  "modules": [
+   "week03",
+   "week01",
+   "week09"
+  ],
+  "url": "https://www.law.cornell.edu/constitution/first_amendment",
+  "purpose": "Prohibits government from abridging the freedom of speech.",
+  "provisions": [
+   "Restricts government action; covers laws that restrict and that compel speech."
+  ],
+  "explanation": "Week 3 builds the scrutiny framework that later modules apply.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "fourth-amendment",
+  "name": "Fourth Amendment",
+  "citation": "U.S. Const. amend. IV",
+  "areas": [
+   "privacy"
+  ],
+  "modules": [
+   "week11"
+  ],
+  "url": "https://www.law.cornell.edu/constitution/fourth_amendment",
+  "purpose": "Protects against unreasonable searches and seizures.",
+  "provisions": [
+   "Searches generally require a warrant supported by probable cause."
+  ],
+  "explanation": "Carpenter and the geofence cases apply it to digital location data.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ },
+ {
+  "id": "ip-clause",
+  "name": "Intellectual Property Clause",
+  "citation": "U.S. Const. art. I, § 8, cl. 8",
+  "areas": [
+   "copyright",
+   "patent"
+  ],
+  "modules": [
+   "week05"
+  ],
+  "url": "https://www.law.cornell.edu/constitution/articlei",
+  "purpose": "Authorizes Congress to secure for limited times to authors and inventors exclusive rights to their writings and discoveries.",
+  "provisions": [
+   "Grants Congress power to promote the progress of science and useful arts through limited-term exclusive rights."
+  ],
+  "explanation": "Burrow-Giles and Feist read 'authors' and 'writings' to require originality.",
+  "textNote": "The statute's text was not among the supplied readings. This summary is paraphrased from the course slides; follow the link for the authoritative text."
+ }
+]

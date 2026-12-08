@@ -1,0 +1,802 @@
+[
+ {
+  "id": "grokster--clarifies--sony",
+  "source": "grokster",
+  "target": "sony",
+  "type": "clarifies",
+  "basis": "opinion",
+  "note": "Grokster reads Sony as limiting liability based on a product's design and distribution, and holds that Sony does not bar liability for purposeful inducement. It did not overrule Sony."
+ },
+ {
+  "id": "grokster--cites--napster",
+  "source": "grokster",
+  "target": "napster",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Grokster recounts the Napster litigation as background: StreamCast courted former Napster users after Napster was sued."
+ },
+ {
+  "id": "cox--applies--grokster",
+  "source": "cox",
+  "target": "grokster",
+  "type": "applies",
+  "basis": "opinion",
+  "note": "Cox applies Grokster's inducement standard as one of two ways to show the intent contributory liability requires."
+ },
+ {
+  "id": "cox--cites--sony",
+  "source": "cox",
+  "target": "sony",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Cox cites Sony alongside Grokster for the limits on contributory liability for providing a product or service."
+ },
+ {
+  "id": "google-books--criticizes--sony",
+  "source": "google-books",
+  "target": "sony",
+  "type": "criticizes",
+  "basis": "opinion",
+  "note": "Google Books calls Sony's dictum that every commercial use is presumptively unfair 'enormously overstated.' It criticizes a dictum, not Sony's holding."
+ },
+ {
+  "id": "tveyes--cites--sony",
+  "source": "tveyes",
+  "target": "sony",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "TVEyes treats Sony's time-shifting holding as instructive on whether making content more conveniently accessible can be transformative."
+ },
+ {
+  "id": "tveyes--cites--google-books",
+  "source": "tveyes",
+  "target": "google-books",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "TVEyes draws on Google Books's account of transformative search, then reaches a different result for the Watch function. Labeled 'cites' because the opinion both relies on and departs from it."
+ },
+ {
+  "id": "bartz--cites--tveyes",
+  "source": "bartz",
+  "target": "tveyes",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Bartz cites TVEyes on searching for information about material and on uses of a right the owner already licenses."
+ },
+ {
+  "id": "bartz--cites--napster",
+  "source": "bartz",
+  "target": "napster",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Bartz cites Napster in treating a library built from pirated copies as its own use, not a transformative one."
+ },
+ {
+  "id": "kadrey--cites--tveyes",
+  "source": "kadrey",
+  "target": "tveyes",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Kadrey quotes TVEyes on judging the amount by what is made available to the public."
+ },
+ {
+  "id": "kadrey--criticizes--bartz",
+  "source": "kadrey",
+  "target": "bartz",
+  "type": "criticizes",
+  "basis": "opinion",
+  "note": "Kadrey disagrees with Bartz's treatment of market harm, rejecting its comparison of training to teaching schoolchildren to write."
+ },
+ {
+  "id": "anderson--cites--zeran",
+  "source": "anderson",
+  "target": "zeran",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "The majority cites precedent quoting Zeran's description of publisher functions. Judge Matey's separate opinion notes Zeran has been criticized. Labeled 'cites' because the majority neither adopts nor rejects Zeran directly."
+ },
+ {
+  "id": "social-media--cites--zeran",
+  "source": "social-media",
+  "target": "zeran",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "In re Social Media quotes Zeran (through Barnes v. Yahoo!) for the publisher's traditional editorial functions."
+ },
+ {
+  "id": "thaler--cites--burrow-giles",
+  "source": "thaler",
+  "target": "burrow-giles",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Thaler cites Burrow-Giles as an example of copyright reaching a new technology, while stressing that such expansions came through Congress."
+ },
+ {
+  "id": "thaler--cites--sony",
+  "source": "thaler",
+  "target": "sony",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Thaler cites Sony in the same discussion of copyright adapting to new technologies."
+ },
+ {
+  "id": "feist--follows--burrow-giles",
+  "source": "feist",
+  "target": "burrow-giles",
+  "type": "follows",
+  "basis": "opinion",
+  "note": "Feist relies on Burrow-Giles's definition of 'author' to ground the originality requirement in the Constitution."
+ },
+ {
+  "id": "berman--cites--meyer",
+  "source": "berman",
+  "target": "meyer",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Berman relies on Meyer for the enforceability of clickwraps and for the notice-and-assent framework."
+ },
+ {
+  "id": "perplexity--cites--hiq",
+  "source": "perplexity",
+  "target": "hiq",
+  "type": "cites",
+  "basis": "opinion",
+  "note": "Perplexity quotes the hiQ litigation on the CFAA's anti-hacking purpose. Note: it cites the Ninth Circuit's 2022 opinion, a different decision from the district court order in this app."
+ },
+ {
+  "id": "zippo--illustrates--personal-jurisdiction",
+  "source": "zippo",
+  "target": "personal-jurisdiction",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "yahoo--illustrates--personal-jurisdiction",
+  "source": "yahoo",
+  "target": "personal-jurisdiction",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "equustek--illustrates--personal-jurisdiction",
+  "source": "equustek",
+  "target": "personal-jurisdiction",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "reno--illustrates--free-speech-scrutiny",
+  "source": "reno",
+  "target": "free-speech-scrutiny",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "tam--illustrates--free-speech-scrutiny",
+  "source": "tam",
+  "target": "free-speech-scrutiny",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "brunetti--illustrates--free-speech-scrutiny",
+  "source": "brunetti",
+  "target": "free-speech-scrutiny",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "zeran--illustrates--section-230",
+  "source": "zeran",
+  "target": "section-230",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "anderson--illustrates--section-230",
+  "source": "anderson",
+  "target": "section-230",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "social-media--illustrates--section-230",
+  "source": "social-media",
+  "target": "section-230",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "garcia--illustrates--section-230",
+  "source": "garcia",
+  "target": "section-230",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "feist--illustrates--originality",
+  "source": "feist",
+  "target": "originality",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "burrow-giles--illustrates--originality",
+  "source": "burrow-giles",
+  "target": "originality",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "ross--illustrates--originality",
+  "source": "ross",
+  "target": "originality",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "thaler--illustrates--human-authorship",
+  "source": "thaler",
+  "target": "human-authorship",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "burrow-giles--illustrates--human-authorship",
+  "source": "burrow-giles",
+  "target": "human-authorship",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "sony--illustrates--fair-use",
+  "source": "sony",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "google-books--illustrates--fair-use",
+  "source": "google-books",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "tveyes--illustrates--fair-use",
+  "source": "tveyes",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "corellium--illustrates--fair-use",
+  "source": "corellium",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "redigi--illustrates--fair-use",
+  "source": "redigi",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "bartz--illustrates--fair-use",
+  "source": "bartz",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "kadrey--illustrates--fair-use",
+  "source": "kadrey",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "ross--illustrates--fair-use",
+  "source": "ross",
+  "target": "fair-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "google-books--illustrates--transformative-use",
+  "source": "google-books",
+  "target": "transformative-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "tveyes--illustrates--transformative-use",
+  "source": "tveyes",
+  "target": "transformative-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "bartz--illustrates--transformative-use",
+  "source": "bartz",
+  "target": "transformative-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "kadrey--illustrates--transformative-use",
+  "source": "kadrey",
+  "target": "transformative-use",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "sony--illustrates--secondary-liability",
+  "source": "sony",
+  "target": "secondary-liability",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "grokster--illustrates--secondary-liability",
+  "source": "grokster",
+  "target": "secondary-liability",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "cox--illustrates--secondary-liability",
+  "source": "cox",
+  "target": "secondary-liability",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "napster--illustrates--secondary-liability",
+  "source": "napster",
+  "target": "secondary-liability",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "shelter-capital--illustrates--dmca-safe-harbor",
+  "source": "shelter-capital",
+  "target": "dmca-safe-harbor",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "cox--illustrates--dmca-safe-harbor",
+  "source": "cox",
+  "target": "dmca-safe-harbor",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "myriad--illustrates--patent-eligibility",
+  "source": "myriad",
+  "target": "patent-eligibility",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "alice--illustrates--patent-eligibility",
+  "source": "alice",
+  "target": "patent-eligibility",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "berman--illustrates--online-assent",
+  "source": "berman",
+  "target": "online-assent",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "meyer--illustrates--online-assent",
+  "source": "meyer",
+  "target": "online-assent",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "procd--illustrates--online-assent",
+  "source": "procd",
+  "target": "online-assent",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "davidson--illustrates--online-assent",
+  "source": "davidson",
+  "target": "online-assent",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "perplexity--illustrates--unauthorized-access",
+  "source": "perplexity",
+  "target": "unauthorized-access",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "hiq--illustrates--unauthorized-access",
+  "source": "hiq",
+  "target": "unauthorized-access",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "carpenter--illustrates--digital-search",
+  "source": "carpenter",
+  "target": "digital-search",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "smith-geofence--illustrates--digital-search",
+  "source": "smith-geofence",
+  "target": "digital-search",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "chatrie--illustrates--digital-search",
+  "source": "chatrie",
+  "target": "digital-search",
+  "type": "illustrates",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "free-speech-scrutiny--governed-by--first-amendment",
+  "source": "free-speech-scrutiny",
+  "target": "first-amendment",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "free-speech-scrutiny--governed-by--lanham-2a",
+  "source": "free-speech-scrutiny",
+  "target": "lanham-2a",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "section-230--governed-by--usc47-230",
+  "source": "section-230",
+  "target": "usc47-230",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "originality--governed-by--usc17-102",
+  "source": "originality",
+  "target": "usc17-102",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "originality--governed-by--usc17-106",
+  "source": "originality",
+  "target": "usc17-106",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "originality--governed-by--ip-clause",
+  "source": "originality",
+  "target": "ip-clause",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "human-authorship--governed-by--usc17-102",
+  "source": "human-authorship",
+  "target": "usc17-102",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "human-authorship--governed-by--ip-clause",
+  "source": "human-authorship",
+  "target": "ip-clause",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "fair-use--governed-by--usc17-107",
+  "source": "fair-use",
+  "target": "usc17-107",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "fair-use--governed-by--usc17-106",
+  "source": "fair-use",
+  "target": "usc17-106",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "transformative-use--governed-by--usc17-107",
+  "source": "transformative-use",
+  "target": "usc17-107",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "secondary-liability--governed-by--usc17-106",
+  "source": "secondary-liability",
+  "target": "usc17-106",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "secondary-liability--governed-by--usc17-512",
+  "source": "secondary-liability",
+  "target": "usc17-512",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "dmca-safe-harbor--governed-by--usc17-512",
+  "source": "dmca-safe-harbor",
+  "target": "usc17-512",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "patent-eligibility--governed-by--usc35-101",
+  "source": "patent-eligibility",
+  "target": "usc35-101",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "unauthorized-access--governed-by--cfaa",
+  "source": "unauthorized-access",
+  "target": "cfaa",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "digital-search--governed-by--fourth-amendment",
+  "source": "digital-search",
+  "target": "fourth-amendment",
+  "type": "governed-by",
+  "basis": "course",
+  "note": null
+ },
+ {
+  "id": "fair-use--related--transformative-use",
+  "source": "fair-use",
+  "target": "transformative-use",
+  "type": "related",
+  "basis": "course",
+  "note": "Transformative use is the central question under fair use factor 1."
+ },
+ {
+  "id": "originality--related--human-authorship",
+  "source": "originality",
+  "target": "human-authorship",
+  "type": "related",
+  "basis": "course",
+  "note": "Both ask whose creative choices a work reflects."
+ },
+ {
+  "id": "secondary-liability--related--dmca-safe-harbor",
+  "source": "secondary-liability",
+  "target": "dmca-safe-harbor",
+  "type": "related",
+  "basis": "course",
+  "note": "Secondary liability asks whether a provider may be responsible; § 512 asks whether it is protected anyway."
+ },
+ {
+  "id": "section-230--related--free-speech-scrutiny",
+  "source": "section-230",
+  "target": "free-speech-scrutiny",
+  "type": "related",
+  "basis": "course",
+  "note": "Section 230 and the First Amendment ask different questions about online speech."
+ },
+ {
+  "id": "online-assent--related--originality",
+  "source": "online-assent",
+  "target": "originality",
+  "type": "related",
+  "basis": "course",
+  "note": "When Feist leaves facts unprotected, owners like ProCD turn to contracts."
+ },
+ {
+  "id": "online-assent--related--unauthorized-access",
+  "source": "online-assent",
+  "target": "unauthorized-access",
+  "type": "related",
+  "basis": "course",
+  "note": "As CFAA theories narrowed, companies relied on terms of service (hiQ)."
+ },
+ {
+  "id": "fair-use--related--secondary-liability",
+  "source": "fair-use",
+  "target": "secondary-liability",
+  "type": "related",
+  "basis": "course",
+  "note": "Sony decided both a fair use question and a secondary liability question."
+ },
+ {
+  "id": "section-230--related--secondary-liability",
+  "source": "section-230",
+  "target": "secondary-liability",
+  "type": "related",
+  "basis": "course",
+  "note": "Both ask when an intermediary answers for what its users do."
+ },
+ {
+  "id": "personal-jurisdiction--related--free-speech-scrutiny",
+  "source": "personal-jurisdiction",
+  "target": "free-speech-scrutiny",
+  "type": "related",
+  "basis": "course",
+  "note": "Global remedies can export one country's speech rules (Yahoo!, Equustek)."
+ },
+ {
+  "id": "p-tech-assumptions--related--personal-jurisdiction",
+  "source": "p-tech-assumptions",
+  "target": "personal-jurisdiction",
+  "type": "related",
+  "basis": "course",
+  "note": "Zippo's interactivity proxy aged as nearly every site became interactive."
+ },
+ {
+  "id": "p-tech-assumptions--related--digital-search",
+  "source": "p-tech-assumptions",
+  "target": "digital-search",
+  "type": "related",
+  "basis": "course",
+  "note": "Carpenter revisited the third-party doctrine because of how phones generate data."
+ },
+ {
+  "id": "p-tech-assumptions--related--section-230",
+  "source": "p-tech-assumptions",
+  "target": "section-230",
+  "type": "related",
+  "basis": "course",
+  "note": "Zeran assumed passive hosting; recommendation algorithms changed the facts."
+ },
+ {
+  "id": "p-tech-assumptions--related--free-speech-scrutiny",
+  "source": "p-tech-assumptions",
+  "target": "free-speech-scrutiny",
+  "type": "related",
+  "basis": "course",
+  "note": "Reno relied on 1997 assumptions about age verification online."
+ },
+ {
+  "id": "p-modalities--related--online-assent",
+  "source": "p-modalities",
+  "target": "online-assent",
+  "type": "related",
+  "basis": "course",
+  "note": "Interface design (architecture) decides whether contract terms bind."
+ },
+ {
+  "id": "p-modalities--related--unauthorized-access",
+  "source": "p-modalities",
+  "target": "unauthorized-access",
+  "type": "related",
+  "basis": "course",
+  "note": "Access controls are architecture; the CFAA is law layered on top."
+ },
+ {
+  "id": "p-law-of-horse--related--secondary-liability",
+  "source": "p-law-of-horse",
+  "target": "secondary-liability",
+  "type": "related",
+  "basis": "course",
+  "note": "Courts apply old secondary-liability principles to each new copying technology."
+ },
+ {
+  "id": "zeran--related--anderson",
+  "source": "zeran",
+  "target": "anderson",
+  "type": "related",
+  "basis": "course",
+  "note": "Compared side by side in Week 4 materials (“Zeran vs. Anderson”). This is a course comparison, not a citation."
+ },
+ {
+  "id": "burrow-giles--related--feist",
+  "source": "burrow-giles",
+  "target": "feist",
+  "type": "related",
+  "basis": "course",
+  "note": "Compared side by side in Week 5 materials (“Two boundaries of copyright”). This is a course comparison, not a citation."
+ },
+ {
+  "id": "google-books--related--tveyes",
+  "source": "google-books",
+  "target": "tveyes",
+  "type": "related",
+  "basis": "course",
+  "note": "Compared side by side in Week 6 materials (“Google Books vs. TVEyes”). This is a course comparison, not a citation."
+ },
+ {
+  "id": "myriad--related--alice",
+  "source": "myriad",
+  "target": "alice",
+  "type": "related",
+  "basis": "course",
+  "note": "Compared side by side in Week 9 materials (“Myriad vs. Alice”). This is a course comparison, not a citation."
+ },
+ {
+  "id": "berman--related--meyer",
+  "source": "berman",
+  "target": "meyer",
+  "type": "related",
+  "basis": "course",
+  "note": "Compared side by side in Week 10 materials (“Berman vs. Meyer: same test, different screens”). This is a course comparison, not a citation."
+ }
+]

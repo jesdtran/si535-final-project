@@ -1,0 +1,3165 @@
+{
+ "legal-analysis": {
+  "instructions": [
+   {
+    "t": "p",
+    "x": [
+     [
+      "Due Date:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " November 13, 2026"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Length:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " 1,500–2,000 words, excluding citations and references"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Points:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " 140"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Assignment Overview",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For this assignment, you will research and analyze a contemporary information-law issue using the laws, judicial decisions, and regulatory frameworks that govern it. Building on your Topic Proposal, you will develop a focused examination of how existing law applies to your chosen issue, including relevant legal principles, competing interpretations, and areas of uncertainty."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your legal question may evolve as you conduct additional research. You should use the feedback on your Topic Proposal to refine your focus, but you are not required to retain the exact wording of your original question. Any refinements should preserve a clear connection to your approved topic and result in a question that can be meaningfully addressed within the assignment's word limit."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The goal is to demonstrate your ability to research, understand, and apply legal authorities to a contemporary problem. Your paper should do more than describe what the law says; it should explain how the law operates, how courts have interpreted it, and what legal questions remain unresolved."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "This is a neutral legal analysis, not an advocacy paper.",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " You should not argue for a particular policy outcome or propose changes to the law at this stage. You will have an opportunity to develop and advocate for a solution to the issue in your Advocacy Brief."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "What Your Analysis Should Accomplish",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your paper should:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Identify and frame a focused legal question.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Clearly explain the information-law issue you are examining, including the relevant factual or technological context and why it raises a legal question."
+      ]
+     ],
+     [
+      [
+       "Identify and explain the governing law.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Research the statutes, regulations, judicial decisions, and other legal authorities most relevant to your issue. Explain the applicable legal rules, standards, and principles accurately and in sufficient detail to support your analysis."
+      ]
+     ],
+     [
+      [
+       "Apply the law to your issue.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Go beyond summarizing legal authorities by explaining how the relevant rules and judicial reasoning apply to the particular circumstances you are examining. Where appropriate, compare the facts and reasoning of different cases and explain why their similarities or differences matter."
+      ]
+     ],
+     [
+      [
+       "Examine competing interpretations and legal uncertainties.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Consider significant arguments or interpretations on different sides of the issue. Identify areas where courts disagree, legal standards are unclear, or existing law may not directly address the circumstances presented."
+      ]
+     ],
+     [
+      [
+       "Develop a supported legal assessment.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Based on your research, explain what existing law establishes, what conclusions can reasonably be drawn, and what questions remain unresolved. Your conclusion should follow from your analysis rather than express a personal preference about what the law should be."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Suggested Organization",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You have flexibility in how you organize your paper, but the following structure may be helpful."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Introduction and Legal Question",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Introduce the issue, provide the necessary factual or technological context, and clearly state the legal question your paper examines. Briefly identify the principal legal framework or tension that makes the issue worth analyzing."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Relevant Legal Framework",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Explain the statutes, regulations, legal doctrines, and judicial decisions governing the issue. Focus on the legal principles necessary to understand your analysis rather than providing an exhaustive history of the topic. You may integrate your discussion of governing law and legal analysis where doing so improves clarity. The suggested structure is a guide, not a required format."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "When discussing cases, identify the relevant holding and explain the court's reasoning. Consider how the facts, jurisdiction, and procedural posture affect the decision's significance."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Legal Analysis",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "This should be the most substantive portion of your paper."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Apply the governing law to the issue you have identified. Explain how relevant cases and legal standards inform the analysis, compare competing interpretations, and examine areas where the law produces uncertain or potentially conflicting outcomes."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "When possible, organize your analysis around the legal questions, standards, or distinctions that matter most to your issue, rather than simply presenting a series of separate case summaries. Use relevant cases together to develop your analysis, explaining how their reasoning relates, where important differences arise, and what those differences suggest about the application of existing law."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For example, you might consider how courts have applied the same legal standard in different circumstances, whether a new technology presents factual differences that matter under existing doctrine, or how overlapping laws address different aspects of the same problem."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Conclusion",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Summarize what your analysis establishes about the current legal framework. Identify the most significant remaining legal uncertainties, limitations, or tensions."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You do not need to resolve every uncertainty or reach a definitive answer. A well-supported explanation of why the law remains unsettled can be an effective conclusion."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Research and Use of Legal Authorities",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "This assignment requires independent legal research beyond the assigned course readings."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your analysis should rely primarily on relevant primary legal authorities, including judicial opinions, statutes, and regulations. You may also use secondary sources, such as law review articles, legal commentary, and reputable reporting, to provide context, identify relevant authorities, or explain developments."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Some information-law issues implicate multiple legal doctrines, statutes, or regulatory frameworks. You are not expected to analyze every potentially applicable area of law. Focus on the authorities most directly relevant to your legal question, and discuss related frameworks only to the extent necessary to explain their relationship to your analysis. When different legal theories involve distinct requirements, be careful not to treat them as interchangeable."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "As you research:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Prioritize authorities that directly address your legal question. You do not need to discuss every potentially relevant case or statute."
+      ]
+     ],
+     [
+      [
+       "Explain the significance of the authorities you cite rather than simply listing them or summarizing their facts."
+      ]
+     ],
+     [
+      [
+       "Distinguish binding precedent from persuasive authority when that distinction affects your analysis."
+      ]
+     ],
+     [
+      [
+       "Pay attention to the jurisdiction, date, and procedural status of judicial decisions."
+      ]
+     ],
+     [
+      [
+       "Avoid treating a single judicial decision as establishing a universal rule. Consider the specific legal question before the court, the factual circumstances of the case, and whether the court's reasoning extends to the issue you are examining."
+      ]
+     ],
+     [
+      [
+       "Distinguish allegations in pending litigation from findings or legal conclusions established by a court."
+      ]
+     ],
+     [
+      [
+       "Verify that the laws and decisions you rely on remain applicable and accurately represent the current legal landscape."
+      ]
+     ],
+     [
+      [
+       "Support substantive legal claims with citations to the relevant authorities."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You may use a consistent citation format of your choice, provided that your sources are clearly identified and readers can locate them. Formal Bluebook formatting is not required."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Getting Started with Legal Research",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Throughout the semester, we've practiced reading judicial opinions, identifying relevant legal principles, and applying those principles to contemporary issues. For this assignment, you'll build on those skills by identifying and researching the legal authorities relevant to your question."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "If you haven't conducted legal research before, the following approach may help:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Start with the authorities you already know.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Review relevant cases and statutes from class, along with any additional authorities suggested in the feedback on your Topic Proposal. These are starting points, not necessarily an exhaustive list of the law governing your issue."
+      ]
+     ],
+     [
+      [
+       "Use those authorities to identify additional sources.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Judicial opinions frequently cite earlier cases that establish important legal principles. Look at the cases and statutes referenced in the opinions you're reading to identify other potentially relevant authorities. You can also use reputable legal research guides, law review articles, and legal commentary to identify additional cases or statutes."
+      ]
+     ],
+     [
+      [
+       "Prioritize primary legal sources.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Whenever possible, read the actual judicial opinions, statutes, or regulations rather than relying exclusively on someone else's summary. Secondary sources can be helpful for understanding complicated legal issues, but your analysis should be grounded in the underlying law."
+      ]
+     ],
+     [
+      [
+       "Check the status and relevance of your authorities.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Pay attention to when and where a case was decided, whether it remains good law, and whether subsequent decisions have changed or limited its significance. For ongoing litigation, distinguish allegations and preliminary rulings from final decisions on the merits."
+      ]
+     ],
+     [
+      [
+       "Focus on the authorities that matter most.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " You do not need to find every case or law that might relate to your topic. Your goal is to identify the authorities necessary to explain and analyze your legal question effectively."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You can use publicly available resources such as "
+     ],
+     [
+      "Google Scholar",
+      {
+       "href": "https://scholar.google.com/"
+      }
+     ],
+     [
+      " (select \"Case law\"), "
+     ],
+     [
+      "CourtListener",
+      {
+       "href": "https://www.courtlistener.com/"
+      }
+     ],
+     [
+      ", "
+     ],
+     [
+      "Cornell's Legal Information Institute",
+      {
+       "href": "https://www.law.cornell.edu/"
+      }
+     ],
+     [
+      ", and official court or government websites to locate legal authorities."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Remember that legal research is iterative. As you learn more about the governing law, you may discover that your original question needs to be refined or that certain authorities are more important than you initially anticipated. That's a normal part of the research process."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "What Makes a Strong Legal Analysis?",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "A strong paper does more than demonstrate familiarity with relevant laws and cases. It uses those authorities to explain a legal issue."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For example, consider the question of whether an employer may lawfully access an employee's personal, password-protected online account."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Primarily descriptive:",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "\"The Stored Communications Act prohibits unauthorized access to certain electronic communications. In "
+     ],
+     [
+      "Pietrylo v. Hillstone Restaurant Group",
+      {
+       "i": 1
+      }
+     ],
+     [
+      ", a jury found that an employer violated the Act by accessing employees' private online communications.\""
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "More analytical:",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "\"In "
+     ],
+     [
+      "Pietrylo v. Hillstone Restaurant Group",
+      {
+       "i": 1
+      }
+     ],
+     [
+      ", the employer obtained access to a private, password-protected employee discussion group through login credentials provided by another employee. The case illustrates how the Stored Communications Act may restrict employer access to private online communications, even when an employee with access supplies the credentials. However, the legal significance of that employee's authorization depends on whether consent was voluntary, suggesting that an employer's method of obtaining access may be critical to determining liability.\""
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The second example uses the case to identify a legal principle and explain how it bears on a broader legal question, rather than simply describing the outcome."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "An important part of legal analysis is identifying which factual or technological differences matter under the governing legal standard. Not every difference between two cases is legally significant. Consider whether a particular distinction changes how a legal rule applies, affects the strength of a party's argument, or helps explain why courts might reach different conclusions. Your analysis should explain why these distinctions matter rather than simply identifying them."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Similarly, strong legal analysis recognizes uncertainty. If courts have not directly addressed your particular question, you should explain how existing precedents might apply, what factual or doctrinal distinctions matter, and why the outcome may remain uncertain."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Relationship to the Advocacy Brief",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Legal Analysis will provide the research foundation for your subsequent Advocacy Brief."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For the Legal Analysis, your task is to explain the existing law and identify relevant legal issues, tensions, and uncertainties. You should not propose a new law, recommend a particular policy change, or advocate for a preferred outcome."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "In the Advocacy Brief, you will build on this research to identify a specific solution, select an audience with the authority or ability to implement it, and make a persuasive case for your proposal."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You may find it helpful to think ahead about possible solutions and decision-makers as you conduct your research, but those arguments should be reserved for the Advocacy Brief."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Evaluation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Legal Analysis will be evaluated on:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Clarity and focus of the legal question"
+      ]
+     ],
+     [
+      [
+       "Quality and accuracy of legal research"
+      ]
+     ],
+     [
+      [
+       "Understanding and explanation of governing legal authorities"
+      ]
+     ],
+     [
+      [
+       "Depth of legal analysis and application"
+      ]
+     ],
+     [
+      [
+       "Consideration of competing interpretations and legal uncertainty"
+      ]
+     ],
+     [
+      [
+       "Organization, clarity, and appropriate citation of sources"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The emphasis is on the quality of your legal reasoning, not whether you reach a particular conclusion."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Pre-Submission Checklist",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Before submitting your Legal Analysis, review the following questions:"
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Legal Question and Scope",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I clearly identified the specific legal question my paper examines?"
+      ]
+     ],
+     [
+      [
+       "Have I maintained a manageable focus rather than trying to address every legal issue related to my topic?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Research and Legal Authorities",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I identified the most important cases, statutes, regulations, or other legal authorities governing my issue?"
+      ]
+     ],
+     [
+      [
+       "Have I accurately explained the relevant legal rules and judicial reasoning, rather than simply summarizing what happened in each case?"
+      ]
+     ],
+     [
+      [
+       "Have I checked the current status of important legal authorities and distinguished pending litigation from established legal conclusions?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Legal Analysis",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I applied the relevant law to my specific issue, explaining how and why particular authorities matter?"
+      ]
+     ],
+     [
+      [
+       "Have I compared or distinguished relevant cases or legal interpretations where appropriate?"
+      ]
+     ],
+     [
+      [
+       "Have I organized my analysis around the legal issues and distinctions that matter most, rather than simply summarizing one case after another?"
+      ]
+     ],
+     [
+      [
+       "Have I considered significant competing interpretations, limitations, or uncertainties in the law?"
+      ]
+     ],
+     [
+      [
+       "Does my analysis go beyond describing the law to explain what it means for the issue I'm examining?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Conclusion and Presentation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Does my conclusion accurately reflect what my analysis establishes, including any important unresolved questions?"
+      ]
+     ],
+     [
+      [
+       "Have I maintained a neutral, analytical approach rather than advocating for a particular solution?"
+      ]
+     ],
+     [
+      [
+       "Is my paper logically organized, clearly written, and supported by citations that allow readers to locate my sources?"
+      ]
+     ],
+     [
+      [
+       "Is my paper between 1,500 and 2,000 words, excluding citations and references?"
+      ]
+     ]
+    ]
+   }
+  ],
+  "rubric": [
+   {
+    "title": "Legal Question and Scope",
+    "points": 15,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "14–15",
+      "Clearly identifies a focused, legally significant question; provides sufficient factual or technological context; maintains an appropriate and consistent scope throughout the paper."
+     ],
+     [
+      "Good",
+      "12–13",
+      "Identifies a clear and relevant legal question and generally maintains focus, with minor gaps in framing, context, or scope."
+     ],
+     [
+      "Satisfactory",
+      "10–11",
+      "Identifies a relevant legal issue, but the question is somewhat broad, insufficiently defined, or inconsistently addressed throughout the paper."
+     ],
+     [
+      "Needs Development",
+      "7–9",
+      "Presents a vague or overly broad legal question; important context is missing, or substantial portions of the paper stray from the central issue."
+     ],
+     [
+      "Minimal",
+      "1–6",
+      "Makes a limited attempt to identify a legal question, but the issue is largely unclear, unfocused, or disconnected from the paper's discussion."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not identify a meaningful legal question."
+     ]
+    ]
+   },
+   {
+    "title": "Legal Research and Selection of Authorities",
+    "points": 25,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "23–25",
+      "Identifies and uses the principal legal authorities necessary to address the question; appropriately prioritizes primary sources; demonstrates thoughtful independent research and selection of relevant cases, statutes, or regulations; accounts for important jurisdictional or legal developments."
+     ],
+     [
+      "Good",
+      "20–22",
+      "Uses relevant and appropriate legal authorities, including primary sources, with only minor omissions or limited gaps in independent research."
+     ],
+     [
+      "Satisfactory",
+      "17–19",
+      "Identifies some important legal authorities but overlooks relevant sources, relies too heavily on secondary summaries, or demonstrates limited independent research."
+     ],
+     [
+      "Needs Development",
+      "12–16",
+      "Omits significant governing authorities, relies on sources of questionable relevance or reliability, or presents a substantially incomplete research foundation."
+     ],
+     [
+      "Minimal",
+      "1–11",
+      "Uses very few relevant legal authorities or relies almost entirely on unsupported assertions, general commentary, or sources that do not adequately address the legal question."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Provides no meaningful legal research or relevant authorities."
+     ]
+    ]
+   },
+   {
+    "title": "Understanding and Explanation of Governing Law",
+    "points": 25,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "23–25",
+      "Accurately and clearly explains the relevant legal rules, standards, holdings, and judicial reasoning; recognizes important limitations and distinctions among authorities; demonstrates a thorough understanding of the governing legal framework."
+     ],
+     [
+      "Good",
+      "20–22",
+      "Demonstrates a sound understanding of governing law and accurately explains relevant authorities, with minor omissions, oversimplifications, or underdeveloped distinctions."
+     ],
+     [
+      "Satisfactory",
+      "17–19",
+      "Demonstrates a generally accurate understanding of applicable law but provides superficial explanations, relies heavily on summaries of case outcomes, or overlooks important aspects of judicial reasoning."
+     ],
+     [
+      "Needs Development",
+      "12–16",
+      "Demonstrates notable misunderstandings of governing law, mischaracterizes important decisions, or fails to explain legal standards necessary to understand the issue."
+     ],
+     [
+      "Minimal",
+      "1–11",
+      "Demonstrates limited understanding of the applicable legal framework; explanations contain substantial inaccuracies or are largely absent."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not meaningfully explain the governing law."
+     ]
+    ]
+   },
+   {
+    "title": "Legal Analysis and Application",
+    "points": 40,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "36–40",
+      "Consistently applies relevant legal rules and judicial reasoning to the specific issue; meaningfully compares or distinguishes authorities; explains how legally significant facts or doctrinal distinctions affect possible outcomes; develops a coherent, nuanced, and well-supported legal assessment rather than merely summarizing the law."
+     ],
+     [
+      "Good",
+      "32–35",
+      "Provides meaningful application of legal principles and relevant comparisons among authorities; reasoning is generally clear and supported, although some aspects could be more thoroughly developed."
+     ],
+     [
+      "Satisfactory",
+      "28–31",
+      "Demonstrates some application of law to the issue, but substantial portions remain descriptive; comparisons are limited, or conclusions are asserted without sufficiently explaining the supporting legal reasoning."
+     ],
+     [
+      "Needs Development",
+      "20–27",
+      "Provides limited meaningful application of legal authorities; discussion consists primarily of case summaries, general observations, or unsupported conclusions rather than sustained legal reasoning."
+     ],
+     [
+      "Minimal",
+      "1–19",
+      "Makes little attempt to apply governing law to the issue; analysis is largely absent, speculative, or disconnected from the cited authorities."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Provides no meaningful legal analysis or application."
+     ]
+    ]
+   },
+   {
+    "title": "Competing Interpretations and Legal Uncertainty",
+    "points": 20,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "18–20",
+      "Thoughtfully and fairly examines significant competing legal interpretations, relevant counterarguments, doctrinal tensions, or unresolved questions; explains why disagreements or uncertainties matter; appropriately qualifies conclusions based on the state of the law."
+     ],
+     [
+      "Good",
+      "16–17",
+      "Identifies and meaningfully addresses relevant competing interpretations or uncertainties, although some arguments or implications could be explored more fully."
+     ],
+     [
+      "Satisfactory",
+      "14–15",
+      "Acknowledges competing interpretations or legal uncertainty but provides limited examination of their reasoning, significance, or implications."
+     ],
+     [
+      "Needs Development",
+      "10–13",
+      "Overlooks important competing interpretations, provides only superficial acknowledgment of counterarguments, or presents substantially unsettled legal questions as though they have clear answers."
+     ],
+     [
+      "Minimal",
+      "1–9",
+      "Demonstrates little recognition of relevant legal complexity; discussion is substantially one-sided, unsupported, or inaccurate concerning the state of the law."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not meaningfully address competing interpretations or legal uncertainty where relevant to the issue."
+     ]
+    ]
+   },
+   {
+    "title": "Organization and Writing",
+    "points": 10,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "9–10",
+      "Paper is clearly and logically organized, with effective transitions, precise and accessible writing, and a conclusion that follows naturally from the analysis."
+     ],
+     [
+      "Good",
+      "8",
+      "Paper is well organized and generally clear, with minor issues involving flow, precision, repetition, or concision."
+     ],
+     [
+      "Satisfactory",
+      "7",
+      "Paper is generally understandable but has uneven organization, repetitive discussion, unclear transitions, or occasional writing issues that make the reasoning harder to follow."
+     ],
+     [
+      "Needs Development",
+      "5–6",
+      "Significant organizational or writing problems interfere with the reader's ability to follow the legal analysis."
+     ],
+     [
+      "Minimal",
+      "1–4",
+      "Paper is substantially disorganized or unclear, making the legal reasoning difficult to understand."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Writing or organization is so deficient that the paper cannot be meaningfully evaluated under this criterion."
+     ]
+    ]
+   },
+   {
+    "title": "Citations and Source Documentation",
+    "points": 5,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "5",
+      "Substantive legal claims are consistently supported by accurate, identifiable sources; citations allow readers to locate the relevant authorities; formatting is reasonably consistent."
+     ],
+     [
+      "Good",
+      "4",
+      "Sources are generally clear and verifiable, with minor citation omissions or inconsistencies."
+     ],
+     [
+      "Satisfactory",
+      "3",
+      "Most sources can be identified, but some substantive claims lack citations or source documentation is inconsistent or incomplete."
+     ],
+     [
+      "Needs Development",
+      "2",
+      "Frequent unsupported legal claims or incomplete citations make it difficult to verify significant portions of the paper."
+     ],
+     [
+      "Minimal",
+      "1",
+      "Citations are largely absent, unreliable, or insufficient to identify the authorities being discussed."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Provides no meaningful citations or source documentation."
+     ]
+    ]
+   }
+  ],
+  "source": "Instructions converted from the course's Word file, checked against the Canvas page printed Dec. 7, 2026. Rubric taken from the Canvas rubric page printed Dec. 7, 2026, with Legal Research and Selection of Authorities set to 25 points (as in the course's Word rubric) and its level ranges matched to the other 25-point criterion, at the course team's direction."
+ },
+ "advocacy-brief": {
+  "instructions": [
+   {
+    "t": "p",
+    "x": [
+     [
+      "Due Date:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " December 7, 2026"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Length:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " 2,000–2,500 words, excluding citations and references"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Points:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " 210"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Assignment Overview",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For this assignment, you will develop and defend a specific solution to the information-law issue you researched in your Legal Analysis. Rather than examining how existing law applies to your issue, you will advocate for a particular legal, regulatory, policy, or institutional response."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Advocacy Brief should identify a problem that warrants attention, propose a concrete and feasible solution, and make a persuasive argument for why that solution should be adopted. You must identify an appropriate audience with the authority or ability to address the issue and choose a format suitable for communicating your recommendation."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your proposal does not necessarily need to involve creating a new law. You might advocate for changes to existing law, a particular interpretation or application of legal standards, different enforcement practices, or institutional action. You should build on the research from your Legal Analysis without repeating that paper, focusing instead on the information and arguments most likely to persuade your chosen audience."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "What Your Advocacy Brief Should Accomplish",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your brief should:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Identify an appropriate audience and format.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Determine who has the authority or ability to implement your proposal and choose a written format appropriate for reaching that audience. Tailor your arguments, organization, and presentation accordingly."
+      ]
+     ],
+     [
+      [
+       "Identify and frame a specific problem.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Explain the information-law issue you want to address, including the relevant factual, technological, and legal context, and why action is warranted."
+      ]
+     ],
+     [
+      [
+       "Propose a concrete and feasible solution.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Identify the action you recommend, what would change, how your proposal would work, and how it would address the problem."
+      ]
+     ],
+     [
+      [
+       "Develop a persuasive, evidence-based argument.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Use relevant legal authorities, policy analysis, research, and other credible evidence to explain why your proposal is justified and preferable to other approaches."
+      ]
+     ],
+     [
+      [
+       "Address competing perspectives and implementation challenges.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Consider significant objections, competing interests, legal or practical limitations, and potential unintended consequences."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Choosing Your Audience and Format",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For this assignment, you will choose both the audience you want to persuade and the written format most appropriate for reaching that audience."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your audience should be a person, institution, or decision-making body with the authority or ability to address the problem you've identified. For example, you might direct your advocacy to Congress, a state legislature, a regulatory agency, a university administrator, or a technology company."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Depending on your audience and the action you're advocating, you might write a policy memorandum, legislative proposal, regulatory comment, advocacy letter, or another persuasive document."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your choice of audience and format should be intentional. Consider your audience's authority, responsibilities, and priorities, as well as the information and arguments most likely to persuade them. Your document should clearly communicate what you want your audience to do, why they should do it, and why your proposal is feasible."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Advocacy Brief should read like a document intended for your chosen audience, not an academic research paper written for your instructor.",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " You have flexibility in how you organize and present your work, but all formats must meet the assignment's substantive requirements and 2,000–2,500-word limit."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Suggested Organization",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You have flexibility in how you organize your brief, and the structure should reflect your chosen audience and format. The following components may be helpful, but they are not required headings or a prescribed sequence."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Introduction and Recommendation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Introduce the issue and clearly state the action you want your audience to take. Your reader should be able to identify your central recommendation early in the brief."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "The Problem and Why It Matters",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Explain the problem your proposal addresses and why action is warranted. Provide enough factual, technological, and legal context for your audience to understand the issue, drawing on your Legal Analysis where relevant. Focus on the limitations, uncertainties, or consequences of the current legal framework that support the need for your proposed response."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Proposed Solution",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Explain precisely what you recommend, how your proposal would work, and how it would address the problem you've identified."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Be as specific as your research and the assignment's scope reasonably allow. For example, rather than simply recommending that Congress regulate AI-generated content, identify the conduct that should be regulated, the legal mechanism you recommend, and the responsibilities or protections your proposal would establish."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You do not need to draft statutory or regulatory language unless doing so would help explain your recommendation."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Arguments Supporting Your Recommendation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Develop the strongest arguments for adopting your proposal. Use relevant legal authorities, research, and other credible evidence to explain why your solution is necessary, appropriate, and preferable to available alternatives."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Consider how your proposal would affect relevant stakeholders, address shortcomings in existing law, or advance important legal or policy objectives. Focus on the arguments most likely to persuade your chosen audience."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Counterarguments and Implementation Considerations",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Address the strongest objections to your recommendation, including relevant competing interests, legal limitations, costs, administrative burdens, or potential unintended consequences."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Explain why your proposal remains preferable despite these concerns and consider what practical steps would be necessary to implement it."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Conclusion and Call to Action",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Reinforce your recommendation and the most important reasons supporting it. Clearly communicate what action you want your audience to take."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Research and Use of Sources",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Advocacy Brief should build on the legal research you conducted for your Legal Analysis. You may reuse relevant authorities and research from that assignment, but you should incorporate additional sources where necessary to support your recommendation."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Unlike the Legal Analysis, which relied primarily on primary legal authorities, the Advocacy Brief may draw more extensively on policy research, empirical studies, government reports, advocacy materials, and other credible sources relevant to evaluating potential solutions."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your brief should still accurately represent the governing law. If your proposal depends on a particular interpretation of a statute, judicial decision, or constitutional principle, explain that interpretation and support it with appropriate authority."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "As you research:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Use legal authorities strategically.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Explain how existing law relates to your proposal, including any important legal constraints. Focus on the authorities necessary to support your recommendation rather than providing an exhaustive overview of the law."
+      ]
+     ],
+     [
+      [
+       "Support factual and policy claims with evidence.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Provide a reasonable evidentiary basis for claims about existing problems, the need for reform, and the likely effects of your proposal. Distinguish documented consequences from predictions or assumptions."
+      ]
+     ],
+     [
+      [
+       "Consider relevant stakeholders and competing interests.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Identify who would benefit from your recommendation, who might be adversely affected, and how those effects influence your argument."
+      ]
+     ],
+     [
+      [
+       "Evaluate feasibility and opposing positions.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Consider whether your audience has the authority and practical ability to implement your recommendation, and engage fairly with significant objections."
+      ]
+     ],
+     [
+      [
+       "Cite your sources.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Support substantive legal and policy claims with citations that allow readers to locate the relevant authorities or evidence. You may use a consistent citation format of your choice; formal Bluebook formatting is not required."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Developing an Effective Advocacy Argument",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "A strong Advocacy Brief does more than identify a problem and express support for a particular solution. It explains why a specific decision-maker should take a specific action."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For example, consider the issue of employers using automated systems to screen job applicants."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Primarily descriptive:",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "\"AI hiring systems can discriminate against applicants, and existing employment discrimination laws may not adequately protect them. The government should regulate AI hiring tools to prevent discrimination.\""
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "This statement identifies a potential problem and a general policy preference, but it does not establish what action should be taken, who should take it, or why that approach would be effective."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "More persuasive and specific:",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "\"Congress should amend federal employment discrimination law to require employers using automated hiring systems to conduct and document periodic assessments of whether those systems produce unjustified disparate impacts on protected groups. Although existing discrimination law may provide remedies for applicants who experience unlawful discrimination, identifying and proving algorithmic discrimination can be difficult when employers and technology vendors control the relevant data. Requiring employers to evaluate their systems before deployment and periodically thereafter would create a mechanism for identifying potential discrimination earlier, while preserving the existing legal standards governing employment decisions.\""
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The second example identifies a decision-maker, proposes a specific action, explains how that action responds to an identified problem, and connects the recommendation to the existing legal framework."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "A strong brief would develop this argument further by considering the legal and practical implications of the proposed requirement, evidence supporting its effectiveness, and potential objections."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Specificity matters.",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " Recommendations such as \"Congress should regulate AI,\" \"courts should better protect privacy,\" or \"companies should be more transparent\" are generally too broad to support a meaningful advocacy argument. Your proposal should identify what needs to change, who should make that change, and how it would address the problem."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Evaluation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Advocacy Brief will be evaluated on:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Clarity and feasibility of the proposal:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How clearly you define the problem, identify a specific course of action, and explain how your recommendation could be implemented."
+      ]
+     ],
+     [
+      [
+       "Legal and policy analysis:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How accurately and effectively you use relevant legal authorities, policy considerations, and credible evidence to support your proposal."
+      ]
+     ],
+     [
+      [
+       "Competing interests and counterarguments:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How thoughtfully you address significant objections, competing perspectives, potential consequences, and implementation challenges."
+      ]
+     ],
+     [
+      [
+       "Attention to audience:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How appropriately you identify your intended audience and tailor your format, arguments, and presentation to that audience's authority, interests, and priorities."
+      ]
+     ],
+     [
+      [
+       "Organization and clarity:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How effectively you structure and communicate your recommendation in a format appropriate for your chosen audience."
+      ]
+     ],
+     [
+      [
+       "Overall persuasiveness:",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " How convincingly you explain why your audience should adopt your proposed solution."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The emphasis is on the quality of your reasoning and advocacy, not whether I agree with the particular policy position you advance."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Pre-Submission Checklist",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Before submitting your Advocacy Brief, review the following questions."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Problem and Scope",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I clearly identified the problem my brief addresses and explained why action is warranted?"
+      ]
+     ],
+     [
+      [
+       "Have I maintained a manageable focus rather than trying to resolve every issue related to my topic?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Recommendation and Audience",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I clearly stated the specific action I recommend and explained how it would work?"
+      ]
+     ],
+     [
+      [
+       "Have I identified an audience with the authority or ability to implement my recommendation?"
+      ]
+     ],
+     [
+      [
+       "Have I chosen a format appropriate for that audience and tailored my arguments to its responsibilities, interests, and priorities?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Research and Supporting Arguments",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I accurately explained the relevant legal framework and supported my claims with credible evidence?"
+      ]
+     ],
+     [
+      [
+       "Have I explained why my recommendation is preferable to the current approach or available alternatives?"
+      ]
+     ],
+     [
+      [
+       "Have I distinguished established facts from predictions or assumptions?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Counterarguments and Feasibility",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Have I addressed the strongest relevant objections and competing interests?"
+      ]
+     ],
+     [
+      [
+       "Have I considered potential unintended consequences, implementation challenges, and important legal or practical obstacles?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Conclusion and Presentation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Does my conclusion reinforce my recommendation and clearly communicate the action I want my audience to take?"
+      ]
+     ],
+     [
+      [
+       "If I actually sent this document to my intended audience, would it be clear what I want them to do and why they should do it?"
+      ]
+     ],
+     [
+      [
+       "Is my brief logically organized, clearly written, and supported by citations that allow readers to locate my sources?"
+      ]
+     ],
+     [
+      [
+       "Have I developed a persuasive argument rather than simply describing a problem or expressing a policy preference?"
+      ]
+     ],
+     [
+      [
+       "Is my brief between 2,000 and 2,500 words, excluding citations and references?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Advocacy Brief Point Breakdown"
+     ]
+    ]
+   },
+   {
+    "t": "table",
+    "head": [
+     "Criterion",
+     "Maximum Points"
+    ],
+    "x": [
+     [
+      [
+       [
+        "Clarity and Feasibility of Proposal"
+       ]
+      ],
+      [
+       [
+        "45"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Legal and Policy Analysis"
+       ]
+      ],
+      [
+       [
+        "45"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Competing Interests and Counterarguments"
+       ]
+      ],
+      [
+       [
+        "35"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Attention to Audience"
+       ]
+      ],
+      [
+       [
+        "35"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Organization and Clarity"
+       ]
+      ],
+      [
+       [
+        "20"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Overall Persuasiveness"
+       ]
+      ],
+      [
+       [
+        "30"
+       ]
+      ]
+     ],
+     [
+      [
+       [
+        "Total",
+        {
+         "b": 1
+        }
+       ]
+      ],
+      [
+       [
+        "210",
+        {
+         "b": 1
+        }
+       ]
+      ]
+     ]
+    ]
+   }
+  ],
+  "rubric": [
+   {
+    "title": "Clarity and Feasibility of Proposal",
+    "points": 45,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "41–45",
+      "Clearly defines a focused problem and presents a specific, actionable, well-developed solution. Convincingly explains how the proposal would operate and why it is feasible."
+     ],
+     [
+      "Good",
+      "36–40",
+      "Presents a clear problem and workable recommendation, with minor gaps in specificity, feasibility, or implementation."
+     ],
+     [
+      "Satisfactory",
+      "31–35",
+      "Identifies a relevant problem and plausible recommendation, but important aspects are broad or underdeveloped."
+     ],
+     [
+      "Needs Development",
+      "21–30",
+      "Proposal is vague, insufficiently developed, or faces significant feasibility concerns that are not adequately addressed."
+     ],
+     [
+      "Minimal",
+      "1–20",
+      "Makes a limited attempt to propose a solution, but the recommendation is largely unclear, impractical, or disconnected from the problem."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not present a meaningful proposal."
+     ]
+    ]
+   },
+   {
+    "title": "Legal and Policy Analysis",
+    "points": 45,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "41–45",
+      "Accurately and effectively integrates relevant legal authorities, policy considerations, and credible evidence into a compelling justification for the proposal. Demonstrates a strong understanding of the legal framework and its implications for the recommended action."
+     ],
+     [
+      "Good",
+      "36–40",
+      "Uses relevant legal and policy analysis effectively, with minor gaps in depth, supporting evidence, or connections to the recommendation."
+     ],
+     [
+      "Satisfactory",
+      "31–35",
+      "Demonstrates generally accurate legal and policy understanding, but analysis is uneven, primarily descriptive, or insufficiently connected to the proposal."
+     ],
+     [
+      "Needs Development",
+      "21–30",
+      "Significant gaps in research, unsupported assertions, or misunderstandings of relevant legal principles weaken the justification for the recommendation."
+     ],
+     [
+      "Minimal",
+      "1–20",
+      "Demonstrates limited relevant analysis; substantial inaccuracies, omissions, or largely unsupported claims undermine the proposal."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Provides no meaningful legal or policy analysis."
+     ]
+    ]
+   },
+   {
+    "title": "Competing Interests and Counterarguments",
+    "points": 35,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "32–35",
+      "Thoughtfully addresses significant opposing arguments, stakeholder interests, legal and practical limitations, and potential unintended consequences. Develops persuasive responses that strengthen the overall recommendation."
+     ],
+     [
+      "Good",
+      "28–31",
+      "Meaningfully addresses important objections, competing interests, and implementation concerns, with minor omissions or underdeveloped responses."
+     ],
+     [
+      "Satisfactory",
+      "24–27",
+      "Acknowledges relevant counterarguments and challenges but addresses them superficially or incompletely."
+     ],
+     [
+      "Needs Development",
+      "16–23",
+      "Overlooks significant objections or provides inadequate consideration of competing interests, potential consequences, or implementation challenges."
+     ],
+     [
+      "Minimal",
+      "1–15",
+      "Demonstrates minimal engagement with opposing perspectives, stakeholder interests, or practical limitations."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not meaningfully consider counterarguments or competing interests."
+     ]
+    ]
+   },
+   {
+    "title": "Attention to Audience",
+    "points": 35,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "32–35",
+      "Selects an appropriate decision-maker and effective written format. Consistently tailors arguments, tone, evidence, and requested action to the audience's authority, responsibilities, and priorities."
+     ],
+     [
+      "Good",
+      "28–31",
+      "Identifies an appropriate audience and format and generally tailors the document effectively, with minor missed opportunities to address the reader's specific interests or authority."
+     ],
+     [
+      "Satisfactory",
+      "24–27",
+      "Identifies a generally appropriate audience but demonstrates inconsistent attention to its authority, priorities, or expectations. Format or presentation may not fully suit the intended reader."
+     ],
+     [
+      "Needs Development",
+      "16–23",
+      "Audience or format is poorly suited to the proposal, or the document demonstrates limited adaptation to the intended reader's responsibilities and interests."
+     ],
+     [
+      "Minimal",
+      "1–15",
+      "Demonstrates little meaningful attention to audience; the document largely resembles a generic academic paper or addresses a decision-maker with limited ability to act."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not identify a meaningful audience or demonstrate audience-specific advocacy."
+     ]
+    ]
+   },
+   {
+    "title": "Organization and Clarity",
+    "points": 20,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "18–20",
+      "Document is clearly and logically organized, with effective transitions, precise and accessible writing, and a presentation appropriate for the intended audience. Citations consistently support substantive claims and allow readers to locate sources."
+     ],
+     [
+      "Good",
+      "16–17",
+      "Document is well organized and generally clear, with minor issues involving flow, precision, repetition, presentation, or citations."
+     ],
+     [
+      "Satisfactory",
+      "14–15",
+      "Document is generally understandable but has uneven organization, repetitive discussion, unclear transitions, or citation issues that occasionally interfere with the argument."
+     ],
+     [
+      "Needs Development",
+      "10–13",
+      "Significant organizational, writing, presentation, or citation problems interfere with the reader's ability to understand and evaluate the recommendation."
+     ],
+     [
+      "Minimal",
+      "1–9",
+      "Document is substantially disorganized or unclear, with serious presentation or documentation problems that undermine its effectiveness."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Writing, organization, or source documentation is so deficient that the submission cannot be meaningfully evaluated under this criterion."
+     ]
+    ]
+   },
+   {
+    "title": "Overall Persuasiveness",
+    "points": 30,
+    "about": "",
+    "levels": [
+     [
+      "Excellent",
+      "27–30",
+      "Develops a cohesive, compelling, and well-supported case for action. Effectively connects the identified problem, proposed solution, supporting evidence, and audience's priorities to demonstrate why the recommendation should be adopted."
+     ],
+     [
+      "Good",
+      "24–26",
+      "Presents a convincing overall argument, with minor gaps in reasoning, emphasis, or connections between the problem, evidence, and recommendation."
+     ],
+     [
+      "Satisfactory",
+      "21–23",
+      "Makes a recognizable advocacy argument, but its reasoning, supporting evidence, or explanation of why the audience should act is uneven or insufficiently developed."
+     ],
+     [
+      "Needs Development",
+      "14–20",
+      "Argument is weak or inconsistent, with significant gaps in reasoning or support. The brief does not convincingly establish why the audience should adopt the recommendation."
+     ],
+     [
+      "Minimal",
+      "1–13",
+      "Makes a limited attempt at persuasion but relies primarily on description, unsupported assertions, or arguments disconnected from the proposed action."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not develop a meaningful advocacy argument."
+     ]
+    ]
+   }
+  ],
+  "source": "Instructions converted from the course's Word file, checked against the Canvas page printed Dec. 7, 2026. Rubric taken from the Canvas rubric page printed Dec. 7, 2026."
+ },
+ "presentation": {
+  "instructions": [
+   {
+    "t": "p",
+    "x": [
+     [
+      "Due Date:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " December 11, 2026"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Length:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " Approximately 3 minutes"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "\n"
+     ],
+     [
+      "Points:",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " 90"
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Assignment Overview",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "For this assignment, you will prepare a short recorded presentation advocating for the solution you developed in your Advocacy Brief. Building on your Legal Analysis and Advocacy Brief, you will translate your research, analysis, and written arguments into a concise and persuasive oral presentation."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your presentation should be directed to the same audience you identified in your Advocacy Brief. Imagine that you have three minutes with the person, institution, or decision-making body with the authority or ability to implement your recommendation. What would you want them to know, and how would you persuade them to act?"
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your presentation should not simply summarize your Advocacy Brief.",
+      {
+       "b": 1
+      }
+     ],
+     [
+      " Instead, it should identify the most important and persuasive elements of your argument and communicate them in a way that is accessible, compelling, and appropriate for your intended audience."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "The goal is to demonstrate your ability to communicate a complex information-law issue clearly and concisely, advocate for a specific solution, and make a persuasive argument that reflects the priorities and concerns of your audience."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "What Your Presentation Should Accomplish",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your presentation should:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Clearly identify the problem.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Provide enough factual, technological, and legal context for your audience to understand the issue, why it matters, and why action is warranted."
+      ]
+     ],
+     [
+      [
+       "Communicate a specific and feasible solution.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Clearly explain what you want your audience to do, how your proposed solution would work, and how it would address the problem you've identified."
+      ]
+     ],
+     [
+      [
+       "Develop a persuasive, evidence-based argument.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Draw on the research and analysis from your previous assignments to present the strongest arguments for adopting your recommendation. Focus on why your specific solution should be adopted, not simply why the current situation is problematic."
+      ]
+     ],
+     [
+      [
+       "Tailor your message to your intended audience.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Consider your audience's authority, priorities, responsibilities, and concerns. Explain why your recommendation should matter to them and anticipate significant questions or objections where appropriate."
+      ]
+     ],
+     [
+      [
+       "Communicate effectively within the time available.",
+       {
+        "b": 1
+       }
+      ],
+      [
+       " Organize and deliver your argument in a clear, engaging, and concise manner. Make intentional decisions about which information to include and which information to leave out."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Suggested Organization",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You have flexibility in how you organize your presentation. The following components may be helpful, but they are not a prescribed sequence or required format."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Introduction and Problem",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Introduce the issue and establish why your audience should care about it. Provide only the background necessary for your audience to understand the problem and your recommendation."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Consider how you can capture your audience's attention early in the presentation."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Proposed Solution",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Clearly identify the action you want your audience to take. Explain the essential components of your proposal and how it would address the problem."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your audience should come away with a concrete understanding of what you are asking them to do."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Arguments Supporting Your Recommendation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Present your strongest arguments for adopting your proposal. Use relevant legal authorities, research, examples, or other credible evidence to support your position."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Given the time constraints, you will need to prioritize the arguments most likely to persuade your audience rather than attempt to cover every argument developed in your Advocacy Brief."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Where appropriate, acknowledge and respond to a significant objection or implementation concern that might prevent your audience from adopting your recommendation."
+     ]
+    ]
+   },
+   {
+    "t": "h4",
+    "x": [
+     [
+      "Conclusion and Call to Action",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Reinforce your recommendation and leave your audience with a clear understanding of what you want them to do and why they should do it."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Presenting to Your Audience",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Just as your Advocacy Brief was written for your identified audience rather than as a traditional academic research paper, your presentation should be delivered as though you are speaking directly to that audience."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Consider the following as you develop your presentation:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "What does your audience already know about the issue?"
+      ]
+     ],
+     [
+      [
+       "What information do they need to understand your recommendation?"
+      ]
+     ],
+     [
+      [
+       "What arguments are most likely to persuade them?"
+      ]
+     ],
+     [
+      [
+       "What concerns might make them reluctant to adopt your proposal?"
+      ]
+     ],
+     [
+      [
+       "What is the most important thing you want them to remember after your presentation?"
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You are not expected to reproduce the depth of legal and policy analysis included in your previous assignments. However, your presentation should remain grounded in that research, and any factual or legal claims you make should be accurate and supported."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Advocacy Roundtables",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "During our final class session on December 9, you will participate in small-group advocacy roundtables. You should come to class prepared to deliver a practice version of your three-minute presentation."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your classmates will ask questions, challenge your assumptions, and provide feedback on your proposed solution and the effectiveness of your advocacy. You will also have opportunities to consider other students' proposals from the perspectives of different stakeholders."
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Use the feedback you receive during the roundtables to refine your presentation before submitting your final recording."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Presentation and Submission Requirements",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Your recorded presentation should be approximately three minutes long."
+      ]
+     ],
+     [
+      [
+       "You should deliver the presentation yourself and direct it to your identified audience."
+      ]
+     ],
+     [
+      [
+       "Slides and other visual aids are optional. If you choose to use them, they should support your argument rather than serve as a substitute for your oral presentation."
+      ]
+     ],
+     [
+      [
+       "You may use notes or a script to help you deliver your presentation, but your delivery should be clear, natural, and appropriate for your audience."
+      ]
+     ],
+     [
+      [
+       "You do not need to read formal citations aloud. However, you should identify important sources or authorities when doing so strengthens your argument."
+      ]
+     ],
+     [
+      [
+       "Your recording should have clear, understandable audio. You are not expected to produce a professionally edited video."
+      ]
+     ],
+     [
+      [
+       "Submit your final recording through Canvas by December 11."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Evaluation",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Your Recorded Advocacy Presentation will be evaluated on:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Clarity and focus of your message and proposed solution."
+      ]
+     ],
+     [
+      [
+       "Attention to your intended audience."
+      ]
+     ],
+     [
+      [
+       "Strength and persuasiveness of your argument."
+      ]
+     ],
+     [
+      [
+       "Effective use of supporting information."
+      ]
+     ],
+     [
+      [
+       "Organization and delivery."
+      ]
+     ],
+     [
+      [
+       "Ability to communicate a complex information-law issue clearly and concisely."
+      ]
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "You will be evaluated on the effectiveness of your advocacy and communication, not on the sophistication of your visual aids or video production."
+     ]
+    ]
+   },
+   {
+    "t": "h3",
+    "x": [
+     [
+      "Before You Submit",
+      {
+       "b": 1
+      }
+     ]
+    ]
+   },
+   {
+    "t": "p",
+    "x": [
+     [
+      "Before submitting your recorded presentation, consider the following questions:"
+     ]
+    ]
+   },
+   {
+    "t": "ul",
+    "x": [
+     [
+      [
+       "Is it clear what problem I am trying to address?"
+      ]
+     ],
+     [
+      [
+       "Is it clear what specific action I want my audience to take?"
+      ]
+     ],
+     [
+      [
+       "Have I explained why my proposed solution should be adopted, rather than simply why something needs to change?"
+      ]
+     ],
+     [
+      [
+       "Have I selected the strongest arguments for my particular audience?"
+      ]
+     ],
+     [
+      [
+       "Have I supported my arguments with accurate and credible information?"
+      ]
+     ],
+     [
+      [
+       "Does my presentation end with a clear call to action?"
+      ]
+     ],
+     [
+      [
+       "Have I considered the feedback I received during the advocacy roundtables?"
+      ]
+     ],
+     [
+      [
+       "Have I made effective use of the three minutes available to me?"
+      ]
+     ]
+    ]
+   }
+  ],
+  "rubric": [
+   {
+    "title": "Clarity and Focus of Problem and Solution",
+    "points": 20,
+    "about": "Evaluates how effectively the presenter identifies the problem, communicates a specific and feasible recommendation, and explains how the proposed solution would address the problem.",
+    "levels": [
+     [
+      "Excellent",
+      "18–20",
+      "Clearly and efficiently establishes the problem and why action is warranted. Communicates a specific, feasible solution and explains its essential components and how it would address the problem. The requested action is unmistakable."
+     ],
+     [
+      "Good",
+      "16–17",
+      "Clearly identifies the problem and proposes an appropriate, specific solution. Explains how the solution would address the problem, although some aspects could be clearer or more focused."
+     ],
+     [
+      "Satisfactory",
+      "14–15",
+      "Identifies the problem and proposed solution, but the explanation lacks specificity, focus, or sufficient detail about how the solution would work."
+     ],
+     [
+      "Needs Development",
+      "12–13",
+      "Provides an incomplete or unclear explanation of the problem or proposed solution. The requested action or its connection to the problem is difficult to understand."
+     ],
+     [
+      "Minimal",
+      "1–11",
+      "Provides little meaningful explanation of the problem or proposed solution. The recommendation is substantially unclear, overly broad, or disconnected from the problem."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not meaningfully identify a problem or propose a solution."
+     ]
+    ]
+   },
+   {
+    "title": "Strength and Persuasiveness of Argument",
+    "points": 20,
+    "about": "Evaluates the effectiveness of the argument for adopting the proposed solution, including the selection and development of persuasive reasoning and consideration of significant objections where appropriate.",
+    "levels": [
+     [
+      "Excellent",
+      "18–20",
+      "Presents compelling, well-developed arguments for adopting the specific recommendation. Prioritizes the strongest reasons for action and clearly explains why the proposed solution is justified and appropriate. Effectively anticipates significant objections or implementation concerns where appropriate."
+     ],
+     [
+      "Good",
+      "16–17",
+      "Presents clear and persuasive arguments supporting the recommendation. Explains why the proposed solution should be adopted, although some reasoning or responses to significant concerns could be stronger."
+     ],
+     [
+      "Satisfactory",
+      "14–15",
+      "Provides relevant arguments supporting the recommendation, but the reasoning is underdeveloped or focuses more on why change is needed than why the specific solution should be adopted."
+     ],
+     [
+      "Needs Development",
+      "12–13",
+      "Provides limited persuasive reasoning. Relies heavily on assertions, descriptions of the problem, or general arguments for change without adequately justifying the proposed solution."
+     ],
+     [
+      "Minimal",
+      "1–11",
+      "Makes little meaningful effort to persuade the audience to adopt the proposed solution. Arguments are largely unsupported, irrelevant, or substantially flawed."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not present a meaningful argument supporting the recommendation."
+     ]
+    ]
+   },
+   {
+    "title": "Attention to Audience",
+    "points": 15,
+    "about": "Evaluates how effectively the presentation is directed to the intended decision-maker and reflects that audience's authority, priorities, responsibilities, and concerns.",
+    "levels": [
+     [
+      "Excellent",
+      "14–15",
+      "Consistently communicates directly to the intended audience. Demonstrates a strong understanding of the audience's authority, priorities, and concerns. Selects and frames arguments in ways likely to persuade that particular decision-maker."
+     ],
+     [
+      "Good",
+      "12–13",
+      "Clearly directs the presentation to the intended audience and demonstrates awareness of its priorities and responsibilities. Most arguments are appropriately tailored, although opportunities for more targeted persuasion remain."
+     ],
+     [
+      "Satisfactory",
+      "11",
+      "Identifies an appropriate audience and demonstrates some awareness of its interests, but the presentation is largely generic or only partially tailored to that decision-maker."
+     ],
+     [
+      "Needs Development",
+      "9–10",
+      "Demonstrates limited attention to the intended audience. The presentation reads or sounds more like an academic assignment or general informational presentation than a targeted advocacy effort."
+     ],
+     [
+      "Minimal",
+      "1–8",
+      "Demonstrates little meaningful consideration of the audience's authority, interests, or concerns. Arguments are poorly suited to the intended decision-maker."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not identify or meaningfully address an intended audience."
+     ]
+    ]
+   },
+   {
+    "title": "Effective Use of Supporting Information",
+    "points": 15,
+    "about": "Evaluates the accuracy, relevance, credibility, and effective integration of legal authorities, research, examples, and other information used to support the presentation.",
+    "levels": [
+     [
+      "Excellent",
+      "14–15",
+      "Selects accurate, credible, and highly relevant supporting information. Integrates evidence effectively into the argument and clearly communicates its significance without overwhelming the audience with unnecessary detail."
+     ],
+     [
+      "Good",
+      "12–13",
+      "Uses accurate and relevant supporting information that generally strengthens the argument. Some evidence could be better selected, explained, or integrated."
+     ],
+     [
+      "Satisfactory",
+      "11",
+      "Includes relevant supporting information, but its connection to the argument is not always clear. Some important claims lack sufficient support, or the presentation includes unnecessary background information."
+     ],
+     [
+      "Needs Development",
+      "9–10",
+      "Makes limited or ineffective use of supporting information. Important claims are insufficiently supported, evidence is poorly integrated, or factual or legal inaccuracies weaken the argument."
+     ],
+     [
+      "Minimal",
+      "1–8",
+      "Provides little credible or relevant support for the recommendation. Significant unsupported claims or inaccuracies substantially undermine the presentation."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not meaningfully use supporting information."
+     ]
+    ]
+   },
+   {
+    "title": "Organization and Delivery",
+    "points": 10,
+    "about": "Evaluates the logical organization, flow, and effectiveness of the oral presentation, including its introduction, transitions, conclusion, and call to action.",
+    "levels": [
+     [
+      "Excellent",
+      "9–10",
+      "Presents a cohesive, well-organized argument with a purposeful introduction, logical progression, and effective conclusion or call to action. Delivery is clear, engaging, and appropriate for the intended audience."
+     ],
+     [
+      "Good",
+      "8",
+      "Presents a logically organized argument with generally effective delivery. Minor issues with transitions, pacing, or presentation structure do not significantly detract from the message."
+     ],
+     [
+      "Satisfactory",
+      "7",
+      "Presents a generally understandable argument, but weaknesses in organization, transitions, delivery, or the conclusion reduce its effectiveness."
+     ],
+     [
+      "Needs Development",
+      "6",
+      "Organization or delivery frequently interferes with the audience's ability to follow the argument. The presentation lacks a clear progression or effective conclusion."
+     ],
+     [
+      "Minimal",
+      "1–5",
+      "Significant organizational or delivery problems make the presentation difficult to follow or substantially undermine its effectiveness."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not demonstrate meaningful organization or understandable oral delivery."
+     ]
+    ]
+   },
+   {
+    "title": "Clarity, Conciseness, and Use of Time",
+    "points": 10,
+    "about": "Evaluates the presenter's ability to communicate a complex information-law issue in accessible language, prioritize essential information, and make effective use of the approximately three-minute presentation.",
+    "levels": [
+     [
+      "Excellent",
+      "9–10",
+      "Communicates complex information clearly, concisely, and in language appropriate for the audience. Effectively prioritizes essential information and makes purposeful use of the available time without sacrificing necessary substance."
+     ],
+     [
+      "Good",
+      "8",
+      "Communicates information clearly and makes generally effective use of time. Minor instances of unnecessary detail, repetition, or insufficient explanation do not substantially detract from the message."
+     ],
+     [
+      "Satisfactory",
+      "7",
+      "Communicates the central message but includes unnecessary detail, unexplained terminology, repetition, or omissions that reduce clarity or conciseness. Use of time could be more effective."
+     ],
+     [
+      "Needs Development",
+      "6",
+      "Frequently includes unnecessary or overly complex information, or omits essential explanations. Ineffective use of time significantly limits the presentation's effectiveness."
+     ],
+     [
+      "Minimal",
+      "1–5",
+      "Struggles to communicate the central message clearly or concisely. Poor prioritization of information or substantial deviation from the expected length undermines the presentation."
+     ],
+     [
+      "No Credit",
+      "0",
+      "Does not demonstrate a meaningful ability to communicate the issue within the presentation format."
+     ]
+    ]
+   }
+  ],
+  "source": "Instructions converted from the course's Word file, checked against the Canvas page printed Dec. 7, 2026. Rubric taken from the Canvas rubric page printed Dec. 7, 2026."
+ }
+}
